@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-11-29
+
+- **spain-election-day-pp-vox-no-alliance-remontada** — eldiario.es: election-day choice between left "comeback" and PP–Vox majority with no declared pact (section: spain)
+- **spain-commission-valencia-national-priority-eu-law** — eldiario.es: Commission says Valencian "national priority" housing-aid rule breaches EU law (section: spain)
+- **spain-huesca-bellwether-city** — EL PAÍS: Huesca as Spain-in-miniature bellwether (section: spain)
+- **germany-rki-hiv-new-infections-2400** — Handelsblatt: RKI estimates 2,400 new HIV infections in 2025 (section: germany)
+- **germany-december-changes-bahn-timetable** — Handelsblatt: what changes in December, new Bahn timetable (section: germany)
+- **germany-wetten-dass-kaulitz-poll** — Tagesspiegel/dpa: poll scepticism over Kaulitz "Wetten, dass..?" (section: germany)
+- **berlin-baumentscheid-no-planting-plan** — Tagesspiegel/dpa: no plan yet for new street trees (section: berlin)
+- **berlin-junge-union-first-female-chair-gille** — rbb24: Junge Union Berlin elects Laura Gille (section: berlin)
+- **berlin-undertaker-training-boom** — rbb24: undertaker apprenticeships boom, up to 60 applicants per place (section: berlin)
+- **world-taiwan-dpp-best-local-result-decade** — The Guardian: DPP wins 10 of 22 Taiwan local races (section: world)
+- **world-netanyahu-offers-eisenkot-rotation** — Financial Times: Netanyahu offers Eisenkot first turn as PM (section: world)
+- **world-mexico-export-boom-disappointing** — The Economist: Mexico's AI-server export boom disappoints (section: world)
+
 ## 2026-11-28
 
 - **spain-sanchez-caja-magica-campaign-close** — eldiario.es: Sánchez fills Madrid's Caja Mágica (13,000+) at PSOE campaign close (section: spain)

@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-11-29
+
+- [The Russian billionaire with a secret stake in Tether](https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1) — Financial Times
+- [Rwanda Plans Motorsport Academy, Bets on F1 for Jobs](https://www.bloomberg.com/news/videos/2026-11-29/rwanda-plans-motorsport-academy-alongside-f1-circuit-video) — Bloomberg
+- [Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido](https://asia.nikkei.com/spotlight/datawatch/japan-s-tourist-boom-does-not-spread-far-from-tokyo-osaka-hokkaido) — Nikkei Asia
+- [Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis](https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown) — The Guardian
+
 ## 2026-11-28
 
 - [AI agents are coming for big business](https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1) — Financial Times
