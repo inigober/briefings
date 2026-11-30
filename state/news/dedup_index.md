@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-11-30
+
+- **spain-election-result-pp-vox-186-seats** — EL PAÍS: PP 32.5% / 132 seats, PP–Vox 186, Vox +19, record turnout (section: spain)
+- **spain-sanchez-loses-power-resignation-open** — eldiario.es: Sánchez loses government after eight years, leaves resignation open (section: spain)
+- **spain-right-holds-all-layers-of-power** — EL PAÍS: right holds government, 11 regions, 12 of 20 largest cities (section: spain)
+- **germany-fdp-drops-brandmauer-votes** — Handelsblatt: FDP drops firewall on votes; BSW caucus complete in Saxony-Anhalt vote (section: germany)
+- **germany-greens-east-germans-caucus-leadership** — Die Zeit: Greens want East Germans in caucus leadership (section: germany)
+- **germany-te-wildt-ai-chatbots-inner-voice** — Die Zeit: physician te Wildt on AI chatbots and therapy (section: germany)
+- **berlin-2027-price-rises-water-bsr-bvg** — Tagesspiegel: water, BSR, energy and BVG costs rise in 2027 (section: berlin)
+- **berlin-ice-paris-direct-returns-december** — Tagesspiegel/dpa: direct ICE Berlin–Paris returns mid-December (section: berlin)
+- **berlin-advent-rides-historic-buses-ubahn** — rbb24: Advent rides with historic buses and U-Bahn (section: berlin)
+- **world-somalia-uae-us-covert-strikes-civilians** — The Guardian: undeclared UAE strikes with US in Somalia kill civilians (section: world)
+- **world-south-korea-15bn-backstop-fund** — Financial Times: South Korea readies $15bn backstop fund as tech stocks rise (section: world)
+- **world-ukraine-war-coverage-restrictions** — The New York Times: Kyiv bars reporting details of strikes on infrastructure (section: world)
+
 ## 2026-11-29
 
 - **spain-election-day-pp-vox-no-alliance-remontada** — eldiario.es: election-day choice between left "comeback" and PP–Vox majority with no declared pact (section: spain)

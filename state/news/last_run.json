@@ -1,18 +1,18 @@
 {
   "briefing_type": "news",
-  "date": "2026-11-29",
-  "briefing_date": "2026-11-29",
-  "inbox_date": "2026-11-29",
+  "date": "2026-11-30",
+  "briefing_date": "2026-11-30",
+  "inbox_date": "2026-11-30",
   "status": "success",
-  "briefing_path": "briefings/news/2026-11-29.md",
-  "inbox_path": "inbox/news/2026-11-29-synthesis.json",
+  "briefing_path": "briefings/news/2026-11-30.md",
+  "inbox_path": "inbox/news/2026-11-30-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Spain election-day pieces: EL PAÍS 'trascendentales' and opinion, 1977 vote maps, centenarian voters, outside-correspondents view, eldiario.es guide, historical municipal vote, EU electoral cycle, judiciary opinion", "section": "spain", "reason": "one theme per section (election day covered via the choice piece, Brussels ruling and Huesca bellwether); guides/maps/opinion are filler; EU cycle folded into Other Headlines"},
-    {"headline": "Handelsblatt/Tagesspiegel Sánchez 'Rechtsruck' piece (duplicate URLs), Zeit Taiwan local-election piece, Mike Love death, Dümmel birthday, Harry Potter merchandising, cauliflower recipe, HIV personal story", "section": "germany", "reason": "Spain and Taiwan stories belong to Spain/World; celebrity, lifestyle and duplicate items; publisher_pool_thin (Handelsblatt twice plus Tagesspiegel)"},
-    {"headline": "Berlin HIV 12,700, Linke court motion vs Redmann, Hatzius obituary, Adlershof parcel robbery, Hertha/Union/Volleys sport, 20% Berlin newsletter, weekend tips", "section": "berlin", "reason": "HIV duplicates Germany theme; Brandenburg angle; obituary, one-off crime, sport (hard reject) and listings filler; HIV, Redmann and obituary folded into Other Headlines"},
-    {"headline": "FT Sánchez profile (Foreign Policy, used 27 Nov), NYT Taiwan mayoral result, Mars vets, Dutch savings tax, Economist cardio, Gaza MSF strike, Tether, Rwanda F1", "section": "world", "reason": "Foreign Policy read already in selected reads 27 Nov; Taiwan covered by Guardian story; Europe-only or lifestyle items; Tether, Rwanda used in Selected Reads; Gaza and Tether placed in Other Headlines"}
+    {"headline": "Spain election pieces: eldiario.es Feijóo 'paz social', PP celebration, Montero exit, Escolar column; EL PAÍS street-level results, editorial, podcast, sovereigntist groups", "section": "spain", "reason": "one theme per section (result, Sánchez's fate and territorial power chosen); maps, opinion and podcast are filler; Montero folded into Other Headlines"},
+    {"headline": "Handelsblatt Spain-election piece, Handelsblatt/Tagesspiegel World AIDS Day Africa, Asian markets, STI testing, Zeit darts, DOSB, Glauchau fire, Tagesspiegel epilepsy story", "section": "germany", "reason": "Spain and Africa belong elsewhere; HIV theme covered 29 Nov; sport, one-off crime, lifestyle and market filler; AIDS Day Africa placed in Other Headlines; publisher_pool_thin"},
+    {"headline": "Berlin weather, Ikkimel concert review, Estrel Tower, Azubiwerk, Sido teacher concert, Breitscheidplatz €4m, Baumentscheid, undertaker boom, 20% Berlin newsletter", "section": "berlin", "reason": "weather and culture filler; Breitscheidplatz, tree-planting and undertaker themes already covered 28-29 Nov; Estrel and Azubiwerk placed in Other Headlines; Tagesspiegel dominates pool"},
+    {"headline": "FT/Economist Spain election pieces, Fed Warsh editorial, cardio exercise, Peru/Ecuador El Niño floods, Costa Rica bars Albanese, Takaichi approval, Pelee Island tower, mara dance, Guatemala (read used 29 Nov)", "section": "world", "reason": "Spain belongs in Spain section; opinion, lifestyle and culture items; El Niño, Albanese and Takaichi placed in Other Headlines; Guatemala read repeated within 5 briefings"}
   ],
-  "notes": "Inbox dated 2026-11-29 (fresh), built via backup cron. Election-day Spain: choice piece, Commission ruling on Valencian 'national priority', Huesca bellwether. Germany pool thin (Handelsblatt twice plus Tagesspiegel). World regions: East Asia (Taiwan), Middle East (Israel), Latin America (Mexico). Older dedup (before 2026-11-15) and selected-reads entries (older than 5 briefings) not trimmed (no shell available to trim in CI)."
+  "notes": "Inbox dated 2026-11-30 (fresh), built via backup cron. Spain: post-election result, Sánchez, right's institutional power. Germany pool thin (Handelsblatt, Zeit, Tagesspiegel); Handelsblatt FDP item is a live blog with headline-level detail only. World regions: Africa/Middle East (Somalia, UAE), East Asia (South Korea). Older dedup (before 2026-11-16) and selected-reads entries (older than 5 briefings) not trimmed."
 }

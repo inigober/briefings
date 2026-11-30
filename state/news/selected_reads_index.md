@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-11-30
+
+- [The political tide turns in Spain](https://www.ft.com/content/6a5a85bf-f8f5-4e18-9776-2d95d5a90b6f?syn-25a6b1a6=1) — Financial Times
+- [Spanish rightward shift sets tone for Europe’s election supercycle](https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1) — Financial Times
+- [Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend.](https://foreignpolicy.com/2026/11/27/big-tech-ai-democracy-erosion-public-trust-institutions-donald-trump/) — Foreign Policy
+- [Japanese companies aim to spur tourist spending under new tax-free system](https://asia.nikkei.com/business/travel-leisure/japanese-companies-aim-to-spur-tourist-spending-under-new-tax-free-system) — Nikkei Asia
+
 ## 2026-11-29
 
 - [The Russian billionaire with a secret stake in Tether](https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1) — Financial Times
