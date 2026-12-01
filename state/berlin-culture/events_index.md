@@ -135,3 +135,9 @@ Tracks recommended events/exhibitions to avoid repeating across weekly briefings
 2026-11-24 | film | KİM MİHRİ (Who Is Mihri) | SİNEMA TRANSTOPIA | https://sinematranstopia.com/en/kim-women-artists-reframed/kim-mihri-who-is-mihri
 2026-11-24 | performing_arts | Kat Válastur — Dive into You | HAU1, HAU Hebbel am Ufer | https://www.hebbel-am-ufer.de/en/programme/pdetail/kat-valastur-dive-into-you/
 2026-11-24 | wildcards | How Much Strength It Takes — Artist Talk with Tanja Ostojić and Bettina Knaup | Kunstraum Kreuzberg/Bethanien | https://www.indexberlin.com/events/list/46609/how-much-strength-it-takes-artist-talk-with-tanja-ostojic-and-bettina-knaup
+2026-12-01 | top_picks | The Zapruder Effect. Four Investigations | Neuer Berliner Kunstverein (n.b.k.), Video-Forum | https://www.nbk.org/en/ausstellungen/zapruder-effekt
+2026-12-01 | top_picks | Gala Porras-Kim — Total Loss Ghost | Neuer Berliner Kunstverein (n.b.k.) | https://vorschau.nbk.org/de/ausstellungen/porras-kim
+2026-12-01 | top_picks | Dedicated Play Festival, Edition II | silent green Kulturquartier, Kuppelhalle | https://www.silent-green.net/en/programme/detail/dedicated-play-festival?cHash=670491c210c6a6609a9df87ba2f4bdbb&tx_news_pi1%5Bday%5D=2&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026
+2026-12-01 | performing_arts | Murat Önen: PROVA | Neue Nationalgalerie | https://www.indexberlin.com/events/list/46772/murat-onen-prova
+2026-12-01 | performing_arts | Felisha Carénage — Double Dresser | Galerie im Turm | https://www.indexberlin.com/events/list/46764/double-dresser
+2026-12-01 | wildcards | Die Kraft des Messianischen. Alternativen zum Jetzt | Jüdisches Museum Berlin | https://www.indexberlin.com/events/list/46615/die-kraft-des-messianischen-alternativen-zum-jetzt-vivian-liska-und-gertrud-koch-im-gesprach

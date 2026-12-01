@@ -1,35 +1,36 @@
 {
   "briefing_type": "berlin-culture",
-  "date": "2026-11-24",
-  "briefing_date": "2026-11-24",
-  "inbox_date": "2026-11-24",
-  "week_start": "2026-11-25",
-  "week_end": "2026-12-01",
+  "date": "2026-12-01",
+  "briefing_date": "2026-12-01",
+  "inbox_date": "2026-12-01",
+  "week_start": "2026-12-02",
+  "week_end": "2026-12-08",
   "status": "success",
-  "briefing_path": "briefings/berlin-culture/2026-11-24.md",
-  "inbox_path": "inbox/berlin-culture/2026-11-24-synthesis.json",
-  "items_count": 7,
+  "briefing_path": "briefings/berlin-culture/2026-12-01.md",
+  "inbox_path": "inbox/berlin-culture/2026-12-01-synthesis.json",
+  "items_count": 6,
   "section_counts": {
     "top_picks": 3,
     "exhibitions": 0,
-    "film": 2,
-    "performing_arts": 1,
+    "film": 0,
+    "performing_arts": 2,
     "music": 0,
     "wildcards": 1,
     "advance_radar": 0
   },
-  "thin_sections": ["performing_arts"],
-  "omitted_sections": ["exhibitions", "music", "advance_radar"],
+  "thin_sections": [],
+  "omitted_sections": ["exhibitions", "film", "music", "advance_radar"],
   "validation_warnings": [
     "Section 'exhibitions' has 0 entries (style minimum 4)",
-    "Section 'performing_arts' has 1 entries (style minimum 2)",
+    "Section 'film' has 0 entries (style minimum 2)",
     "Section 'music' has 0 entries (style minimum 3)"
   ],
   "dropped_missing_end_dates": [],
   "calendar_fills": [
-    {"title": "How Much Strength It Takes — Artist Talk with Tanja Ostojić and Bettina Knaup", "section": "wildcards", "official_url": "https://www.indexberlin.com/events/list/46609/how-much-strength-it-takes-artist-talk-with-tanja-ostojic-and-bettina-knaup"}
+    {"title": "Felisha Carénage — Double Dresser", "section": "performing_arts", "official_url": "https://www.indexberlin.com/events/list/46764/double-dresser"},
+    {"title": "Murat Önen: PROVA", "section": "performing_arts", "official_url": "https://www.indexberlin.com/events/list/46772/murat-onen-prova"}
   ],
-  "calendar_fill_notes": "Rejected after page check: Horror Horror (KW, 26 Nov) and Tracing Action (ifa-Galerie, workshop) pages have no programme description. Ebensperger exhibitions (Monte Carlo Method, everybody) not used: no description available within fetch budget and venue attribution in the feed is unreliable. Music: goat (jp) repeats 3 Nov; Frohes Festival is a literature/politics festival with an implausible 02:30 time.",
-  "verification_fetches": 9,
-  "notes": "Ulay, Ulay & Abramovic inbox dates were wrong (1976 / missing end); page gives 28 Nov 2026 - 2 May 2027, opening 27 Nov. Kat Valastur and Interrobang inbox dates showed 2021; pages confirm 2026 dates. HKW page lists no in-window events, so the Epona Hamdan tour was not included."
+  "calendar_fill_notes": "Ebensperger exhibition rows not used: the feed attributes every listing to that venue, so venue and descriptions are unreliable. Silent green music rows rejected by venue/series cap (Dedicated Play already used) or unverified odd times (07:30, 08:00). Advance Radar rows (9-12 Dec) had no descriptions and were left out.",
+  "verification_fetches": 6,
+  "notes": "Inbox listed Zapruder opening 4 Dec 19:00; the n.b.k. page gives a 5 Dec 2026 start and no opening time, so only the 5 Dec start is stated. Venues for Önen, Carénage and the Messianic talk were taken from the INDEX pages (Neue Nationalgalerie, Galerie im Turm, Jüdisches Museum)."
 }
