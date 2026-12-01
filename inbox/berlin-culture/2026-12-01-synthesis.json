@@ -1,0 +1,655 @@
+{
+  "briefing_type": "berlin-culture",
+  "date": "2026-12-01",
+  "week_start": "2026-12-02",
+  "week_end": "2026-12-08",
+  "week_label": "December 2–8, 2026",
+  "source_raw": "inbox/berlin-culture/2026-12-01-raw.json",
+  "built_at": "2026-12-01T08:09:38.300745+00:00",
+  "model": "gpt-6.1-sol",
+  "raw_item_count": 101,
+  "section_counts": {
+    "exhibitions": 4,
+    "film": 0,
+    "performing_arts": 0,
+    "music": 3,
+    "wildcards": 4,
+    "advance_radar": 5
+  },
+  "items": [
+    {
+      "id": "zapruder-effect-nbk-2026",
+      "topic_ids": [
+        "exhibitions",
+        "moving_image",
+        "archives",
+        "environmental_justice"
+      ],
+      "title": "The Zapruder Effect. Four Investigations",
+      "venue": "Neuer Berliner Kunstverein (n.b.k.), Video-Forum",
+      "dates": "December 5, 2026–February 7, 2027; opening December 4, 2026",
+      "times": "Opening: December 4, 19:00. Exhibition: Thursday 12:00–20:00; Friday–Sunday 12:00–18:00. First regular visiting days: December 5–6, 12:00–18:00.",
+      "artists": [
+        "Emmanuel Licha",
+        "Miles Rufelds",
+        "Susan Schuppli",
+        "Sanaz Sohrabi"
+      ],
+      "official_url": "https://www.nbk.org/en/ausstellungen/zapruder-effekt",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Opening-week exhibition of four films using archives, imaging technologies and investigative methods to examine political, historical and environmental realities. Strong fit for research-based moving image, documentary investigation and parafiction.",
+      "ingestion_source": "openai",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "gala-porras-kim-total-loss-ghost-nbk-2026",
+      "topic_ids": [
+        "exhibitions",
+        "colonial_history",
+        "museum_collections"
+      ],
+      "title": "Gala Porras-Kim — Total Loss Ghost",
+      "venue": "Neuer Berliner Kunstverein (n.b.k.), ground floor",
+      "dates": "December 5, 2026–February 7, 2027; opening December 4, 2026",
+      "times": "Opening: December 4, 19:00. Regular exhibition visiting hours not verified.",
+      "artists": [
+        "Gala Porras-Kim"
+      ],
+      "official_url": "https://vorschau.nbk.org/de/ausstellungen/porras-kim",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Opening-week exhibition of drawings, installations and videos examining collecting, conservation and colonial traces through objects removed from their original contexts, including objects classified as insurance total losses.",
+      "ingestion_source": "openai",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-html-exhibitions-ef0f4a8fca",
+      "topic_ids": [
+        "exhibitions"
+      ],
+      "title": "Raff Raff Raff",
+      "venue": "Ebensperger",
+      "dates": "until February 6, 2027",
+      "times": "",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/exhibitions/list/46283/raff-raff-raff",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "INDEX Berlin listing (fewdays) — until February 6, 2027",
+      "ingestion_source": "index_berlin_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-html-exhibitions-100e30f131",
+      "topic_ids": [
+        "exhibitions"
+      ],
+      "title": "the now and then",
+      "venue": "Ebensperger",
+      "dates": "until February 6, 2027",
+      "times": "",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/exhibitions/list/45085/the-now-and-then",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "INDEX Berlin listing (fewdays) — until February 6, 2027",
+      "ingestion_source": "index_berlin_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "dedicated-play-festival-2026-12-02",
+      "topic_ids": [
+        "music",
+        "experimental",
+        "electroacoustic",
+        "diaspora"
+      ],
+      "title": "Dedicated Play Festival, Edition II — December 2 concert",
+      "venue": "silent green Kulturquartier, Kuppelhalle",
+      "dates": "December 2, 2026",
+      "times": "20:00; doors 19:00",
+      "artists": [],
+      "official_url": "https://www.silent-green.net/en/programme/detail/dedicated-play-festival?cHash=670491c210c6a6609a9df87ba2f4bdbb&tx_news_pi1%5Bday%5D=2&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Experimental and electroacoustic collaborations within a festival exploring diaspora, belonging, community and home. Night-specific artist combinations are announced only on the night, so no festival-wide artists are assigned to this concert.",
+      "ingestion_source": "openai",
+      "series_id": "dedicated-play-festival",
+      "event_kind": "festival_event",
+      "missing_end_date": false
+    },
+    {
+      "id": "silent-green-html-music-beeab5663e",
+      "topic_ids": [
+        "music"
+      ],
+      "title": "Elegie für das letzte Licht – Book launch",
+      "venue": "Silent Green (Kuppelhalle)",
+      "dates": "",
+      "times": "07:30",
+      "artists": [],
+      "official_url": "https://www.silent-green.net/en/programme/detail/elegie-fuer-das-letzte-licht?tx_news_pi1%5Bday%5D=1&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026&cHash=73b84cc0ec836f577ff3b90b98aa50b6",
+      "closing_soon": false,
+      "verified": false,
+      "url_live": true,
+      "why_candidate": "Silent Green programme — see venue page",
+      "ingestion_source": "silent_green_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "silent-green-html-music-4a23d81599",
+      "topic_ids": [
+        "music"
+      ],
+      "title": "Mississippi Records pres. A People’s History of Music – sold out",
+      "venue": "Silent Green",
+      "dates": "",
+      "times": "08:00",
+      "artists": [],
+      "official_url": "https://www.silent-green.net/en/programme/detail/mississippi-records-presents-a-peoples-history-of-music?tx_news_pi1%5Bday%5D=3&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026&cHash=5fc4df823efb077762895660fb773d22",
+      "closing_soon": false,
+      "verified": false,
+      "url_live": true,
+      "why_candidate": "Silent Green programme — see venue page",
+      "ingestion_source": "silent_green_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-5ff8875640",
+      "topic_ids": [
+        "wildcards"
+      ],
+      "title": "Felisha Carénage Double Dresser",
+      "venue": "Frankfurter Tor 1 10243 Berlin",
+      "dates": "02 December 2026",
+      "times": "19:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46764/double-dresser",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Felisha Carénage Double Dresser",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-72cd6f7b98",
+      "topic_ids": [
+        "wildcards"
+      ],
+      "title": "Lucia Schreyer Das Papier spricht – Der Körper zeichnet – Die Hand denkt. Zur Rolle der Werkzeichnungen von Franz Erhard Walther",
+      "venue": "Linienstr. 139/140 10115 Berlin",
+      "dates": "03 December 2026",
+      "times": "18:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46421/das-papier-spricht-der-korper-zeichnet-die-hand-denkt-zur-rolle-der-werkzeichnungen-von-franz-erhard-walther",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Lucia Schreyer Das Papier spricht – Der Körper zeichnet – Die Hand denkt. Zur Rolle der Werkzeichnungen von Franz Erhard Walther",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-2f5586e75f",
+      "topic_ids": [
+        "wildcards"
+      ],
+      "title": "Murat Önen: PROVA",
+      "venue": "Potsdamer Str. 50 10785 Berlin",
+      "dates": "03 December 2026",
+      "times": "18:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46772/murat-onen-prova",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Murat Önen: PROVA",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-25fd21de67",
+      "topic_ids": [
+        "wildcards"
+      ],
+      "title": "Die Kraft des Messianischen. Alternativen zum Jetzt – Vivian Liska und Gertrud Koch im Gespräch",
+      "venue": "Lindenstr. 9–14 10969 Berlin",
+      "dates": "03 December 2026",
+      "times": "19:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46615/die-kraft-des-messianischen-alternativen-zum-jetzt-vivian-liska-und-gertrud-koch-im-gesprach",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Die Kraft des Messianischen. Alternativen zum Jetzt – Vivian Liska und Gertrud Koch im Gespräch",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-041faeb490",
+      "topic_ids": [
+        "advance_radar"
+      ],
+      "title": "Gašper Kunšič",
+      "venue": "Leipziger Str. 47 / Entrance Jerusalemer Str. 10117 Berlin",
+      "dates": "09 December 2026",
+      "times": "18:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46371/n-a",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Gašper Kunšič",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-ac65a9eb1a",
+      "topic_ids": [
+        "advance_radar"
+      ],
+      "title": "Johannes Raimann",
+      "venue": "Leipziger Str. 58 10117 Berlin",
+      "dates": "09 December 2026",
+      "times": "19:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46571/n-a",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Johannes Raimann",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-0e95966a7c",
+      "topic_ids": [
+        "advance_radar"
+      ],
+      "title": "Penny Yiou Peng 彭憶歐 & Marijn Degenaar shells that glow like æmbers: A Journey into the Classic of Mountains and Seas 山海經 – Sea Scroll",
+      "venue": "Auguststr. 69 10117 Berlin",
+      "dates": "10 December 2026",
+      "times": "21:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46638/shells-that-glow-like-aembers-a-journey-into-the-classic-of-mountains-and-seas-sea-scroll",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Penny Yiou Peng 彭憶歐 & Marijn Degenaar shells that glow like æmbers: A Journey into the Classic of Mountains and Seas 山海經 – Sea Scroll",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-516a520563",
+      "topic_ids": [
+        "advance_radar"
+      ],
+      "title": "KAROLINA MAJEWSKA-GÜDE: Dependent Curators: Stocktaking After The „Care Turn“",
+      "venue": "Siemensstrasse 27 10551 Berlin",
+      "dates": "11 December 2026",
+      "times": "17:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46583/karolina-majewska-gude-dependent-curators-stocktaking-after-the-care-turn",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "KAROLINA MAJEWSKA-GÜDE: Dependent Curators: Stocktaking After The „Care Turn“",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-44d8f3bae4",
+      "topic_ids": [
+        "advance_radar"
+      ],
+      "title": "Waschbären\\, Wildschweine\\, Windhunde. Arbeiten auf Papier im Georg Kolbe Museum",
+      "venue": "Sensburger Allee 25 14055 Berlin",
+      "dates": "12 December 2026",
+      "times": "11:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46062/waschbaren-wildschweine-windhunde-arbeiten-auf-papier-im-georg-kolbe-museum",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Waschbären\\, Wildschweine\\, Windhunde. Arbeiten auf Papier im Georg Kolbe Museum",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    }
+  ],
+  "editorial_context": {
+    "rejected_candidates": [
+      {
+        "id": "index-berlin-html-exhibitions-a916978573",
+        "title": "Klasse Brenner X Art’Us Collectors’ Collective",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-65dd91aa57",
+        "title": "Metaxy : Zwischen Zerstörung und Wiederaufbau",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-8315cb88e5",
+        "title": "Dabei sein und nicht schweigen",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-07b660499b",
+        "title": "Nicht alle Reisenden folgen Wegen – Humanität als Praxis",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-85acf1e63a",
+        "title": "ATLAS",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-b3c54066e2",
+        "title": "Silberstreif – Daniela Friebel",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-f53c6fed36",
+        "title": "7 Summers",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-bb25e5dbd0",
+        "title": "Stützen der Gesellschaft",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-8ffd24e374",
+        "title": "Piece of Changes",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-2cbc606d2e",
+        "title": "Sea Change | The Rügen Cycle",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-cd2e505b78",
+        "title": "Black Swallow Sucking Dirt",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-7151ea4a4f",
+        "title": "Plastic expressions",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-005ac78464",
+        "title": "Traces of Memory",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-a5967d0ec0",
+        "title": "24/12",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-c291e5b4e1",
+        "title": "Das Werk – das bin nicht ich",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-1eadfe02f9",
+        "title": "Heinz Butz",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-815b3e996f",
+        "title": "Erinnerung an eine Bildhauerin",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-ccc0ea141c",
+        "title": "PAINTPUSHER",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-0f78887311",
+        "title": "A Future Held in Common. Fundraiser for SAVVY Contemporary",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-f358776d4a",
+        "title": "A Partial View",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-5a759d0429",
+        "title": "Schule von Lublin",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-702408c006",
+        "title": "CCA x DAAD: Winter 26",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-74e26e8192",
+        "title": "LABA Berlin: Name",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "laba-berlin",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-55b79383c7",
+        "title": "Ulay, Ulay & Abramović",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-3fab64ce34",
+        "title": "Die Vögel",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-ea05fe4e40",
+        "title": "PARTIAL PERMANENCE",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-b42bd98395",
+        "title": "Cryptochrome",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-726fffa6d6",
+        "title": "Mnemosyne.Atlas.Läb #35 \"Atmosphere\". Panel 70 and Group show",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "dedicated-play-festival-2026-12-03",
+        "title": "Dedicated Play Festival, Edition II — December 3 concert",
+        "section": "music",
+        "reason": "series_cap:dedicated-play-festival",
+        "series_id": "dedicated-play-festival",
+        "venue": "silent green Kulturquartier, Kuppelhalle"
+      },
+      {
+        "id": "silent-green-html-music-44cc4cb57e",
+        "title": "Sonic Matters VII – Independent Label Market",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Betonhalle)"
+      },
+      {
+        "id": "silent-green-html-music-165ad5b5e8",
+        "title": "Sintonia 2026 Attunement III: Tuce Alba + Mo'ong & Bilawa",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "sintonia-2026-attunement-iii",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-12b3b777a7",
+        "title": "KONTEXT pres. Rezzett + Ludwig Wandinger",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-55eaf79f86",
+        "title": "Mink pres. Return To Sender",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-37f2c42da2",
+        "title": "LAKE [memory]",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-a4899a22a0",
+        "title": "da Googie + Cara Tivey",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-4c24a3757e",
+        "title": "30 years domizil records",
+        "section": "advance_radar",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      }
+    ],
+    "diversification_caps": {
+      "max_per_venue": 2,
+      "max_per_series": 1
+    },
+    "missing_end_date_count": 0,
+    "note": "Pre-ranked with venue/series/event de-duplication across sections. Synthesis must still apply one-event-one-slot and Top Picks cross-reference rules. Items with missing_end_date:true need a closing date from the official page; if still unknown, drop the pick and log it (python scripts/culture_missing_end_log.py)."
+  },
+  "note": "Token-light culture slice for synthesis. Items with verified:true passed pre-fetch URL/schedule checks; synthesis spot-checks only unverified Top Picks and closing-soon items."
+}
