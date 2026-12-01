@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-01
+
+- [How AI became the biggest threat to global finance](https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1) — Financial Times
+- [Watermarking AI-generated text is getting easier](https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier) — The Economist
+- [There’s never a good time to leave, Lagarde tells MEPs](https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
+- [Japanese entertainment firm Asobisystem takes 'Harajuku culture' worldwide](https://asia.nikkei.com/business/media-entertainment/japanese-entertainment-firm-asobisystem-takes-harajuku-culture-worldwide) — Nikkei Asia
+
 ## 2026-11-30
 
 - [The political tide turns in Spain](https://www.ft.com/content/6a5a85bf-f8f5-4e18-9776-2d95d5a90b6f?syn-25a6b1a6=1) — Financial Times

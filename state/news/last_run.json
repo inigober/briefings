@@ -1,18 +1,18 @@
 {
   "briefing_type": "news",
-  "date": "2026-11-30",
-  "briefing_date": "2026-11-30",
-  "inbox_date": "2026-11-30",
+  "date": "2026-12-01",
+  "briefing_date": "2026-12-01",
+  "inbox_date": "2026-12-01",
   "status": "success",
-  "briefing_path": "briefings/news/2026-11-30.md",
-  "inbox_path": "inbox/news/2026-11-30-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-01.md",
+  "inbox_path": "inbox/news/2026-12-01-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Spain election pieces: eldiario.es Feijóo 'paz social', PP celebration, Montero exit, Escolar column; EL PAÍS street-level results, editorial, podcast, sovereigntist groups", "section": "spain", "reason": "one theme per section (result, Sánchez's fate and territorial power chosen); maps, opinion and podcast are filler; Montero folded into Other Headlines"},
-    {"headline": "Handelsblatt Spain-election piece, Handelsblatt/Tagesspiegel World AIDS Day Africa, Asian markets, STI testing, Zeit darts, DOSB, Glauchau fire, Tagesspiegel epilepsy story", "section": "germany", "reason": "Spain and Africa belong elsewhere; HIV theme covered 29 Nov; sport, one-off crime, lifestyle and market filler; AIDS Day Africa placed in Other Headlines; publisher_pool_thin"},
-    {"headline": "Berlin weather, Ikkimel concert review, Estrel Tower, Azubiwerk, Sido teacher concert, Breitscheidplatz €4m, Baumentscheid, undertaker boom, 20% Berlin newsletter", "section": "berlin", "reason": "weather and culture filler; Breitscheidplatz, tree-planting and undertaker themes already covered 28-29 Nov; Estrel and Azubiwerk placed in Other Headlines; Tagesspiegel dominates pool"},
-    {"headline": "FT/Economist Spain election pieces, Fed Warsh editorial, cardio exercise, Peru/Ecuador El Niño floods, Costa Rica bars Albanese, Takaichi approval, Pelee Island tower, mara dance, Guatemala (read used 29 Nov)", "section": "world", "reason": "Spain belongs in Spain section; opinion, lifestyle and culture items; El Niño, Albanese and Takaichi placed in Other Headlines; Guatemala read repeated within 5 briefings"}
+    {"headline": "Spain: eldiario.es Torró/Montero/López gestora, Ayuso 'respect' column, Sánchez Consejo de Estado column, Escolar podcast, 'Qué dictador más raro'; EL PAÍS 'best possible move', podcast, international record, vote-map keys", "section": "spain", "reason": "one theme per section (PSOE succession, left reordering, CIS error chosen); opinion, podcast and map pieces are filler; Council of State column folded into Other Headlines"},
+    {"headline": "Handelsblatt guardianship explainers x2, Stullensimulator, Asian markets; Tagesspiegel Nidal Hasan, Gotham Awards, Zwölf Apostel fee, Greens East-German caucus row, KI and humanities column", "section": "germany", "reason": "lifestyle, legal explainer, US/Australia items outside Germany; Greens East-German theme covered 30 Nov; publisher_pool_thin (Handelsblatt, Tagesspiegel only)"},
+    {"headline": "rbb24 Adventskalender x2, Estrel Tower, Spanish slug, driest-state autumn, TU maths occupation; Tagesspiegel Pergamon tickets; The Berliner tree plan", "section": "berlin", "reason": "advent and nature filler; Estrel covered 30 Nov; tree plan covered 29 Nov; TU occupation covered 27 Nov; Pergamon placed in Other Headlines"},
+    {"headline": "Economist watermarking and Spain housing leader, FT AI finance threat, Bain AI hacking, FT chip suppliers, Bloomberg markets wrap, Bartleby, Meta glasses thief, Canada AI cyberattack, Lagarde", "section": "world", "reason": "Spain belongs in Spain section; analysis, market and lifestyle pieces; Canada cyberattack, markets placed in Other Headlines; AI finance, watermarking and Lagarde used as Selected Reads"}
   ],
-  "notes": "Inbox dated 2026-11-30 (fresh), built via backup cron. Spain: post-election result, Sánchez, right's institutional power. Germany pool thin (Handelsblatt, Zeit, Tagesspiegel); Handelsblatt FDP item is a live blog with headline-level detail only. World regions: Africa/Middle East (Somalia, UAE), East Asia (South Korea). Older dedup (before 2026-11-16) and selected-reads entries (older than 5 briefings) not trimmed."
+  "notes": "Inbox dated 2026-12-01 (fresh), built via backup cron. Spain: PSOE succession, left reordering, CIS poll miss. Germany pool thin (Handelsblatt, Tagesspiegel); Börse and gas-plant items are headline-level detail only. World regions: Latin America (Venezuela), North America (OpenAI), Oceania (Australia). Older dedup (before 2026-11-17) and selected-reads entries (older than 5 briefings) not trimmed."
 }

@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-01
+
+- **spain-psoe-gestora-sanchez-resignation-succession** — EL PAÍS: Sánchez resigns as PSOE leader, caretaker committee talks, López favoured over Torró (section: spain)
+- **spain-frente-amplio-loses-million-votes-sovereigntists-gain** — eldiario.es: Frente Amplio loses a million votes, territorial left gains about 1.2m (section: spain)
+- **spain-cis-tezanos-poll-miss** — EL PAÍS: CIS gave PSOE ten-point lead, right wins by record margin (section: spain)
+- **germany-gas-power-plants-dunkelflaute-podcast** — Handelsblatt: government-funded gas plants for low wind/solar spells, expert critical (section: germany)
+- **germany-east-west-consumer-habits-pachnicke** — Tagesspiegel: consumer expert on east–west buying differences (section: germany)
+- **germany-boerse-ecb-rate-rise-euro-inflation** — Handelsblatt: investors weigh next rate rise, euro-zone flash inflation Tuesday (section: germany)
+- **berlin-union-challenge-laws-linke-berlin-afd-saxony-anhalt** — Tagesspiegel: CDU/CSU plan court challenges against unconstitutional laws (section: berlin)
+- **berlin-humboldt-uni-strike-until-friday** — rbb24: HU students strike against militarisation and cuts (section: berlin)
+- **berlin-neukoelln-advertising-tarp-tenants** — Tagesspiegel: Neukölln tenants unite after unapproved ad tarp covers building (section: berlin)
+- **world-machado-venezuela-expatriates-return** — The Guardian: Machado urges 8m emigrants to come home (section: world)
+- **world-openai-investor-doubts-funding-round** — Financial Times: OpenAI struggles to close round despite lower valuation (section: world)
+- **world-australia-pauses-anthropic-data-centre** — Nikkei Asia: Australia pauses Anthropic-backed data centre for impact review (section: world)
+
 ## 2026-11-30
 
 - **spain-election-result-pp-vox-186-seats** — EL PAÍS: PP 32.5% / 132 seats, PP–Vox 186, Vox +19, record turnout (section: spain)
