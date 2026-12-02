@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-02
+
+- **spain-sanchez-transition-team-feijoo** — eldiario.es: Sánchez offers Feijóo a ministerial transition team (Bolaños, Rubio), meeting before EU summit (section: spain)
+- **spain-pp-barons-vox-coalition** — EL PAÍS: PP barons urge Feijóo to bring Vox into government for stability (section: spain)
+- **spain-puigdemont-backs-feijoo-investiture** — EL PAÍS: Puigdemont wants PSOE to back Feijóo, prepares return to Barcelona (section: spain)
+- **germany-sparkassen-google-pay** — Handelsblatt: Sparkassen cards now usable in Google Pay (section: germany)
+- **germany-social-media-income-tax** — Handelsblatt: when small social-media earnings are taxable (section: germany)
+- **germany-nz-child-abuse-sentence** — Tagesspiegel/dpa: German sentenced to 2.5 years in New Zealand (section: germany)
+- **berlin-stabilitaetsrat-budget-emergency-thursday** — Tagesspiegel: Stability Council decides Thursday whether Berlin faces budget emergency (section: berlin)
+- **berlin-ankle-tags-24-gefaehrder** — rbb24: 24 ankle tags ordered under new police law, mostly domestic violence (section: berlin)
+- **berlin-library-staff-wellies-protest** — Tagesspiegel/dpa: Central and Regional Library staff protest decaying buildings (section: berlin)
+- **world-warren-buffett-dies-96** — EL PAÍS: Warren Buffett dies aged 96 (section: world)
+- **world-huang-admits-nvidia-chips-smuggled-china** — Financial Times: Huang admits chips smuggled into China at congressional hearing (section: world)
+- **world-india-el-nino-battery-storage** — Nikkei Asia: El Niño exposes India's lagging battery storage as hydropower falls (section: world)
+
 ## 2026-12-01
 
 - **spain-psoe-gestora-sanchez-resignation-succession** — EL PAÍS: Sánchez resigns as PSOE leader, caretaker committee talks, López favoured over Torró (section: spain)

@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-02
+
+- [How Buffett called Japan’s rally and BYD’s rise](https://www.ft.com/content/b3cf3554-02f6-4ce2-9e3b-2705d1a4ff60?syn-25a6b1a6=1) — Financial Times
+- [Are AI models putting cryptography at risk?](https://www.economist.com/science-and-technology/2026/12/01/are-ai-models-putting-cryptography-at-risk) — The Economist
+- [Trump’s Obsession With Renaming AI](https://www.theatlantic.com/newsletters/2026/12/trumps-name-change-obsession-super-intelligence/689617/?utm_source=feed) — The Atlantic
+- [‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry](https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry) — The Guardian
+
 ## 2026-12-01
 
 - [How AI became the biggest threat to global finance](https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1) — Financial Times

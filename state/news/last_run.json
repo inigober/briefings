@@ -1,18 +1,18 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-01",
-  "briefing_date": "2026-12-01",
-  "inbox_date": "2026-12-01",
+  "date": "2026-12-02",
+  "briefing_date": "2026-12-02",
+  "inbox_date": "2026-12-02",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-01.md",
-  "inbox_path": "inbox/news/2026-12-01-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-02.md",
+  "inbox_path": "inbox/news/2026-12-02-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Spain: eldiario.es Torró/Montero/López gestora, Ayuso 'respect' column, Sánchez Consejo de Estado column, Escolar podcast, 'Qué dictador más raro'; EL PAÍS 'best possible move', podcast, international record, vote-map keys", "section": "spain", "reason": "one theme per section (PSOE succession, left reordering, CIS error chosen); opinion, podcast and map pieces are filler; Council of State column folded into Other Headlines"},
-    {"headline": "Handelsblatt guardianship explainers x2, Stullensimulator, Asian markets; Tagesspiegel Nidal Hasan, Gotham Awards, Zwölf Apostel fee, Greens East-German caucus row, KI and humanities column", "section": "germany", "reason": "lifestyle, legal explainer, US/Australia items outside Germany; Greens East-German theme covered 30 Nov; publisher_pool_thin (Handelsblatt, Tagesspiegel only)"},
-    {"headline": "rbb24 Adventskalender x2, Estrel Tower, Spanish slug, driest-state autumn, TU maths occupation; Tagesspiegel Pergamon tickets; The Berliner tree plan", "section": "berlin", "reason": "advent and nature filler; Estrel covered 30 Nov; tree plan covered 29 Nov; TU occupation covered 27 Nov; Pergamon placed in Other Headlines"},
-    {"headline": "Economist watermarking and Spain housing leader, FT AI finance threat, Bain AI hacking, FT chip suppliers, Bloomberg markets wrap, Bartleby, Meta glasses thief, Canada AI cyberattack, Lagarde", "section": "world", "reason": "Spain belongs in Spain section; analysis, market and lifestyle pieces; Canada cyberattack, markets placed in Other Headlines; AI finance, watermarking and Lagarde used as Selected Reads"}
+    {"headline": "Spain: eldiario.es vote-by-income analysis, vote map, 'Qué será de España?' opinion, Ayuso strategy; EL PAÍS Sánchez 'ejemplar' handover (duplicate of transition story), Feijóo loyalty appeal (La Vanguardia), Albiol Catalan agenda, Buffett obituary", "section": "spain", "reason": "one theme per section (handover, PP–Vox coalition, Puigdemont chosen); analysis/opinion filler; Buffett moved to World; IU and vote analysis placed in Other Headlines"},
+    {"headline": "Handelsblatt Christbaum by bike, Asian markets, Huang x3 (Handelsblatt, Tagesspiegel x3); Tagesspiegel toddler biting, California storm, Trump ballroom donation, e-scooter referendum", "section": "germany", "reason": "lifestyle or US/Asia items outside Germany (Huang to World); e-scooter alliance is Berlin; publisher_pool_thin (Handelsblatt, Tagesspiegel only) and NZ conviction used as weak third item"},
+    {"headline": "Tagesspiegel weather, school deputy head side business, Spandau deaths, Silvester Ordnungsämter; rbb24 child bus death, World AIDS Day interview, bailiff training, Berlinale jury, Schöneberg shooting", "section": "berlin", "reason": "weather and one-off crime; Silvester and Berlinale placed in Other Headlines; Stabilitätsrat, ankle tags and library protest chosen as structural city-governance items"},
+    {"headline": "Economist Spain housing leader, watermarking (used 1 Dec), youngsters AI-proofing, China crossfire, Europe soft on Ukraine; FT BlackRock, Buffett/Japan; Bloomberg ringgit; Guardian Canada cyberattack, São Paulo; Nikkei Huang grilling (duplicate theme)", "section": "world", "reason": "Spain item belongs in Spain; Huang theme already chosen; markets and cyber items placed in Other Headlines; Buffett/Japan, cryptography, Atlantic and São Paulo used as Selected Reads"}
   ],
-  "notes": "Inbox dated 2026-12-01 (fresh), built via backup cron. Spain: PSOE succession, left reordering, CIS poll miss. Germany pool thin (Handelsblatt, Tagesspiegel); Börse and gas-plant items are headline-level detail only. World regions: Latin America (Venezuela), North America (OpenAI), Oceania (Australia). Older dedup (before 2026-11-17) and selected-reads entries (older than 5 briefings) not trimmed."
+  "notes": "Inbox dated 2026-12-02 (fresh), built via backup cron. Germany pool thin (Handelsblatt, Tagesspiegel only), so third Germany item is a weak dpa piece. World regions: North America (Buffett, Huang), East Asia (China chip smuggling), South Asia (India). Older dedup (before 2026-11-18) and selected-reads entries (older than 5 briefings) not trimmed."
 }
