@@ -2,22 +2,6 @@
   "started_at": "2026-08-04T00:00:00+00:00",
   "deliveries": [
     {
-      "path": "briefings/berlin-restaurants/2026-09-03.md",
-      "type": "berlin-restaurants",
-      "date": "2026-09-03",
-      "sent_at": "2026-09-03T08:05:36.953086+00:00",
-      "resend_id": "01a0664d-4bcb-77af-8ddf-01107524bdc0",
-      "subject": "🍽️ Berlin Restaurant Briefing — Week of 2026-09-03"
-    },
-    {
-      "path": "briefings/news/2026-09-04.md",
-      "type": "news",
-      "date": "2026-09-04",
-      "sent_at": "2026-09-04T04:36:12.316640+00:00",
-      "resend_id": "f6b8e4d9-47c6-4e37-8108-e6d4cf727695",
-      "subject": "📰 News Briefing — 4 September 2026"
-    },
-    {
       "path": "briefings/music-discovery/2026-09-04.md",
       "type": "music-discovery",
       "date": "2026-09-04",
@@ -1024,6 +1008,14 @@
       "sent_at": "2026-12-02T05:34:13.115625+00:00",
       "resend_id": "01a2353f-0801-788e-8f38-259e85c7ca88",
       "subject": "📰 News Briefing — 02 December 2026"
+    },
+    {
+      "path": "briefings/news/2026-12-03.md",
+      "type": "news",
+      "date": "2026-12-03",
+      "sent_at": "2026-12-03T05:35:01.674306+00:00",
+      "resend_id": "01a23a66-21f4-7ef5-b6ae-36c68784eadb",
+      "subject": "📰 News Briefing — 03 December 2026"
     }
   ]
 }
