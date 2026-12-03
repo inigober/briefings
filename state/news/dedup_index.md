@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-03
+
+- **spain-uco-asks-judge-investigate-sanchez-leire-diez** — eldiario.es: UCO asks Judge Pedraz to investigate acting PM Sánchez over Leire Díez network, 22 indications (section: spain)
+- **spain-vox-pact-with-pp-before-year-end** — La Vanguardia: Vox proposes government pact with PP before year-end, programme first (section: spain)
+- **spain-vox-remigracion-demand-sellner** — La Vanguardia: Vox "remigración" demand, Sellner's incentive-based scheme (section: spain)
+- **germany-energy-chaos-black-red-morning-briefing** — Handelsblatt: Morning Briefing on expensive fuel, scarce gas, coalition energy policy (section: germany)
+- **germany-altersvorsorgedepot-worth-it-column** — Tagesspiegel: columnist weighs new subsidised retirement-savings account, declines (section: germany)
+- **germany-suicide-numbers-rise-prevention** — Handelsblatt: suicides exceed road, drug and violence deaths combined, numbers rising (section: germany)
+- **berlin-berlintrend-spd-base-red-green-red-risk** — rbb24: BerlinTrend, SPD supporters still not behind red-green-red coalition (section: berlin)
+- **berlin-admin-buildings-rent-to-third-parties** — rbb24: renting parts of administrative buildings to cut renovation costs (section: berlin)
+- **berlin-prenzlauer-berg-flat-prices-falling** — Tagesspiegel: Prenzlauer Berg flat prices fall, "run on Berlin is over" (section: berlin)
+- **world-papua-violence-17-killed-independence-anniversary** — The Guardian: at least 17 killed in Papua unrest around 1 December anniversary (section: world)
+- **world-rapidus-postpones-ai-chip-mass-production** — Nikkei Asia: Rapidus postpones mass production of high-end AI chips (section: world)
+- **world-gambia-marble-voting-election** — The Guardian: Gambia's marble voting system ahead of election (section: world)
+
 ## 2026-12-02
 
 - **spain-sanchez-transition-team-feijoo** — eldiario.es: Sánchez offers Feijóo a ministerial transition team (Bolaños, Rubio), meeting before EU summit (section: spain)

@@ -1,18 +1,18 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-02",
-  "briefing_date": "2026-12-02",
-  "inbox_date": "2026-12-02",
+  "date": "2026-12-03",
+  "briefing_date": "2026-12-03",
+  "inbox_date": "2026-12-03",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-02.md",
-  "inbox_path": "inbox/news/2026-12-02-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-03.md",
+  "inbox_path": "inbox/news/2026-12-03-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Spain: eldiario.es vote-by-income analysis, vote map, 'Qué será de España?' opinion, Ayuso strategy; EL PAÍS Sánchez 'ejemplar' handover (duplicate of transition story), Feijóo loyalty appeal (La Vanguardia), Albiol Catalan agenda, Buffett obituary", "section": "spain", "reason": "one theme per section (handover, PP–Vox coalition, Puigdemont chosen); analysis/opinion filler; Buffett moved to World; IU and vote analysis placed in Other Headlines"},
-    {"headline": "Handelsblatt Christbaum by bike, Asian markets, Huang x3 (Handelsblatt, Tagesspiegel x3); Tagesspiegel toddler biting, California storm, Trump ballroom donation, e-scooter referendum", "section": "germany", "reason": "lifestyle or US/Asia items outside Germany (Huang to World); e-scooter alliance is Berlin; publisher_pool_thin (Handelsblatt, Tagesspiegel only) and NZ conviction used as weak third item"},
-    {"headline": "Tagesspiegel weather, school deputy head side business, Spandau deaths, Silvester Ordnungsämter; rbb24 child bus death, World AIDS Day interview, bailiff training, Berlinale jury, Schöneberg shooting", "section": "berlin", "reason": "weather and one-off crime; Silvester and Berlinale placed in Other Headlines; Stabilitätsrat, ankle tags and library protest chosen as structural city-governance items"},
-    {"headline": "Economist Spain housing leader, watermarking (used 1 Dec), youngsters AI-proofing, China crossfire, Europe soft on Ukraine; FT BlackRock, Buffett/Japan; Bloomberg ringgit; Guardian Canada cyberattack, São Paulo; Nikkei Huang grilling (duplicate theme)", "section": "world", "reason": "Spain item belongs in Spain; Huang theme already chosen; markets and cyber items placed in Other Headlines; Buffett/Japan, cryptography, Atlantic and São Paulo used as Selected Reads"}
+    {"headline": "eldiario.es PP–Vox regional-deal model, EL PAÍS Anticorrupción report, La Vanguardia UCO/Leire Díez explainer and Sánchez denial, opinion pieces (Resucitar a Sánchez, Abascal me lee la mente, Intxaurrondo), eldiario.es founder letter", "section": "spain", "reason": "one theme per section (UCO, PP–Vox talks, Vox demands); duplicates or opinion filler; Anticorrupción parked in Other Headlines"},
+    {"headline": "Handelsblatt Börse report, iPhone Duo displays, East Africa species, battery waste; Tagesspiegel restaurant review, Rockefeller tree, cinema listings, Ron Wood, Green caucus leadership (Berlin)", "section": "germany", "reason": "markets or lifestyle filler, non-German focus, or Berlin item; publisher_pool_thin (Handelsblatt, Tagesspiegel only); tech and science items placed in Other Headlines"},
+    {"headline": "Tagesspiegel shooting, weather, Knut anniversary, school trial year, emergency psychologist; rbb24 serial rapist verdict, Berlinale opener, Maßregelvollzug overcrowding, Dahlem villa", "section": "berlin", "reason": "one-off crime, weather, lifestyle or culture; Maßregelvollzug and Berlinale placed in Other Headlines"},
+    {"headline": "Economist cryptography, watermarking, Spain housing leader, youngsters AI-proofing, eggshells; FT Nobel committee, Aikido; Guardian art power list; Nikkei Nissan Chemical; Foreign Policy NATO and international law", "section": "world", "reason": "cryptography and watermarking used earlier as Selected Reads; Spain item belongs in Spain; science trivia; Europe-only items; Nobel, Nissan Chemical, NATO used as Selected Reads, Aikido in Other Headlines"}
   ],
-  "notes": "Inbox dated 2026-12-02 (fresh), built via backup cron. Germany pool thin (Handelsblatt, Tagesspiegel only), so third Germany item is a weak dpa piece. World regions: North America (Buffett, Huang), East Asia (China chip smuggling), South Asia (India). Older dedup (before 2026-11-18) and selected-reads entries (older than 5 briefings) not trimmed."
+  "notes": "Inbox dated 2026-12-03 (fresh), built via backup cron. Germany pool thin (Handelsblatt, Tagesspiegel only). World regions: Southeast Asia (Papua), East Asia (Japan), Africa (Gambia). Older dedup (before 2026-11-19) and selected-reads entries (older than 5 briefings) not trimmed (no shell available for bulk edits)."
 }

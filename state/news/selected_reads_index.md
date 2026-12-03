@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-03
+
+- [Russia’s Hybrid Warfare Divides NATO](https://foreignpolicy.com/2026/12/02/nato-russia-hybrid-warfare-attacks-drones-bomb-threats-ukraine/) — Foreign Policy
+- [Norway replaces head of Nobel Peace Prize committee](https://www.ft.com/content/8b634ddc-a486-48dc-83e9-65509bb289e6?syn-25a6b1a6=1) — Financial Times
+- [Nissan Chemical to make materials in China for local chip production](https://asia.nikkei.com/business/tech/semiconductors/nissan-chemical-to-make-materials-in-china-for-local-chip-production) — Nikkei Asia
+- [Companies are trialling ways to refill vehicles’ batteries as they drive](https://www.economist.com/science-and-technology/2026/12/02/companies-are-trialling-ways-to-refill-vehicles-batteries-as-they-drive) — The Economist
+
 ## 2026-12-02
 
 - [How Buffett called Japan’s rally and BYD’s rise](https://www.ft.com/content/b3cf3554-02f6-4ce2-9e3b-2705d1a4ff60?syn-25a6b1a6=1) — Financial Times
