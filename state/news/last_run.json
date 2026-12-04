@@ -1,18 +1,19 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-03",
-  "briefing_date": "2026-12-03",
-  "inbox_date": "2026-12-03",
+  "date": "2026-12-04",
+  "briefing_date": "2026-12-04",
+  "inbox_date": "2026-12-04",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-03.md",
-  "inbox_path": "inbox/news/2026-12-03-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-04.md",
+  "inbox_path": "inbox/news/2026-12-04-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "eldiario.es PP–Vox regional-deal model, EL PAÍS Anticorrupción report, La Vanguardia UCO/Leire Díez explainer and Sánchez denial, opinion pieces (Resucitar a Sánchez, Abascal me lee la mente, Intxaurrondo), eldiario.es founder letter", "section": "spain", "reason": "one theme per section (UCO, PP–Vox talks, Vox demands); duplicates or opinion filler; Anticorrupción parked in Other Headlines"},
-    {"headline": "Handelsblatt Börse report, iPhone Duo displays, East Africa species, battery waste; Tagesspiegel restaurant review, Rockefeller tree, cinema listings, Ron Wood, Green caucus leadership (Berlin)", "section": "germany", "reason": "markets or lifestyle filler, non-German focus, or Berlin item; publisher_pool_thin (Handelsblatt, Tagesspiegel only); tech and science items placed in Other Headlines"},
-    {"headline": "Tagesspiegel shooting, weather, Knut anniversary, school trial year, emergency psychologist; rbb24 serial rapist verdict, Berlinale opener, Maßregelvollzug overcrowding, Dahlem villa", "section": "berlin", "reason": "one-off crime, weather, lifestyle or culture; Maßregelvollzug and Berlinale placed in Other Headlines"},
-    {"headline": "Economist cryptography, watermarking, Spain housing leader, youngsters AI-proofing, eggshells; FT Nobel committee, Aikido; Guardian art power list; Nikkei Nissan Chemical; Foreign Policy NATO and international law", "section": "world", "reason": "cryptography and watermarking used earlier as Selected Reads; Spain item belongs in Spain; science trivia; Europe-only items; Nobel, Nissan Chemical, NATO used as Selected Reads, Aikido in Other Headlines"}
+    {"headline": "eldiario.es Sant Boi fire, Adelante Andalucía–Compromís group, La Vanguardia opinion columns (PP y Vox, Melancolía de Constantinopla), EL PAÍS Sant Climent Vox vote, PP economy-minister search", "section": "spain", "reason": "Sant Boi, group formation and PP economy search parked in Other Headlines; opinion columns and PP–Vox theme already heavily covered in recent briefings"},
+    {"headline": "EL PAÍS and La Vanguardia cryptography pieces, EL PAÍS opinion Encriptados vulnerables", "section": "spain", "reason": "global tech story, not Spain-focused; parked in Other Headlines; cryptography used as Selected Read on 2026-12-02"},
+    {"headline": "SZ Illner talk-show review, Handelsblatt Börse report, Dacia Striker, Peugeot 208 check, driving-ban ruling; Tagesspiegel therapist, albums, Russell Brand appeal, foot-size genetics", "section": "germany", "reason": "markets, motoring, lifestyle, culture or non-German filler; publisher_pool_thin (Handelsblatt, Tagesspiegel, one SZ review)"},
+    {"headline": "Tagesspiegel Silvester Ordnungsämter, Reinickendorf flat fire, Hermsdorf bus crash (Tagesspiegel, rbb24), Neukölln shooting (Tagesspiegel, Berliner Zeitung), Musikinstrumenten-Museum, Jennifer Lopez Waldbühne, Innenministerkonferenz homeless EU citizens", "section": "berlin", "reason": "one-off crime/accident, culture listings, or Silvester theme duplicate of firework-ban story; shooting and Innenministerkonferenz placed in Other Headlines"},
+    {"headline": "Economist eggshells, battery-refill trial, AI and war leader; FT/Economist encryption pieces", "section": "world", "reason": "science trivia, battery piece used 2026-12-03 as Selected Read, cryptography used 2026-12-02; AI-and-war leader placed in Other Headlines"}
   ],
-  "notes": "Inbox dated 2026-12-03 (fresh), built via backup cron. Germany pool thin (Handelsblatt, Tagesspiegel only). World regions: Southeast Asia (Papua), East Asia (Japan), Africa (Gambia). Older dedup (before 2026-11-19) and selected-reads entries (older than 5 briefings) not trimmed (no shell available for bulk edits)."
+  "notes": "Inbox dated 2026-12-04 (fresh), built via backup cron. Germany pool thin (Handelsblatt, Tagesspiegel only). World regions: North America (Canada), South Asia (India), East Asia (China). Older dedup (before 2026-11-20) and selected-reads entries (older than 5 briefings) not trimmed."
 }

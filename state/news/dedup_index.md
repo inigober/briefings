@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-04
+
+- **spain-supremo-annuls-cgpj-valencia-appointment-again** — eldiario.es: Supreme Court annuls for the second time CGPJ's appointment of López Tomás to head Valencia high court's administrative chamber (section: spain)
+- **spain-ayuso-teachers-resign-anonymous-complaints-strike** — EL PAÍS: 3 heads of studies and 16 department heads resign over Madrid rule on anonymous complaints about teachers discussing the strike (section: spain)
+- **spain-cjeu-backs-amnesty-jove-salvado** — La Vanguardia: EU Court of Justice backs amnesty for ERC's Jové and Salvadó (section: spain)
+- **germany-ev-kfz-steuer-draft** — Handelsblatt: finance ministry reportedly drafts vehicle tax for electric cars (section: germany)
+- **germany-budget-airlines-stable-fares-kerosene** — Handelsblatt: low-cost airlines keep fares stable despite jet-fuel costs (section: germany)
+- **germany-new-year-travel-boom** — Tagesspiegel: more Germans travel over New Year (section: germany)
+- **berlin-rheinmetall-plant-school-protest** — Tagesspiegel/dpa: protest against Rheinmetall weapon-parts plant next to a primary school (section: berlin)
+- **berlin-berlintrend-firework-ban-majority** — rbb24: BerlinTrend majority backs New Year firework ban (section: berlin)
+- **berlin-autobahn-gmbh-premium-cycle-route-neukoelln-treptow** — Tagesspiegel: Autobahn GmbH route between Neukölln and Treptow to open this year (section: berlin)
+- **world-canada-carney-drops-2030-emissions-target** — The Guardian: Carney ditches 2030 target, Commons passes fast-track infrastructure bill (section: world)
+- **world-india-rbi-50bp-rate-hike** — Nikkei Asia: RBI raises rates by 50 basis points as inflation bites (section: world)
+- **world-deepseek-moonshot-physical-ai** — Financial Times: DeepSeek and Moonshot push into physical AI for robots (section: world)
+
 ## 2026-12-03
 
 - **spain-uco-asks-judge-investigate-sanchez-leire-diez** — eldiario.es: UCO asks Judge Pedraz to investigate acting PM Sánchez over Leire Díez network, 22 indications (section: spain)

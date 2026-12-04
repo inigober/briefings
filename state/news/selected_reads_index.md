@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-04
+
+- [Detention of Nigerian journalists under cyberstalking law prompts outrage](https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo) — The Guardian
+- [EU conservatives to formalize break with center left on migration](https://www.politico.eu/article/eu-conservatives-break-socialists-epp-sd/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
+- [Is AI to blame for the graduate recession?](https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession) — The Economist
+- [Gold Falls Along With Stocks After Crypto-Driven Haven Rally](https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand) — Bloomberg
+
 ## 2026-12-03
 
 - [Russia’s Hybrid Warfare Divides NATO](https://foreignpolicy.com/2026/12/02/nato-russia-hybrid-warfare-attacks-drones-bomb-threats-ukraine/) — Foreign Policy
