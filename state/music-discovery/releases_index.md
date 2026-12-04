@@ -2,6 +2,19 @@
 
 Anti-repetition for weekly briefings. Append `artist — release` after each run; trim entries older than 12 weeks.
 
+## 2026-12-04
+
+- Jeku — Twisted Utopia
+- Jeff Parker ETA IVtet — The Way Out of Easy
+- Peach — PEACH011 - Galaxy Girl EP
+- Total Blue — Total Blue
+- Kalani — Rain Man LP
+- Wilson Tanner — 69
+- Erika de Casier — Still
+- CLOSE PROXIMITY — Every Body
+- Laurence Pike — Possible Utopias for Jazz Quintet
+- Sleep D — Electronic Arts
+
 ## 2026-11-27
 
 - Carmen Villain — Memoria
