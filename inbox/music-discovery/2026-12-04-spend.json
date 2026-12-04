@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "cap_usd": 2.0,
+  "spent_usd": 0.394326,
+  "estimated": true,
+  "cap_exceeded": false,
+  "calls": [
+    {
+      "section": "music_search",
+      "model": "gpt-6.1-sol",
+      "input_tokens": 76465,
+      "cached_tokens": 0,
+      "output_tokens": 8423,
+      "web_search_calls": 9,
+      "cost_usd": 0.32716,
+      "at": "2026-12-04T08:05:20.277379+00:00"
+    },
+    {
+      "section": "music_structure",
+      "model": "gpt-6.1-sol",
+      "input_tokens": 7053,
+      "cached_tokens": 0,
+      "output_tokens": 5306,
+      "web_search_calls": 0,
+      "cost_usd": 0.067166,
+      "at": "2026-12-04T08:06:42.435030+00:00"
+    }
+  ],
+  "last_run_at": "2026-12-04T08:06:42.435062+00:00"
+}
