@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-05
+
+- [Why Socialism Failed in Spain](https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election/) — Foreign Policy
+- [The rise of the populist right is not a mystery](https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1) — Financial Times
+- [Can ultra-processed foods be healthy?](https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy) — The Economist
+- [UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate](https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general) — The Guardian
+
 ## 2026-12-04
 
 - [Detention of Nigerian journalists under cyberstalking law prompts outrage](https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo) — The Guardian

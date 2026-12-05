@@ -1,19 +1,19 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-04",
-  "briefing_date": "2026-12-04",
-  "inbox_date": "2026-12-04",
+  "date": "2026-12-05",
+  "briefing_date": "2026-12-05",
+  "inbox_date": "2026-12-05",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-04.md",
-  "inbox_path": "inbox/news/2026-12-04-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-05.md",
+  "inbox_path": "inbox/news/2026-12-05-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "eldiario.es Sant Boi fire, Adelante Andalucía–Compromís group, La Vanguardia opinion columns (PP y Vox, Melancolía de Constantinopla), EL PAÍS Sant Climent Vox vote, PP economy-minister search", "section": "spain", "reason": "Sant Boi, group formation and PP economy search parked in Other Headlines; opinion columns and PP–Vox theme already heavily covered in recent briefings"},
-    {"headline": "EL PAÍS and La Vanguardia cryptography pieces, EL PAÍS opinion Encriptados vulnerables", "section": "spain", "reason": "global tech story, not Spain-focused; parked in Other Headlines; cryptography used as Selected Read on 2026-12-02"},
-    {"headline": "SZ Illner talk-show review, Handelsblatt Börse report, Dacia Striker, Peugeot 208 check, driving-ban ruling; Tagesspiegel therapist, albums, Russell Brand appeal, foot-size genetics", "section": "germany", "reason": "markets, motoring, lifestyle, culture or non-German filler; publisher_pool_thin (Handelsblatt, Tagesspiegel, one SZ review)"},
-    {"headline": "Tagesspiegel Silvester Ordnungsämter, Reinickendorf flat fire, Hermsdorf bus crash (Tagesspiegel, rbb24), Neukölln shooting (Tagesspiegel, Berliner Zeitung), Musikinstrumenten-Museum, Jennifer Lopez Waldbühne, Innenministerkonferenz homeless EU citizens", "section": "berlin", "reason": "one-off crime/accident, culture listings, or Silvester theme duplicate of firework-ban story; shooting and Innenministerkonferenz placed in Other Headlines"},
-    {"headline": "Economist eggshells, battery-refill trial, AI and war leader; FT/Economist encryption pieces", "section": "world", "reason": "science trivia, battery piece used 2026-12-03 as Selected Read, cryptography used 2026-12-02; AI-and-war leader placed in Other Headlines"}
+    {"headline": "eldiario.es Vox Almería 300-vote seat; EL PAÍS turnout street by street; opinion columns (Otro patriotismo, La corrupción de la democracia, Érase una vez una presidenta)", "section": "spain", "reason": "Almería recount duplicates the CERA-recount theme; turnout and opinion pieces are analysis/opinion; PP-Vox and Belarra items parked in Other Headlines"},
+    {"headline": "eldiario.es Ibex stake sales; EL PAÍS coalition management", "section": "spain", "reason": "same PP-government-economy theme as chosen spending-cuts story; Ibex sale parked in Other Headlines"},
+    {"headline": "Handelsblatt/Tagesspiegel Waltz, Pakistan mine, Kyiv attacks, Iran war newsblog; Carreras 80th birthday", "section": "germany", "reason": "international stories belong in World/Other Headlines; Carreras not Germany; publisher_pool_thin (Handelsblatt, Tagesspiegel only)"},
+    {"headline": "Berlin Blitzer, Peter Fox gig, Christmas market, gift guide, Pinneberg plates, money-laundering raids, Spandau killing, Hocke/Kunkel skating", "section": "berlin", "reason": "lifestyle, listings, sport, one-off crime or minor; raids and Spandau placed in Other Headlines"},
+    {"headline": "Economist ultra-processed foods, graduate recession, battery refill, eggshells, exercise newsletter; Nikkei Nvidia duplicate; UAE Sudan Quad", "section": "world", "reason": "science/health trivia or used in recent Selected Reads; Nvidia FT/Nikkei same theme; UAE-Sudan used as Selected Read and Other Headlines"}
   ],
-  "notes": "Inbox dated 2026-12-04 (fresh), built via backup cron. Germany pool thin (Handelsblatt, Tagesspiegel only). World regions: North America (Canada), South Asia (India), East Asia (China). Older dedup (before 2026-11-20) and selected-reads entries (older than 5 briefings) not trimmed."
+  "notes": "Inbox dated 2026-12-05 (fresh), built via backup cron. Germany pool thin (Handelsblatt, Tagesspiegel only). World regions: Latin America (Venezuela), East Asia/US (Nvidia/Taiwan), South Asia (Pakistan). Dedup entries older than 14 days (before 2026-11-21) not trimmed; selected-reads entries older than 5 briefings not trimmed."
 }

@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-05
+
+- **spain-psoe-takes-bng-seat-a-coruna-cera** — eldiario.es: CERA overseas-vote count gives PSOE the eighth A Coruña seat, taken from BNG (section: spain)
+- **spain-pp-vox-spending-cuts-budget-fantasy** — EL PAÍS: economists say PP/Vox spending-cut promises are a "budgetary fantasy" without touching pensions or health (section: spain)
+- **spain-pujol-son-convicted-family-cleared** — EL PAÍS: Jordi Pujol relieved as ruling convicts eldest son of tax crimes but exempts family from corruption (section: spain)
+- **germany-iw-forecast-growth-slows-2027** — Tagesspiegel/dpa: IW forecast, growth slows in 2027 (section: germany)
+- **germany-klingbeil-income-tax-reform-blockade** — Handelsblatt: Klingbeil warns against blocking income-tax reform; DGB vs Reiche on EEG (section: germany)
+- **germany-erikativ-comic-language** — Tagesspiegel/dpa: how the "Erikativ" shaped language (section: germany)
+- **berlin-hitler-bunker-demolition-internal-mails** — Tagesspiegel: internal mails show chief city planner overrode heritage-office warnings on bunker demolition (section: berlin)
+- **berlin-expropriation-poll-56-percent-against** — Berliner Zeitung: 56% of Berliners oppose red-green-red expropriation plans (section: berlin)
+- **berlin-ao-hostel-founder-tourism-lull** — Tagesspiegel: A&O founder on tourism lull, building Europe's largest hostel (section: berlin)
+- **world-venezuela-gonzalez-returns-exile** — The Guardian: Edmundo González returns to Venezuela after two years in exile (section: world)
+- **world-nvidia-filing-delay-taiwan-shipments** — Financial Times: Nvidia delays earnings filing while probing Taiwan shipments (section: world)
+- **world-pakistan-balochistan-copper-mine-hostages** — Handelsblatt: hostage-taking at copper mine in Balochistan (section: world)
+
 ## 2026-12-04
 
 - **spain-supremo-annuls-cgpj-valencia-appointment-again** — eldiario.es: Supreme Court annuls for the second time CGPJ's appointment of López Tomás to head Valencia high court's administrative chamber (section: spain)
