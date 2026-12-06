@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-06
+
+- **spain-pp-vox-social-rights-contrarreforma** — eldiario.es: "La España que viene" special on PP/Vox rollback of recent social-rights laws (section: spain)
+- **spain-pp-limits-vox-cabinet-defence** — EL PAÍS: PP's limits in talks with Vox; Vox may stay outside cabinet, ask for Defence (section: spain)
+- **spain-who-gave-pp-vox-victory-poor-neighbourhoods** — EL PAÍS: analysis of who delivered PP–Vox win, poor districts, abstainers, left defectors (section: spain)
+- **germany-exports-record-2026-europe-pillar** — Handelsblatt: German exports head for a record 2026 (section: germany)
+- **germany-pflege-applications-surge-before-reform** — Handelsblatt: care-benefit applications rise before long-term-care reform (section: germany)
+- **germany-jobcenter-cuts-ukrainians-income-check** — Die Zeit: job centres cut benefits for Ukrainians after income checks (section: germany)
+- **berlin-wegner-nationwide-firework-sales-ban** — Tagesspiegel/dpa: Wegner wants nationwide fireworks sales ban, not Berlin-only (section: berlin)
+- **berlin-mercedes-keeps-all-german-plants-marienfelde** — rbb24: Mercedes-Benz to keep all German plants for longer working hours (section: berlin)
+- **berlin-nazi-code-plates-pinneberg-vs-berlin** — Berliner Zeitung: Pinneberg pays up to €90 to swap far-right plates, Berlin does not (section: berlin)
+- **world-kenya-ol-pejeta-ceo-arrested-rhino-deaths** — The Guardian: Ol Pejeta CEO Justin Heath arrested over guns and trophies amid 17 rhino deaths (section: world)
+- **world-openai-anthropic-post-quantum-cryptography-2027** — Financial Times: OpenAI and Anthropic speed up post-quantum encryption switch (section: world)
+- **world-meloni-energy-aid-2027-reelection** — Bloomberg: Meloni pledges €2.5bn energy aid ahead of 2027 election (section: world)
+
 ## 2026-12-05
 
 - **spain-psoe-takes-bng-seat-a-coruna-cera** — eldiario.es: CERA overseas-vote count gives PSOE the eighth A Coruña seat, taken from BNG (section: spain)

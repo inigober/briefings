@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-06
+
+- [UK spy chief warns over Russian use of AI for ‘cognitive warfare’](https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1) — Financial Times
+- [EU considers forcing Big Oil to store carbon as a condition to keep selling fossil fuels](https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
+- [China’s electric vehicle price war is coming to Britain, Geely boss says](https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says) — The Guardian
+- [Well Informed newsletter: examining the “extreme exercise hypothesis”](https://www.economist.com/science-and-technology/2026/12/04/well-informed-newsletter-examining-the-extreme-exercise-hypothesis) — The Economist
+
 ## 2026-12-05
 
 - [Why Socialism Failed in Spain](https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election/) — Foreign Policy
