@@ -1,21 +1,20 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-06",
-  "briefing_date": "2026-12-06",
-  "inbox_date": "2026-12-06",
+  "date": "2026-12-07",
+  "briefing_date": "2026-12-07",
+  "inbox_date": "2026-12-07",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-06.md",
-  "inbox_path": "inbox/news/2026-12-06-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-07.md",
+  "inbox_path": "inbox/news/2026-12-07-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "eldiario.es 'La España que viene' companions (migrants, women's rights, immigration opinion), 'El milagro de la UCO'", "section": "spain", "reason": "same PP/Vox rollback theme as chosen eldiario.es story, or opinion/newsletter; publisher diversity kept via EL PAÍS"},
-    {"headline": "EL PAÍS Euskadi exception, 'de imperio a gestoría', 'Qué dirá la historia sobre Pedro Sánchez', MAGA/Franco", "section": "spain", "reason": "same election-aftermath theme as chosen EL PAÍS items or opinion; Franco/MAGA and Sánchez retrospective parked in Other Headlines"},
-    {"headline": "Tagesspiegel Mangione apology; Zeit Ralph Siegel obituary, car accident, Freiburg–Hoffenheim football, emigrant podcast; Handelsblatt white Christmas, ESA astronauts", "section": "germany", "reason": "Mangione is US news (Other Headlines); celebrity, sport, one-off accident or lifestyle; Handelsblatt carmakers analysis folded into exports story; dm pharmacy ruling not selected"},
-    {"headline": "Berliner Zeitung expropriation poll 56%", "section": "berlin", "reason": "already covered 2026-12-05 (dedup)"},
-    {"headline": "Tagesspiegel Wegner firework ban (second item), white Christmas, shopping Sunday, VBKI; Neukölln bar shooting; Lichtenberg fire; Dune premiere; weather", "section": "berlin", "reason": "duplicate theme, lifestyle, listings, one-off crime or weather; Neukölln shooting parked in Other Headlines"},
-    {"headline": "Economist ultra-processed foods, graduate recession; Foreign Policy Why Socialism Failed in Spain", "section": "world", "reason": "already used in recent Selected Reads (blocked); Spain item duplicates Spain section"},
-    {"headline": "Politico Mélenchon/Lisnard, EU carbon storage, FT MI6 cognitive warfare, FT bankers on AI risk, Guardian Geely", "section": "world", "reason": "Europe-only or UK-focused when ≥2 non-European regions needed; placed in Other Headlines or Selected Reads"}
+    {"headline": "eldiario.es 'La España que viene' education, housing, podcast, landlords opinion", "section": "spain", "reason": "same PP/Vox rollback theme as chosen CGPJ story (dedup 2026-12-06), or opinion/podcast; publisher_cap"},
+    {"headline": "EL PAÍS Feijóo presses Abascal; derechización ideológica; Sito Miñanco", "section": "spain", "reason": "PP/Vox coalition and post-election analysis duplicate 2026-12-06 entries; Feijóo item parked in Other Headlines; Miñanco is a one-off feature"},
+    {"headline": "Handelsblatt Risikolebensversicherung, markets, tech lifespan; Tagesspiegel smokers, Trödeln, Katy Perry; Zeit Beer birthday", "section": "germany", "reason": "service/lifestyle, celebrity or sport; publisher_pool_thin (Handelsblatt, Tagesspiegel only); Eisenkot is World"},
+    {"headline": "Tagesspiegel dog returns, HU professor trial, Chanukka with Merz, Berlin-Bashing, Glamour checkpoint; rbb24 skating, crashes, fire, supermarket robbery, Neukölln shooting", "section": "berlin", "reason": "one-off crime, sport, lifestyle or event; Neukölln shooting and Chanukka parked in Other Headlines"},
+    {"headline": "Economist ultra-processed foods, extreme exercise; Foreign Policy Why Socialism Failed in Spain; Guardian Geely", "section": "world", "reason": "already in recent Selected Reads (blocked within 5 briefings)"},
+    {"headline": "Nikkei Bangladesh investment, Nikon chip tools; Character.AI; Guardian Barbados memorial", "section": "world", "reason": "thin headline-only summaries or used in Selected Reads / Other Headlines; Europe-only fake-call story used in Selected Reads"}
   ],
-  "notes": "Inbox dated 2026-12-06 (fresh), built via backup cron. Germany pool thin (Handelsblatt, Zeit; Zeit item has headline-only summary). World regions: Africa (Kenya), US/global tech (OpenAI/Anthropic), Europe (Italy). Dedup entries older than 14 days (before 2026-11-22) not trimmed; selected-reads entries older than 5 briefings not trimmed."
+  "notes": "Inbox dated 2026-12-07 (fresh), built via backup cron. Germany pool thin (Handelsblatt, Tagesspiegel; publisher_pool_thin). World regions: Middle East (Israel), Africa (Ghana), East Asia (China). Dedup entries older than 14 days (before 2026-11-23) not trimmed; selected-reads entries older than 5 briefings not trimmed."
 }

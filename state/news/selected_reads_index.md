@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-07
+
+- [Russia Cites Fake Phone Call to Nix European Role in Peace Talks](https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/) — Foreign Policy
+- [If Character.AI is sold, who protects the private chats of its global users?](https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds) — Rest of World
+- [Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers](https://asia.nikkei.com/business/retail/japan-s-don-quijote-owner-pushes-low-priced-food-as-inflation-hits-shoppers) — Nikkei Asia
+- [Thousands flock to Cuban beach in search of shipwreck's washed-up goods](https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima) — The Guardian
+
 ## 2026-12-06
 
 - [UK spy chief warns over Russian use of AI for ‘cognitive warfare’](https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1) — Financial Times

@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-07
+
+- **spain-pp-cgpj-judges-elect-12-of-20** — eldiario.es: Feijóo promises law letting judges elect 12 of 20 CGPJ members (section: spain)
+- **spain-post-quantum-cryptography-eu-race** — EL PAÍS: Spain and EU speed up post-quantum cryptography after US alert (section: spain)
+- **spain-perlora-francoist-holiday-town-privatisation** — EL PAÍS: Perlora (Asturias) private tourism management proposal contested (section: spain)
+- **germany-wadephul-china-ukraine-peace** — Handelsblatt: Wadephul presses China on Ukraine peace in Beijing (section: germany)
+- **germany-kuendigung-paper-form** — Handelsblatt: termination notices must still arrive on paper (section: germany)
+- **germany-tenhagen-finance-50-plus** — Tagesspiegel: Tenhagen on finances after 50 (section: germany)
+- **berlin-vergesellschaftung-business-warnings** — rbb24: business warns socialisation debate deters investors and lenders (section: berlin)
+- **berlin-oberschule-transition-parent-survey** — Tagesspiegel: parents' council survey on secondary-school allocation (section: berlin)
+- **berlin-stasi-murder-friedrichstrasse-bgh** — Tagesspiegel/dpa: BGH reviews 1974 Stasi killing conviction (section: berlin)
+- **world-eisenkot-minority-government-israel** — EL PAÍS: Eisenkot announces emergency minority government to replace Netanyahu (section: world)
+- **world-a7-ghana-gold-for-oil** — Financial Times: Russia's A7 met senior Ghanaians over gold-for-oil deal (section: world)
+- **world-china-fujian-tunnel-fire** — The Guardian: 26 killed in Fujian expressway tunnel truck fire (section: world)
+
 ## 2026-12-06
 
 - **spain-pp-vox-social-rights-contrarreforma** — eldiario.es: "La España que viene" special on PP/Vox rollback of recent social-rights laws (section: spain)
