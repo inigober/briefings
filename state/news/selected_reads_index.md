@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-08
+
+- [Investment-grade inflation](https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1) — Financial Times
+- [AI could cut car crash simulations to seconds, OpenAI rival Mistral says](https://asia.nikkei.com/business/technology/artificial-intelligence/ai-could-cut-car-crash-simulations-to-seconds-openai-rival-mistral-says) — Nikkei Asia
+- [A Medicaid Fraud Scandal Ripples Through a Community](https://www.newyorker.com/magazine/2026/12/14/a-medicaid-fraud-scandal-ripples-through-a-community) — The New Yorker
+- [‘Black people are on the outskirts’: map project reveals racial segregation in Brazil](https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil) — The Guardian
+
 ## 2026-12-07
 
 - [Russia Cites Fake Phone Call to Nix European Role in Peace Talks](https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/) — Foreign Policy

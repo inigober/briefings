@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-08
+
+- **spain-pp-vox-electoral-system-commission** — La Vanguardia: PP and Vox to create commission investigating the electoral system (section: spain)
+- **spain-stv-gestion-mazon-aide-pp-alicante-contracts** — eldiario.es: STV Gestión, ex-lobbying employer of Mazón's chief of staff, profits from PP Alicante contracts (section: spain)
+- **spain-rooral-benarraba-remote-workers** — EL PAÍS: Rooral digital nomads revive Benarrabá, Málaga (section: spain)
+- **germany-apple-app-developer-centre-berlin** — Handelsblatt: Apple opens first European app-developer centre in Berlin, Munich sites (section: germany)
+- **germany-budget-savings-hit-women-study** — Tagesspiegel: study says budget cuts to parental, housing and care benefits fall mainly on women (section: germany)
+- **germany-antisemitism-commissioner-von-schulbein** — Tagesspiegel: new antisemitism commissioner says situation worst yet (section: germany)
+- **berlin-senate-expo-2035-new-bid** — Tagesspiegel/dpa: Senate wants to host Expo 2035 after Brandenburg plan failed (section: berlin)
+- **berlin-charite-verdi-pay-talks-broken-off** — rbb24: Charité–Verdi pay talks broken off (section: berlin)
+- **berlin-erfurter-obdach-shelter-closes** — Tagesspiegel: Schöneberg homeless shelter to close after cockroach and asbestos report (section: berlin)
+- **world-china-exports-jump-third** — Financial Times: China's exports jump by a third despite EU and US pushback (section: world)
+- **world-vietnam-trump-tower-hanoi-trade-deal** — The New York Times: Vietnam unveils $919m Trump Tower while seeking trade deal (section: world)
+- **world-east-africans-trapped-yemen** — The Guardian: east African migrants stranded in Yemen as fighting resumes (section: world)
+
 ## 2026-12-07
 
 - **spain-pp-cgpj-judges-elect-12-of-20** — eldiario.es: Feijóo promises law letting judges elect 12 of 20 CGPJ members (section: spain)

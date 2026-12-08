@@ -1,20 +1,20 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-07",
-  "briefing_date": "2026-12-07",
-  "inbox_date": "2026-12-07",
+  "date": "2026-12-08",
+  "briefing_date": "2026-12-08",
+  "inbox_date": "2026-12-08",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-07.md",
-  "inbox_path": "inbox/news/2026-12-07-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-08.md",
+  "inbox_path": "inbox/news/2026-12-08-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "eldiario.es 'La España que viene' education, housing, podcast, landlords opinion", "section": "spain", "reason": "same PP/Vox rollback theme as chosen CGPJ story (dedup 2026-12-06), or opinion/podcast; publisher_cap"},
-    {"headline": "EL PAÍS Feijóo presses Abascal; derechización ideológica; Sito Miñanco", "section": "spain", "reason": "PP/Vox coalition and post-election analysis duplicate 2026-12-06 entries; Feijóo item parked in Other Headlines; Miñanco is a one-off feature"},
-    {"headline": "Handelsblatt Risikolebensversicherung, markets, tech lifespan; Tagesspiegel smokers, Trödeln, Katy Perry; Zeit Beer birthday", "section": "germany", "reason": "service/lifestyle, celebrity or sport; publisher_pool_thin (Handelsblatt, Tagesspiegel only); Eisenkot is World"},
-    {"headline": "Tagesspiegel dog returns, HU professor trial, Chanukka with Merz, Berlin-Bashing, Glamour checkpoint; rbb24 skating, crashes, fire, supermarket robbery, Neukölln shooting", "section": "berlin", "reason": "one-off crime, sport, lifestyle or event; Neukölln shooting and Chanukka parked in Other Headlines"},
-    {"headline": "Economist ultra-processed foods, extreme exercise; Foreign Policy Why Socialism Failed in Spain; Guardian Geely", "section": "world", "reason": "already in recent Selected Reads (blocked within 5 briefings)"},
-    {"headline": "Nikkei Bangladesh investment, Nikon chip tools; Character.AI; Guardian Barbados memorial", "section": "world", "reason": "thin headline-only summaries or used in Selected Reads / Other Headlines; Europe-only fake-call story used in Selected Reads"}
+    {"headline": "eldiario.es opinion pieces (La motosierra al ralentí, A la Constitución no se le puede dejar sin pensión), AOC 2028 profile", "section": "spain", "reason": "opinion, same PP/Vox fiscal/rollback theme as 2026-12-05/06 entries, or non-Spain topic"},
+    {"headline": "EL PAÍS Miñanco ruling, Meta moderator lawsuit, tie fashion, Chaves interview, institutional distrust column", "section": "spain", "reason": "one-off crime/lifestyle/opinion; Miñanco parked in Other Headlines; publisher_cap on EL PAÍS"},
+    {"headline": "Handelsblatt Iran-war Hormuz tankers; US State Department hack", "section": "germany", "reason": "geographic fit: Middle East/US stories belong in World; parked in Other Headlines"},
+    {"headline": "Handelsblatt Dacia Striker road test, Altersvorsorgedepot podcast, Hihi bird; Tagesspiegel Lebkuchen test, ice warning", "section": "germany", "reason": "service/lifestyle/weather; Altersvorsorgedepot covered 2026-12-03; publisher_pool_thin (Handelsblatt, Tagesspiegel only)"},
+    {"headline": "rbb24 Gatow government jet, Chanukka with Merz, A12 jam (Brandenburg), clothing containers, diphtheria vaccination; Tagesspiegel Teltow canal bridge, Kita study, gun gangs, gift guide", "section": "berlin", "reason": "lifestyle, event, Brandenburg, or lower novelty; gun gangs parked in Other Headlines; gift guide excluded by avoid_unless_material"},
+    {"headline": "FT AI encryption warnings, chip smuggling via Europe, Trump Ukraine aid threat, Bolloré; Economist newsletters; Bloomberg RBA", "section": "world", "reason": "post-quantum encryption covered 2026-12-06/07; Europe-only or paywalled newsletter; chip smuggling and Ukraine aid parked in Other Headlines or Selected Reads"}
   ],
-  "notes": "Inbox dated 2026-12-07 (fresh), built via backup cron. Germany pool thin (Handelsblatt, Tagesspiegel; publisher_pool_thin). World regions: Middle East (Israel), Africa (Ghana), East Asia (China). Dedup entries older than 14 days (before 2026-11-23) not trimmed; selected-reads entries older than 5 briefings not trimmed."
+  "notes": "Inbox dated 2026-12-08 (fresh), built via backup cron. Germany and Berlin pools thin on publishers (publisher_pool_thin: Germany Handelsblatt/Tagesspiegel only). World regions: East Asia (China), Southeast Asia (Vietnam), Middle East/Africa (Yemen). Dedup entries older than 14 days (before 2026-11-24) not trimmed; selected-reads entries older than 5 briefings not trimmed."
 }
