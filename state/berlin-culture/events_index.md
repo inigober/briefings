@@ -141,3 +141,8 @@ Tracks recommended events/exhibitions to avoid repeating across weekly briefings
 2026-12-01 | performing_arts | Murat Önen: PROVA | Neue Nationalgalerie | https://www.indexberlin.com/events/list/46772/murat-onen-prova
 2026-12-01 | performing_arts | Felisha Carénage — Double Dresser | Galerie im Turm | https://www.indexberlin.com/events/list/46764/double-dresser
 2026-12-01 | wildcards | Die Kraft des Messianischen. Alternativen zum Jetzt | Jüdisches Museum Berlin | https://www.indexberlin.com/events/list/46615/die-kraft-des-messianischen-alternativen-zum-jetzt-vivian-liska-und-gertrud-koch-im-gesprach
+2026-12-08 | top_picks | Worlds in Repair | Kunstquartier Bethanien, Studio 1 | https://www.indexberlin.com/exhibitions/list/46870/worlds-in-repair
+2026-12-08 | top_picks | Zweiland | Radialsystem, Halle | https://www.radialsystem.de/en/veranstaltungen/zweiland-12-2026/
+2026-12-08 | top_picks | Bethan Huws | Neuer Berliner Kunstverein (n.b.k.), Showroom | https://www.nbk.org/de/ausstellungen/huws
+2026-12-08 | music | Sintonia 2026 Attunement III: Tuce Alba + Mo'ong & Bilawa | silent green Kulturquartier, Kuppelhalle | https://www.silent-green.net/en/programme/detail/sintonia-2026-attunement-iii?cHash=3a1769a8288037dc7e705fb94b457447&tx_news_pi1%5Bday%5D=9&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026
+2026-12-08 | music | KONTEXT pres. Rezzett + Ludwig Wandinger | silent green Kulturquartier, Kuppelhalle | https://www.silent-green.net/en/programme/detail/kontext-pres-rezzett-ludwig-wandinger?cHash=d06539c259f74b1f00b1ef4573987d39&tx_news_pi1%5Bday%5D=11&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026

@@ -1,36 +1,37 @@
 {
   "briefing_type": "berlin-culture",
-  "date": "2026-12-01",
-  "briefing_date": "2026-12-01",
-  "inbox_date": "2026-12-01",
-  "week_start": "2026-12-02",
-  "week_end": "2026-12-08",
+  "date": "2026-12-08",
+  "briefing_date": "2026-12-08",
+  "inbox_date": "2026-12-08",
+  "week_start": "2026-12-09",
+  "week_end": "2026-12-15",
   "status": "success",
-  "briefing_path": "briefings/berlin-culture/2026-12-01.md",
-  "inbox_path": "inbox/berlin-culture/2026-12-01-synthesis.json",
-  "items_count": 6,
+  "briefing_path": "briefings/berlin-culture/2026-12-08.md",
+  "inbox_path": "inbox/berlin-culture/2026-12-08-synthesis.json",
+  "items_count": 5,
   "section_counts": {
     "top_picks": 3,
     "exhibitions": 0,
     "film": 0,
-    "performing_arts": 2,
-    "music": 0,
-    "wildcards": 1,
+    "performing_arts": 0,
+    "music": 2,
+    "wildcards": 0,
     "advance_radar": 0
   },
-  "thin_sections": [],
-  "omitted_sections": ["exhibitions", "film", "music", "advance_radar"],
+  "thin_sections": ["music"],
+  "omitted_sections": ["exhibitions", "film", "performing_arts", "wildcards", "advance_radar"],
   "validation_warnings": [
     "Section 'exhibitions' has 0 entries (style minimum 4)",
     "Section 'film' has 0 entries (style minimum 2)",
-    "Section 'music' has 0 entries (style minimum 3)"
+    "Section 'performing_arts' has 0 entries (style minimum 2)",
+    "Section 'music' has 2 entries (style minimum 3)",
+    "Section 'wildcards' has 0 entries (style minimum 1)"
   ],
   "dropped_missing_end_dates": [],
   "calendar_fills": [
-    {"title": "Felisha Carénage — Double Dresser", "section": "performing_arts", "official_url": "https://www.indexberlin.com/events/list/46764/double-dresser"},
-    {"title": "Murat Önen: PROVA", "section": "performing_arts", "official_url": "https://www.indexberlin.com/events/list/46772/murat-onen-prova"}
+    {"title": "Worlds in Repair", "section": "top_picks", "official_url": "https://www.indexberlin.com/exhibitions/list/46870/worlds-in-repair"}
   ],
-  "calendar_fill_notes": "Ebensperger exhibition rows not used: the feed attributes every listing to that venue, so venue and descriptions are unreliable. Silent green music rows rejected by venue/series cap (Dedicated Play already used) or unverified odd times (07:30, 08:00). Advance Radar rows (9-12 Dec) had no descriptions and were left out.",
-  "verification_fetches": 6,
-  "notes": "Inbox listed Zapruder opening 4 Dec 19:00; the n.b.k. page gives a 5 Dec 2026 start and no opening time, so only the 5 Dec start is stated. Venues for Önen, Carénage and the Messianic talk were taken from the INDEX pages (Neue Nationalgalerie, Galerie im Turm, Jüdisches Museum)."
+  "calendar_fill_notes": "Ebensperger exhibition rows not used: the feed attributes every listing to that venue, so venue and descriptions are unreliable. domizil records 30 years (12 Dec, silent green) is a strong fit but was left out by the 2-per-venue cap (Sintonia and KONTEXT already used). Ryuichi Sakamoto at Hamburger Bahnhof skipped: featured in earlier briefings and the inbox has no closing date. Other feed talks (Spike artist talk, Leyla Yenirce, Sol Calero, etc.) not fetched; several belong to the Worlds in Repair programme already covered by one entry.",
+  "verification_fetches": 7,
+  "notes": "Zweiland dates and times taken from the Radialsystem page (10-13 Dec); inbox 'dates' field listed only 11 Dec. Worlds in Repair run dates (11-22 Dec) taken from the INDEX exhibition page 46870, which was not in the inbox; the page lists opening hours only to 21 Dec."
 }
