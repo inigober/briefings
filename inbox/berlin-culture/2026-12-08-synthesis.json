@@ -1,0 +1,535 @@
+{
+  "briefing_type": "berlin-culture",
+  "date": "2026-12-08",
+  "week_start": "2026-12-09",
+  "week_end": "2026-12-15",
+  "week_label": "December 9–15, 2026",
+  "source_raw": "inbox/berlin-culture/2026-12-08-raw.json",
+  "built_at": "2026-12-08T08:07:52.243267+00:00",
+  "model": "gpt-6.1-sol",
+  "raw_item_count": 91,
+  "section_counts": {
+    "exhibitions": 4,
+    "film": 0,
+    "performing_arts": 1,
+    "music": 4,
+    "wildcards": 4,
+    "advance_radar": 2
+  },
+  "items": [
+    {
+      "id": "bethan-huws-nbk-2026",
+      "topic_ids": [
+        "exhibitions",
+        "conceptual-art",
+        "research-based-practice"
+      ],
+      "title": "Bethan Huws",
+      "venue": "Neuer Berliner Kunstverein (n.b.k.), Showroom",
+      "dates": "2026-12-05–2027-02-07",
+      "times": "Exhibition-specific hours unverified; general Showroom hours: Tuesday–Friday 12:00–18:00, Thursday until 20:00.",
+      "artists": [
+        "Bethan Huws"
+      ],
+      "official_url": "https://www.nbk.org/de/ausstellungen/huws",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Newly opened, research-led conceptual installation juxtaposing Duchamp's artworks and notes with dictionaries, encyclopedias and art-historical material. Overlaps the briefing window; not an upcoming opening or closing-soon exhibition.",
+      "ingestion_source": "openai",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "ryuichi-sakamoto-hamburger-bahnhof-2026",
+      "topic_ids": [
+        "exhibitions",
+        "sound-art",
+        "audiovisual-installation"
+      ],
+      "title": "Ryuichi Sakamoto — seeing sound, hearing time",
+      "venue": "Hamburger Bahnhof – Nationalgalerie der Gegenwart",
+      "dates": "28 March 2023",
+      "times": "December 9–13 and 15: 10:00–18:00; last admission 17:30. Closed December 14.",
+      "artists": [
+        "Ryuichi Sakamoto",
+        "Shiro Takatani",
+        "Carsten Nicolai",
+        "Apichatpong Weerasethakul"
+      ],
+      "official_url": "https://www.smb.museum/en/exhibitions/detail/ryuichi-sakamoto/",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Seven works across five large-scale installations connect spatial sound, experimental music, film and visual art. Strong artistic fit for ambient and audiovisual interests, though without opening-week or closing-soon urgency.",
+      "ingestion_source": "openai",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": true
+    },
+    {
+      "id": "index-berlin-html-exhibitions-b08c203888",
+      "topic_ids": [
+        "exhibitions"
+      ],
+      "title": "Let’s Unicorn",
+      "venue": "Ebensperger",
+      "dates": "until February 6, 2027",
+      "times": "",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/exhibitions/list/45147/let-s-unicorn",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "INDEX Berlin listing (fewdays) — until February 6, 2027",
+      "ingestion_source": "index_berlin_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-html-exhibitions-65ce777e6c",
+      "topic_ids": [
+        "exhibitions"
+      ],
+      "title": "The Noise of the Sun",
+      "venue": "Ebensperger",
+      "dates": "until February 6, 2027",
+      "times": "",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/exhibitions/list/45161/the-noise-of-the-sun",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "INDEX Berlin listing (fewdays) — until February 6, 2027",
+      "ingestion_source": "index_berlin_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "zweiland-radialsystem-2026-12",
+      "topic_ids": [
+        "performing_arts",
+        "contemporary-dance",
+        "borders"
+      ],
+      "title": "Zweiland",
+      "venue": "Radialsystem, Halle",
+      "dates": "11 December 2026",
+      "times": "December 10–12: 20:00; December 13: 16:00 and 20:00. Duration approximately 65 minutes.",
+      "artists": [
+        "Sasha Waltz",
+        "Sasha Waltz & Guests"
+      ],
+      "official_url": "https://www.radialsystem.de/en/veranstaltungen/zweiland-12-2026/",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Contemporary dance examining German identity, borders and transgression through surreal choreography, everyday situations and German songs. Restaged with a new generation of dancers in August 2026; the complete December schedule is verified on the year-matched event page.",
+      "ingestion_source": "openai",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "sintonia-attunement-iii-2026-12-09",
+      "topic_ids": [
+        "music",
+        "experimental-electronic",
+        "electroacoustic"
+      ],
+      "title": "Sintonia 2026 Attunement III: Tuce Alba + Mo’ong & Bilawa",
+      "venue": "silent green Kulturquartier, Kuppelhalle",
+      "dates": "2026-12-09",
+      "times": "Doors 19:00; concert 20:00.",
+      "artists": [
+        "Tuce Alba",
+        "Mo’ong Santoso Pribadi",
+        "Bilawa Ade Respati"
+      ],
+      "official_url": "https://www.silent-green.net/en/programme/detail/sintonia-2026-attunement-iii?cHash=3a1769a8288037dc7e705fb94b457447&tx_news_pi1%5Bday%5D=9&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Ney, modular synthesis, feedback and bass meet an audiovisual post-gamelan performance using algorithmic sound, processed samples and synthetic drones. Distinct from the previously recommended Attunement II.",
+      "ingestion_source": "openai",
+      "series_id": "sintonia-2026",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "kontext-rezzett-ludwig-wandinger-2026-12-11",
+      "topic_ids": [
+        "music",
+        "experimental-electronic",
+        "improvisation"
+      ],
+      "title": "KONTEXT pres. Rezzett + Ludwig Wandinger",
+      "venue": "silent green Kulturquartier, Kuppelhalle",
+      "dates": "2026-12-11",
+      "times": "Doors 19:00; concert 20:00.",
+      "artists": [
+        "Rezzett",
+        "Ludwig Wandinger"
+      ],
+      "official_url": "https://www.silent-green.net/en/programme/detail/kontext-pres-rezzett-ludwig-wandinger?cHash=d06539c259f74b1f00b1ef4573987d39&tx_news_pi1%5Bday%5D=11&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Rezzett's distorted electronics span jungle, techno, grime and ambience; Wandinger presents unreleased material for extended drum kit and electronics. Strong experimental-concert crossover rather than a generic club night.",
+      "ingestion_source": "openai",
+      "series_id": "kontext",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "silent-green-html-music-4c24a3757e",
+      "topic_ids": [
+        "music"
+      ],
+      "title": "30 years domizil records",
+      "venue": "Silent Green (Kuppelhalle)",
+      "dates": "12 December 2026",
+      "times": "07:00",
+      "artists": [],
+      "official_url": "https://www.silent-green.net/en/programme/detail/1996-30-jahre-domizil-records-evenings-with-friends?tx_news_pi1%5Bday%5D=12&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026&cHash=889b4105140cca55ffad1cb0528f3769",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Silent Green programme — 12 December 2026",
+      "ingestion_source": "silent_green_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "silent-green-html-music-beeab5663e",
+      "topic_ids": [
+        "music"
+      ],
+      "title": "Elegie für das letzte Licht – Book launch",
+      "venue": "Silent Green (Kuppelhalle)",
+      "dates": "",
+      "times": "07:30",
+      "artists": [],
+      "official_url": "https://www.silent-green.net/en/programme/detail/elegie-fuer-das-letzte-licht?tx_news_pi1%5Bday%5D=1&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026&cHash=73b84cc0ec836f577ff3b90b98aa50b6",
+      "closing_soon": false,
+      "verified": false,
+      "url_live": true,
+      "why_candidate": "Silent Green programme — see venue page",
+      "ingestion_source": "silent_green_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-041faeb490",
+      "topic_ids": [
+        "wildcards"
+      ],
+      "title": "Gašper Kunšič",
+      "venue": "Leipziger Str. 47 / Entrance Jerusalemer Str. 10117 Berlin",
+      "dates": "09 December 2026",
+      "times": "18:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46371/n-a",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Gašper Kunšič",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-ac65a9eb1a",
+      "topic_ids": [
+        "wildcards"
+      ],
+      "title": "Johannes Raimann",
+      "venue": "Leipziger Str. 58 10117 Berlin",
+      "dates": "09 December 2026",
+      "times": "19:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46571/n-a",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Johannes Raimann",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-8d1cf67bec",
+      "topic_ids": [
+        "wildcards"
+      ],
+      "title": "Spike Artist Talk: Sofia Defino Leiby\\, “Press Y to Remember”",
+      "venue": "Torstr. 1 10119 Berlin",
+      "dates": "09 December 2026",
+      "times": "19:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46939/spike-artist-talk-sofia-defino-leiby-press-y-to-remember",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Spike Artist Talk: Sofia Defino Leiby\\, “Press Y to Remember”",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-f64747a6d9",
+      "topic_ids": [
+        "wildcards"
+      ],
+      "title": "Artist Talk with Leyla Yenirce",
+      "venue": "Karl-Marx-Allee 45 10178 Berlin",
+      "dates": "10 December 2026",
+      "times": "18:30",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46783/artist-talk-with-leyla-yenirce",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Artist Talk with Leyla Yenirce",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-fbaa9b2dec",
+      "topic_ids": [
+        "advance_radar"
+      ],
+      "title": "Sophie Yukiko & ZOE BODEN",
+      "venue": "Stresemannstr. 29 10963 Berlin",
+      "dates": "17 December 2026",
+      "times": "",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46683/boden",
+      "closing_soon": false,
+      "verified": false,
+      "url_live": true,
+      "why_candidate": "Sophie Yukiko & ZOE BODEN",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-af276e6f7c",
+      "topic_ids": [
+        "advance_radar"
+      ],
+      "title": "Sheena McGrandles all over you",
+      "venue": "Stresemannstr. 29 10963 Berlin",
+      "dates": "18 December 2026",
+      "times": "",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46686/all-over-you",
+      "closing_soon": false,
+      "verified": false,
+      "url_live": true,
+      "why_candidate": "Sheena McGrandles all over you",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    }
+  ],
+  "editorial_context": {
+    "rejected_candidates": [
+      {
+        "id": "index-berlin-html-exhibitions-53941d1351",
+        "title": "Kinder des Olymp",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-430a6a0de3",
+        "title": "A Bug’s Life",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-726fffa6d6",
+        "title": "Mnemosyne.Atlas.Läb #35 \"Atmosphere\". Panel 70 and Group show",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-7939fe7fb7",
+        "title": "repertoire",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-26eb68ea5d",
+        "title": "Fracture – Ausstellung zum 22. Kunstpreis des Haus am Kleistpark",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-cd2e505b78",
+        "title": "Black Swallow Sucking Dirt",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-ecb31ae54c",
+        "title": "Ironic Curtain. Works from 1966 to 1990",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-80badb0b6a",
+        "title": "nothing personal. but there will be signs…",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-cff466d45b",
+        "title": "Ich denke nicht daran, Euch zu stellen.",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-eeb70bb482",
+        "title": "For further information, please contact the gallery.",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-67c4c90f61",
+        "title": "Fotoperformance",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-c33cff7ada",
+        "title": "Kollaaaps",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-c04ef11ca6",
+        "title": "Der Elch vom Hansaplatz",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-33c3e07667",
+        "title": "BPA// Exhibition 2026",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-ab77863185",
+        "title": "Total Loss Ghost",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-fa5ab2ddd7",
+        "title": "The Zapruder Effect. Four Investigations",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "silent-green-html-music-33635b0554",
+        "title": "Dedicated Play Festival",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "dedicated-play-festival",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-4a23d81599",
+        "title": "Mississippi Records pres. A People’s History of Music",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green"
+      },
+      {
+        "id": "silent-green-html-music-44cc4cb57e",
+        "title": "Sonic Matters VII – Independent Label Market",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Betonhalle)"
+      },
+      {
+        "id": "silent-green-html-music-55eaf79f86",
+        "title": "Mink pres. Return To Sender",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-37f2c42da2",
+        "title": "LAKE [memory]",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-a4899a22a0",
+        "title": "da Googie + Cara Tivey",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      }
+    ],
+    "diversification_caps": {
+      "max_per_venue": 2,
+      "max_per_series": 1
+    },
+    "missing_end_date_count": 1,
+    "note": "Pre-ranked with venue/series/event de-duplication across sections. Synthesis must still apply one-event-one-slot and Top Picks cross-reference rules. Items with missing_end_date:true need a closing date from the official page; if still unknown, drop the pick and log it (python scripts/culture_missing_end_log.py)."
+  },
+  "note": "Token-light culture slice for synthesis. Items with verified:true passed pre-fetch URL/schedule checks; synthesis spot-checks only unverified Top Picks and closing-soon items."
+}
