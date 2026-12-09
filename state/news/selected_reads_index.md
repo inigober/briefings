@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-09
+
+- [Investors bet on higher interest rates into 2029](https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1) — Financial Times
+- [Where Europe still has an edge in the global tech race](https://www.politico.eu/article/europe-technology-ai-microchips-politico-28-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
+- [The Climate Issue newsletter: The greatest geoscientific show on Earth](https://www.economist.com/science-and-technology/2026/12/07/the-climate-issue-newsletter-the-greatest-geoscientific-show-on-earth) — The Economist
+- [Aussie-Kiwi Dollar Has Peaked on Rate Split, Strategists Say](https://www.bloomberg.com/news/articles/2026-12-09/aussie-kiwi-dollar-has-peaked-on-rate-split-strategists-say) — Bloomberg
+
 ## 2026-12-08
 
 - [Investment-grade inflation](https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1) — Financial Times

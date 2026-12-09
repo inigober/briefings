@@ -1,20 +1,18 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-08",
-  "briefing_date": "2026-12-08",
-  "inbox_date": "2026-12-08",
+  "date": "2026-12-09",
+  "briefing_date": "2026-12-09",
+  "inbox_date": "2026-12-09",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-08.md",
-  "inbox_path": "inbox/news/2026-12-08-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-09.md",
+  "inbox_path": "inbox/news/2026-12-09-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "eldiario.es opinion pieces (La motosierra al ralentí, A la Constitución no se le puede dejar sin pensión), AOC 2028 profile", "section": "spain", "reason": "opinion, same PP/Vox fiscal/rollback theme as 2026-12-05/06 entries, or non-Spain topic"},
-    {"headline": "EL PAÍS Miñanco ruling, Meta moderator lawsuit, tie fashion, Chaves interview, institutional distrust column", "section": "spain", "reason": "one-off crime/lifestyle/opinion; Miñanco parked in Other Headlines; publisher_cap on EL PAÍS"},
-    {"headline": "Handelsblatt Iran-war Hormuz tankers; US State Department hack", "section": "germany", "reason": "geographic fit: Middle East/US stories belong in World; parked in Other Headlines"},
-    {"headline": "Handelsblatt Dacia Striker road test, Altersvorsorgedepot podcast, Hihi bird; Tagesspiegel Lebkuchen test, ice warning", "section": "germany", "reason": "service/lifestyle/weather; Altersvorsorgedepot covered 2026-12-03; publisher_pool_thin (Handelsblatt, Tagesspiegel only)"},
-    {"headline": "rbb24 Gatow government jet, Chanukka with Merz, A12 jam (Brandenburg), clothing containers, diphtheria vaccination; Tagesspiegel Teltow canal bridge, Kita study, gun gangs, gift guide", "section": "berlin", "reason": "lifestyle, event, Brandenburg, or lower novelty; gun gangs parked in Other Headlines; gift guide excluded by avoid_unless_material"},
-    {"headline": "FT AI encryption warnings, chip smuggling via Europe, Trump Ukraine aid threat, Bolloré; Economist newsletters; Bloomberg RBA", "section": "world", "reason": "post-quantum encryption covered 2026-12-06/07; Europe-only or paywalled newsletter; chip smuggling and Ukraine aid parked in Other Headlines or Selected Reads"}
+    {"headline": "eldiario.es ultra organisations, Alvise funding, Rajoy/Tándem atestados, Sanjuán interview; EL PAÍS Congress rules, opinion columns", "section": "spain", "reason": "publisher_cap / opinion / lower novelty; ultra groups, Rajoy and Alvise parked in Other Headlines; PP–Vox theme limited to one slot"},
+    {"headline": "Handelsblatt Söder reaction, markets reports (Wall Street, DAX, Asia), Kenfo podcast; Zeit A19 accident; Tagesspiegel AfD-ban scientists, Checkpoint Poller, MH370", "section": "germany", "reason": "one Saxony-Anhalt theme per section; market reports and crime/service items low novelty; Söder parked in Other Headlines"},
+    {"headline": "Tagesspiegel Regierungsflieger museum, HiFi shop, Regionalliga reform; rbb24 Saxony-Anhalt demos, professor conviction, Brandenburg/Berlin ministers, ex-police fraud", "section": "berlin", "reason": "lifestyle, sport, or crime filler; AfD-ban theme already used once; IHK Namibia flights parked in Other Headlines"},
+    {"headline": "Guardian Brazil segregation map, Tusk vs president, Politico tech edge, Polymarket, Economist Substack/Bartleby newsletters", "section": "world", "reason": "Brazil piece already a 2026-12-08 Selected Read; Europe-only or paywalled newsletter; Tusk and Polymarket parked in Other Headlines; Politico used as Selected Read"}
   ],
-  "notes": "Inbox dated 2026-12-08 (fresh), built via backup cron. Germany and Berlin pools thin on publishers (publisher_pool_thin: Germany Handelsblatt/Tagesspiegel only). World regions: East Asia (China), Southeast Asia (Vietnam), Middle East/Africa (Yemen). Dedup entries older than 14 days (before 2026-11-24) not trimmed; selected-reads entries older than 5 briefings not trimmed."
+  "notes": "Fresh inbox dated 2026-12-09, built via backup cron. Publishers: Germany and Berlin pools thin (Handelsblatt/Tagesspiegel, Tagesspiegel/rbb24). World regions: North America (Fed), South Asia (India), Oceania (NZ). Dedup entries older than 14 days and selected-reads entries older than 5 briefings not trimmed."
 }

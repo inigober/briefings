@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-09
+
+- **spain-vox-silence-rule-pp-negotiation** — EL PAÍS: Vox orders officials silent on PP talks, some urge Abascal to take vice-presidency (section: spain)
+- **spain-psoe-opposition-strategy-congress-after-may** — EL PAÍS: PSOE caretaker committee builds opposition strategy, congress delay gains ground (section: spain)
+- **spain-madrid-sermas-underfunding-audit** — eldiario.es: Madrid comptroller calls health underfunding a habitual practice (section: spain)
+- **germany-merz-greets-siegmund-afd-premier** — Tagesspiegel/dpa: Merz to meet Saxony-Anhalt's AfD premier Siegmund on Thursday (section: germany)
+- **germany-thyssenkrupp-results-dividend-flat** — Handelsblatt: Thyssenkrupp lifts operating profit, dividend unchanged; Dürr cuts forecast (section: germany)
+- **germany-christmas-market-attack-fear-psychiatrist** — Tagesspiegel: Charité psychiatrist on unease at secured Christmas markets (section: germany)
+- **berlin-russian-fake-news-berlin-election-cdu** — Tagesspiegel: Russian actors behind fake news around Berlin election, CDU main target (section: berlin)
+- **berlin-states-afd-ban-review-bundesrat** — rbb24: Berlin and other states want AfD ban examined, Brandenburg undecided (section: berlin)
+- **berlin-bierpinsel-owner-misses-facade-deadline** — rbb24: Bierpinsel owner lets safety deadline pass, district to enforce (section: berlin)
+- **world-trump-aide-harp-emails-fed-rate-cut** — Financial Times: Trump aide Natalie Harp emailed Fed officials to demand rate cut (section: world)
+- **world-india-schools-ai-skills-demand** — Nikkei Asia: Indian schools and training firms rush to meet AI-skills demand (section: world)
+- **world-new-zealand-emissions-plan-unlawful** — The Guardian: NZ High Court rules emissions plan unlawful (section: world)
+
 ## 2026-12-08
 
 - **spain-pp-vox-electoral-system-commission** — La Vanguardia: PP and Vox to create commission investigating the electoral system (section: spain)
