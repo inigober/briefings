@@ -1,18 +1,18 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-09",
-  "briefing_date": "2026-12-09",
-  "inbox_date": "2026-12-09",
+  "date": "2026-12-10",
+  "briefing_date": "2026-12-10",
+  "inbox_date": "2026-12-10",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-09.md",
-  "inbox_path": "inbox/news/2026-12-09-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-10.md",
+  "inbox_path": "inbox/news/2026-12-10-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "eldiario.es ultra organisations, Alvise funding, Rajoy/Tándem atestados, Sanjuán interview; EL PAÍS Congress rules, opinion columns", "section": "spain", "reason": "publisher_cap / opinion / lower novelty; ultra groups, Rajoy and Alvise parked in Other Headlines; PP–Vox theme limited to one slot"},
-    {"headline": "Handelsblatt Söder reaction, markets reports (Wall Street, DAX, Asia), Kenfo podcast; Zeit A19 accident; Tagesspiegel AfD-ban scientists, Checkpoint Poller, MH370", "section": "germany", "reason": "one Saxony-Anhalt theme per section; market reports and crime/service items low novelty; Söder parked in Other Headlines"},
-    {"headline": "Tagesspiegel Regierungsflieger museum, HiFi shop, Regionalliga reform; rbb24 Saxony-Anhalt demos, professor conviction, Brandenburg/Berlin ministers, ex-police fraud", "section": "berlin", "reason": "lifestyle, sport, or crime filler; AfD-ban theme already used once; IHK Namibia flights parked in Other Headlines"},
-    {"headline": "Guardian Brazil segregation map, Tusk vs president, Politico tech edge, Polymarket, Economist Substack/Bartleby newsletters", "section": "world", "reason": "Brazil piece already a 2026-12-08 Selected Read; Europe-only or paywalled newsletter; Tusk and Polymarket parked in Other Headlines; Politico used as Selected Read"}
+    {"headline": "La Vanguardia: Vox foundation Disenso calls for a 'well-understood coalition'; eldiario.es Feijóo caretaker contracts, PSOE succession timing and podcast; EL PAÍS Kiko Llaneras podcast, Germany–Spain far-right podcast; Barça/Dani Alves", "section": "spain", "reason": "PP–Vox coalition theme limited to one slot per section; PSOE succession already covered 2026-12-09; podcasts, sport/crime low novelty; pensions piece chosen for theme variety"},
+    {"headline": "Handelsblatt/Tagesspiegel cardiac-arrest explainer, cystitis explainer; Tagesspiegel bestseller list, classical-music tips, Nußberger human-rights interview, exile-writer feature; Zeit regional events and fire briefs", "section": "germany", "reason": "service/lifestyle/culture filler or regional briefs; Fed market report moved to World for geographic fit"},
+    {"headline": "Tagesspiegel/dpa Bernau power outage and school closures; rbb24 BER online-lawsuit test, Berlin Wall World Heritage, Peter Kurth, Union stadium lights; Tagesspiegel Scheuer toll trial", "section": "berlin", "reason": "Bernau and Brandenburg court items are off-area; Union lights is sport; Wall heritage, Kurth and Scheuer parked in Other Headlines"},
+    {"headline": "Economist newsletters, film-taste study, NASA pictures, Substack, bitcoin and US tech-spying pieces; Guardian Sudan/Hamdok, Harvard/M23, elephant butchery; FT Huang opinion", "section": "world", "reason": "paywalled/low-novelty newsletters; Sudan and M23 parked in Other Headlines to keep three publishers; elephant and Huang pieces used as Selected Reads; publisher_pool not thin"}
   ],
-  "notes": "Fresh inbox dated 2026-12-09, built via backup cron. Publishers: Germany and Berlin pools thin (Handelsblatt/Tagesspiegel, Tagesspiegel/rbb24). World regions: North America (Fed), South Asia (India), Oceania (NZ). Dedup entries older than 14 days and selected-reads entries older than 5 briefings not trimmed."
+  "notes": "Fresh inbox dated 2026-12-10, built via backup cron. Publishers: Spain eldiario.es x2 + EL PAÍS; Germany Tagesspiegel, Handelsblatt, EL PAÍS; Berlin Tagesspiegel, rbb24, The Berliner; World Handelsblatt, The Guardian, Financial Times. World regions: North America (Fed, Apollo/Nvidia), Latin America (Colombia). Dedup entries older than 14 days and selected-reads entries older than 5 briefings not trimmed."
 }

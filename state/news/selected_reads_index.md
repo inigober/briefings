@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-10
+
+- [Jensen Huang was not too big to fail. Neither is the AI trade](https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1) — Financial Times
+- [Thai AI startup led by grandson of CP tycoon eyes mid-2027 IPO](https://asia.nikkei.com/business/startups/thai-ai-startup-led-by-grandson-of-cp-tycoon-eyes-mid-2027-ipo) — Nikkei Asia
+- [A Security Researcher Broke Claude With Beyoncé Lyrics](https://www.theatlantic.com/technology/2026/12/jailbreaker-ai-copyright-beyonce-lyrics/689677/?utm_source=feed) — The Atlantic
+- [Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia](https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar) — The Guardian
+
 ## 2026-12-09
 
 - [Investors bet on higher interest rates into 2029](https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1) — Financial Times

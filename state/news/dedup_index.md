@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-10
+
+- **spain-pp-clash-caretaker-government-handover-cni** — eldiario.es: Feijóo demands full handover briefings incl. confidential CNI files before designation (section: spain)
+- **spain-abascal-paris-rome-madrid-ultra-axis** — EL PAÍS: Abascal wants Feijóo's government in a Le Pen–Meloni–Vox axis against the EU (section: spain)
+- **spain-vox-pensions-chollo-retiring-spain** — eldiario.es: Buxadé shares La Gaceta piece on the "bargain" of retiring in Spain (section: spain)
+- **germany-fruehrente-dgb-vs-employers** — Tagesspiegel: DGB's Körzell and employer chief Kampeter on early retirement (section: germany)
+- **germany-ai-chatbot-personal-data-advertising-ruling** — Handelsblatt/dpa: ruling on using personal chat data for advertising (section: germany)
+- **germany-bsw-breaks-cordon-sanitaire-saxony-anhalt** — EL PAÍS: BSW crucial in opening power to AfD in Saxony-Anhalt (section: germany)
+- **berlin-schulamt-fake-address-primary-school-registration** — Tagesspiegel: district offices probe families faking addresses for primary-school places (section: berlin)
+- **berlin-aykal-green-mayor-steglitz-zehlendorf** — rbb24: Urban Aykal elected Green mayor of Steglitz-Zehlendorf (section: berlin)
+- **berlin-first-queer-homeless-overnight-shelter-kreuzberg** — The Berliner: first overnight shelter for queer homeless people opens (section: berlin)
+- **world-fed-raises-rates-broadcom-asia-stocks** — Handelsblatt: Fed raises rates as expected, Broadcom outlook lifts Asian markets (section: world)
+- **world-colombia-president-helicopter-drone-attack-pasto** — The Guardian: De la Espriella says helicopter targeted in drone attack, one dead (section: world)
+- **world-apollo-rowan-nvidia-ai-investment-boom-risk** — Financial Times: Apollo's Rowan warns Nvidia turmoil could undermine AI boom (section: world)
+
 ## 2026-12-09
 
 - **spain-vox-silence-rule-pp-negotiation** — EL PAÍS: Vox orders officials silent on PP talks, some urge Abascal to take vice-presidency (section: spain)
