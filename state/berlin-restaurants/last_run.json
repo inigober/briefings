@@ -1,17 +1,18 @@
 {
   "briefing_type": "berlin-restaurants",
-  "date": "2026-12-03",
+  "date": "2026-12-10",
   "status": "success",
-  "briefing_path": "briefings/berlin-restaurants/2026-12-03.md",
-  "inbox_path": "inbox/berlin-restaurants/2026-12-03-synthesis.json",
-  "verified_count": 16,
-  "selected_count": 5,
+  "briefing_path": "briefings/berlin-restaurants/2026-12-10.md",
+  "inbox_path": "inbox/berlin-restaurants/2026-12-10-synthesis.json",
+  "verified_count": 17,
+  "selected_count": 6,
   "selected_restaurants": [
-    "Nutts Thai Kitchen",
-    "Warung Beruang",
-    "El-Reda",
-    "La Pecora Nera",
-    "Irma la Douce"
+    "Fu Li Lai",
+    "Nußbaumerin",
+    "Berkis Imbiss",
+    "Theke",
+    "Humbaba",
+    "Loumi"
   ],
-  "notes": "5 entries from 16 verified inbox items; the pool was thin after the 10-week window removed 10 repeats. Excluded repeats: Shaniu's, Lon Men's, Tianfuzius, Chon Thong, Doyum Grillhaus, Salhino, Sarajevo, Fine Bagels, Pamfilya. Bruno excluded: Google Maps name (Schmaus & Plausch) does not match and no rating/hours, so identity is uncertain. Loumi not used (max one fine dining; Irma la Douce chosen). Nutts Thai Kitchen Hours line omitted (03:00 opening is a data glitch). Openings list empty, so the openings section was omitted and openings_reported.json left unchanged. Neighborhoods: Friedrichshain, Prenzlauer Berg, Moabit, Neukölln, Tiergarten."
+  "notes": "6 entries from 17 verified inbox items; 11 items were repeats within the 10-week window (Kongfu Chili, Lon Men's, Chon Thong, Papaya Mum, Nusantara, Nutts, Salhino, Doyum, Malakeh, La Pecora Nera, Irma la Douce). Loumi chosen as the single fine dining entry. Openings list empty, so the openings section was omitted and openings_reported.json left unchanged. Neighborhoods: Steglitz, Charlottenburg, Schöneberg, Wedding, Moabit, Kreuzberg."
 }

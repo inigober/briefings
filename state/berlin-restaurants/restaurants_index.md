@@ -4,16 +4,6 @@ Tracks restaurants already covered in weekly Berlin restaurant briefings. Trim e
 
 <!-- Format: YYYY-MM-DD | name | neighborhood | google_maps_url -->
 
-2026-09-24 | Khao Soi | Neukölln | https://maps.google.com/?cid=9604530647532537398&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-09-24 | Meet You | Charlottenburg | https://maps.google.com/?cid=17428014459240498453&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-09-24 | Mira | Neukölln | https://maps.google.com/?cid=13164128406963470813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-09-24 | Sabor a mí | Friedrichshain | https://maps.google.com/?cid=12374683917197371925&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-10-01 | Mr. Noodle Chen | Wedding | https://maps.google.com/?cid=1077236137200459133&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-10-01 | Chuan Garden 川园 | Mitte | https://maps.google.com/?cid=3614477287672776716&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-10-01 | Mercan | Kreuzberg | https://maps.google.com/?cid=11770093415398915802&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-10-01 | Ni's Restaurant | Mitte | https://maps.google.com/?cid=9208310204966926796&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-10-01 | La Bolognina | Neukölln | https://maps.google.com/?cid=9807831381490708821&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-10-01 | Matthias | Prenzlauer Berg | https://maps.google.com/?cid=1288939486448576811&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-10-08 | Chon Thong | Charlottenburg | https://maps.google.com/?cid=2216611833988736610&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-10-08 | Sara & Gogi | Charlottenburg | https://maps.google.com/?cid=8854182376057681088&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-10-08 | Akcaabat Saray Köfte | Kreuzberg | https://maps.google.com/?cid=5464399245513953153&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -72,3 +62,9 @@ Tracks restaurants already covered in weekly Berlin restaurant briefings. Trim e
 2026-12-03 | El-Reda | Moabit | https://maps.google.com/?cid=7673253916481811750&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-12-03 | La Pecora Nera | Neukölln | https://maps.google.com/?cid=9815152515668923177&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-12-03 | Irma la Douce | Tiergarten | https://maps.google.com/?cid=9023868700438546404&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-10 | Fu Li Lai | Steglitz | https://maps.google.com/?cid=9315743648325898124&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-10 | Nußbaumerin | Charlottenburg | https://maps.google.com/?cid=7276535455919983554&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-10 | Berkis Imbiss | Schöneberg | https://maps.google.com/?cid=14271470409000541610&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-10 | Theke | Wedding | https://maps.google.com/?cid=185732555823402141&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-10 | Humbaba | Moabit | https://maps.google.com/?cid=12810863486234152422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-10 | Loumi | Kreuzberg | https://maps.google.com/?cid=11932174364994117585&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
