@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-11
+
+- [China takes aim at Europe’s last shipbuilding stronghold](https://www.ft.com/content/4c932a00-0728-4e28-9d3d-ea9b2997341f?syn-25a6b1a6=1) — Financial Times
+- [The case against a zero-sum AI race](https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds) — Rest of World
+- [Andy Burnham wrestles with his 10-year manifesto](https://www.politico.eu/article/andy-burnham-wrestles-with-10-year-manifesto-britain-secrecy-strategy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
+- [TSMC housewives turn entrepreneurs in Arizona makeover](https://asia.nikkei.com/business/technology/tsmc-housewives-turn-entrepreneurs-in-arizona-makeover) — Nikkei Asia
+
 ## 2026-12-10
 
 - [Jensen Huang was not too big to fail. Neither is the AI trade](https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1) — Financial Times

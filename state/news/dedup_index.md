@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-11
+
+- **spain-pedraz-defers-sanchez-probe-cerdan-january** — eldiario.es: Judge Pedraz questions Cerdán in January before deciding on a case against Sánchez (section: spain)
+- **spain-esm-bank-bailout-penultimate-payment** — eldiario.es: Spain pays €3.6bn, penultimate repayment of €41.3bn ESM bank bailout (section: spain)
+- **spain-julieta-smallest-lung-transplant-la-paz** — EL PAÍS: La Paz hospital transplants the world's smallest lungs to six-month-old Julieta (section: spain)
+- **germany-two-realities-economy-morning-briefing** — Handelsblatt: Morning Briefing on Germany's two economic realities (section: germany)
+- **germany-schwesig-spd-chair-co-leader-search** — Tagesspiegel: Schwesig wants SPD chair, who is co-leader (section: germany)
+- **germany-oxfam-g20-billionaires-richer** — Tagesspiegel/dpa: Oxfam says G20 billionaires keep getting richer (section: germany)
+- **berlin-filips-linke-mayor-treptow-koepenick** — rbb24: Guido Filips (Linke) succeeds Oliver Igel as Treptow-Köpenick mayor (section: berlin)
+- **berlin-hitler-bunker-petition-hamburg-owners** — Tagesspiegel: petition to save Hitler bunker, Hamburg family owners keep demolition plans (section: berlin)
+- **berlin-cdu-evers-afd-brandmauer-debate** — Tagesspiegel: Berlin CDU wrestles with AfD firewall after Saxony-Anhalt (section: berlin)
+- **world-eisenkot-coalition-deal-ultra-orthodox-vote** — Handelsblatt: Eisenkot seals coalition deal with ultra-Orthodox ahead of government vote (section: world)
+- **world-us-shutdown-looms-saturday-stopgap-expires** — Tagesspiegel/dpa: US stopgap budget expires Saturday, shutdown risk (section: world)
+- **world-sudan-starvation-weapon-cir-report-mcneill** — The Guardian: UK minister condemns starvation as weapon in Sudan after CIR report (section: world)
+
 ## 2026-12-10
 
 - **spain-pp-clash-caretaker-government-handover-cni** — eldiario.es: Feijóo demands full handover briefings incl. confidential CNI files before designation (section: spain)
