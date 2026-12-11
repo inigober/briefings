@@ -2,6 +2,19 @@
 
 Anti-repetition for weekly briefings. Append `artist — release` after each run; trim entries older than 12 weeks.
 
+## 2026-12-11
+
+- CCL — Plot Twist
+- Aldonna — Girls From Mars [SEMID023]
+- Returning Sweetness — Longevity Eyebrow
+- Fennesz — Mosaic
+- MEROPE — Vėjula
+- Abul Mogard — Quiet Pieces
+- Mata Disk — LFH/Proxy
+- Adam Pits — Grounded EP
+- Ouri — Frame of a Fauna
+- Various Artists — 9FINITY001
+
 ## 2026-12-04
 
 - Jeku — Twisted Utopia
