@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-12
+
+- [Bessent’s market interventions fade as investors bet against ‘the house’](https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1) — Financial Times
+- [Hacker Exposes Security Flaws in Six Countries’ Immigration Systems](https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/) — Foreign Policy
+- [EU approves new sanctions on Russian athletes, ex-fighters, crypto](https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
+- [How to stave off a cryptographic crisis](https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis) — The Economist
+
 ## 2026-12-11
 
 - [China takes aim at Europe’s last shipbuilding stronghold](https://www.ft.com/content/4c932a00-0728-4e28-9d3d-ea9b2997341f?syn-25a6b1a6=1) — Financial Times

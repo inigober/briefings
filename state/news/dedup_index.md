@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-12
+
+- **spain-pp-venezuela-sanctions-delcy-rodriguez-brussels** — EL PAÍS: PP demands EU keep sanctions on Delcy Rodríguez, confusion in Brussels (section: spain)
+- **spain-audiencia-nacional-suspends-franco-foundation-extinction** — eldiario.es: National Court suspends order to dissolve Franco Foundation (section: spain)
+- **spain-dani-alves-acquittal-victims-heroic-behaviour** — eldiario.es: experts on Alves acquittal and victims' credibility (section: spain)
+- **germany-post-branch-network-gaps** — Handelsblatt: Post branch network has gaps despite parcel stations (section: germany)
+- **germany-pflegereform-postpones-problems** — Die Zeit: care reform only postpones problems (section: germany)
+- **germany-glasfaser-few-switchers-pay-more** — Handelsblatt: study, few would pay more for fibre (section: germany)
+- **berlin-rrg-internal-security-nine-disputes** — Tagesspiegel: red-green-red split on internal security (section: berlin)
+- **berlin-rigaer-94-eviction-police-prepare** — Tagesspiegel/dpa: police restrictions ahead of Rigaer Straße flat clearances (section: berlin)
+- **berlin-torstrasse-tree-felling-urgent-motion** — rbb24: urgent court motion against Torstraße tree felling (section: berlin)
+- **world-trump-putin-zelenskyy-holiday-ceasefire** — Financial Times: Trump, Putin, Zelenskyy agree holiday ceasefire (section: world)
+- **world-us-cash-shipments-venezuela-central-bank** — The Guardian: US shipped over $500m cash to Venezuela after Maduro seizure (section: world)
+- **world-us-congress-stopgap-budget-passed** — Tagesspiegel/dpa: Congress passes stopgap budget before deadline (section: world)
+
 ## 2026-12-11
 
 - **spain-pedraz-defers-sanchez-probe-cerdan-january** — eldiario.es: Judge Pedraz questions Cerdán in January before deciding on a case against Sánchez (section: spain)

@@ -1,18 +1,18 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-11",
-  "briefing_date": "2026-12-11",
-  "inbox_date": "2026-12-11",
+  "date": "2026-12-12",
+  "briefing_date": "2026-12-12",
+  "inbox_date": "2026-12-12",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-11.md",
-  "inbox_path": "inbox/news/2026-12-11-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-12.md",
+  "inbox_path": "inbox/news/2026-12-12-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "El Pais: PP-Vox talks advance, Alvarez de Toledo foreign-policy credentials, foreign-policy and Netanyahu opinion pieces; eldiario.es Puente/succession columns, IU leadership meeting", "section": "spain", "reason": "PP-Vox and PSOE succession themes already covered 2026-12-09/10 with no material development; columns and opinion low novelty; parked in Other Headlines"},
-    {"headline": "Handelsblatt Ukraine and Iran newsblogs, Dax pre-market report, Morning Briefing podcast duplicate; Tagesspiegel Omas gegen Rechts interview, Huang export rules, Berlin rental offers Checkpoint", "section": "germany", "reason": "Ukraine/Iran/US items belong in World or Other Headlines; AfD theme covered 2026-12-10; Berlin housing Checkpoint is Berlin-only; market report low novelty"},
-    {"headline": "Tagesspiegel 1986 DDR air crash anniversary, Chanukkah menorah vandalism, Schoeneberg shooting arrest; rbb24 duplicate Filips/menorah/Aykal; The Berliner Wall heritage; rbb24 Union football", "section": "berlin", "reason": "Aykal and Wall heritage already covered; crime briefs parked in Other Headlines; Union item is sport; duplicate Filips/bunker items merged"},
-    {"headline": "Economist leaders and newsletters (China justice, Putin, cryptography, boss feedback, films, NASA); Bloomberg Asia selloff markets wrap; Guardian Eritrea visa ban; FT/Politico/Rest of World/Atlantic/Nikkei reads", "section": "world", "reason": "paywalled Economist items low novelty or already covered (cryptography 2026-12-07); AI-market and Fed themes covered 2026-12-10, parked in Other Headlines; Eritrea parked in Other Headlines; reads used in Selected Reads"}
+    {"headline": "eldiario.es/EL PAÍS PP–Vox foreign-policy and Abascal vice-presidency pieces; Moreno-style pact analysis; Babelia/books lists; Villegas judge profile", "section": "spain", "reason": "PP–Vox talks and Abascal role covered 2026-12-06/09/10 without material development; books lists are culture, not news"},
+    {"headline": "Handelsblatt Today Plus AI podcast (x2), Shisha tobacco; Tagesspiegel Westminster restoration, climate-lawyers feature; Handelsblatt DGB/AfD interview; Zeit AfD-ban and Grass/Hesse podcasts", "section": "germany", "reason": "podcast duplicates and low novelty; Westminster/climate features not Germany-focused; AfD theme covered 2026-12-09/10; US budget moved to World; shisha parked in Other Headlines"},
+    {"headline": "Tagesspiegel Hamburg–Berlin rail delays, Uber Eats DIY delivery, Freiheitsfonds, Treptow-Köpenick Bezirksamt; rbb24 drug-taxi raid, contract-killing arrest, Waldzustand, Quartier 206", "section": "berlin", "reason": "Treptow-Köpenick covered 2026-12-11; crime and property items parked in Other Headlines; Hamburg–Berlin rail is a Germany-wide Bahn theme; publisher_cap on Tagesspiegel respected"},
+    {"headline": "Economist leaders/newsletters (food, films, NASA, AI safety), FT Bessent, cyber stocks, Politico EU sanctions, Guardian Eritrea, Nikkei Chinese app, Rest of World zero-sum AI race", "section": "world", "reason": "Economist features low novelty; Eritrea parked 2026-12-11; zero-sum AI race used in Selected Reads 2026-12-11; markets and sanctions parked in Other Headlines or Selected Reads"}
   ],
-  "notes": "Fresh inbox dated 2026-12-11, built via backup cron. Publishers: Spain eldiario.es x2 + EL PAÍS; Germany Handelsblatt, Tagesspiegel x2; Berlin rbb24, Tagesspiegel x2; World Handelsblatt, Tagesspiegel, The Guardian. World regions: Middle East (Israel/Lebanon), North America (US shutdown), Africa (Sudan). Dedup entries older than 14 days and selected-reads entries older than 5 briefings not trimmed."
+  "notes": "Fresh inbox dated 2026-12-12, built via backup cron. Publishers: Spain EL PAÍS + eldiario.es x2; Germany Handelsblatt x2 + Die Zeit; Berlin Tagesspiegel x2 + rbb24; World FT, The Guardian, Tagesspiegel. World regions: North America (US budget), Latin America (Venezuela). publisher_pool_thin not triggered. Dedup entries older than 14 days and selected-reads entries older than 5 briefings not trimmed."
 }
