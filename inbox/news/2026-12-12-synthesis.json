@@ -1,0 +1,2622 @@
+{
+  "briefing_type": "news",
+  "date": "2026-12-12",
+  "source_raw": "inbox/news/2026-12-12-raw.json",
+  "built_at": "2026-12-12T05:32:33.190755+00:00",
+  "model": null,
+  "raw_item_count": 200,
+  "section_counts": {
+    "spain": 12,
+    "germany": 12,
+    "berlin": 12,
+    "world": 12
+  },
+  "selected_read_candidates": [
+    {
+      "id": "rss-world-f63e29a0c6",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
+      "summary": "US president says Russian leader to pause fighting after ‘productive’ phone call",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
+          "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "published_at": "2026-12-11",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ]
+    },
+    {
+      "id": "rss-world-7ed39a6fa3",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "The case against a zero-sum AI race",
+      "summary": "A winner-take-all AI contest between the U.S. and China can slow global adoption, hamper open model innovation, and make the technology less safe for everyone.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "The case against a zero-sum AI race",
+          "url": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+          "publisher": "Rest of World",
+          "published_at": "2026-12-10",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ]
+    },
+    {
+      "id": "rss-world-56aa35b885",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "EU approves new sanctions on Russian athletes, ex-fighters, crypto",
+      "summary": "It is the bloc’s 22nd package of sanctions since Moscow invaded Ukraine in 2022.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "EU approves new sanctions on Russian athletes, ex-fighters, crypto",
+          "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "publisher": "Politico Europe",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ]
+    },
+    {
+      "id": "rss-world-da0eafc63e",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes. The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questione...",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+          "publisher": "The Guardian",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ]
+    },
+    {
+      "id": "rss-world-77d08cc14e",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "Bessent’s market interventions fade as investors bet against ‘the house’",
+      "summary": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
+          "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "published_at": "2026-12-11",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ]
+    },
+    {
+      "id": "rss-world-329c0f9852",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed. Continue reading...",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+          "publisher": "The Guardian",
+          "published_at": "2026-12-10",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ]
+    },
+    {
+      "id": "rss-world-2d9cd265a5",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "Viral Chinese app lets users crowdsource opinions on impulse buys",
+      "summary": "Viral Chinese app lets users crowdsource opinions on impulse buys",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Viral Chinese app lets users crowdsource opinions on impulse buys",
+          "url": "https://asia.nikkei.com/business/technology/viral-chinese-app-lets-users-crowdsource-opinions-on-impulse-buys",
+          "publisher": "Nikkei Asia",
+          "published_at": null,
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ]
+    },
+    {
+      "id": "rss-world-17cff9d8be",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "Hacker Exposes Security Flaws in Six Countries’ Immigration Systems",
+      "summary": "The apparent data breach highlights growing concern over cyber-vulnerabilities in the AI age.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Hacker Exposes Security Flaws in Six Countries’ Immigration Systems",
+          "url": "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/",
+          "publisher": "Foreign Policy",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "rss-spain-9895cde26d",
+      "topic_ids": [
+        "spain"
+      ],
+      "headline": "El control de la política exterior irrumpe en la negociación de PP y Vox para un Gobierno",
+      "summary": "Las derechas se reclaman, sin éxito, silencio mediático la una a la otra, mientras Abascal presume de sus relaciones con Le Pen, Meloni y la ultraderecha mundial y los de Feijóo apelan a su “sensatez, rigor y seriedad” Los ataques de Vox a la patronal por la contratación de inmigrantes, primer escollo para un entendimiento con el PP El control de la política exterior se ha convertido en un inesperado escollo en las negociaciones entre el PP y Vox para un Gobierno presidido por Alberto Núñez Feijóo. Dos semanas después del triunfo de las derechas en las urnas, ambos partidos se han reclamado...",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Spain",
+      "country": "Spain",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "El control de la política exterior irrumpe en la negociación de PP y Vox para un Gobierno",
+          "url": "https://www.eldiario.es/politica/control-politica-exterior-irrumpe-negociacion-pp-vox-gobierno_1_13730307.html",
+          "publisher": "eldiario.es",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 60
+    },
+    {
+      "id": "rss-spain-8be1a97888",
+      "topic_ids": [
+        "spain"
+      ],
+      "headline": "El Gobierno solicita a Europa posponer las sanciones a Venezuela hasta que Feijóo sea presidente",
+      "summary": "El PP había pedido que Sánchez vetara el acuerdo europeo para levantar las sanciones a Delcy Rodríguez El PP va al choque con el Gobierno en funciones por el traspaso de poderes El Gobierno reacciona a la última maniobra del PP en política exterior antes de la investidura de Feijóo. “El Gobierno en funciones cumplirá estrictamente la ley y no tomará decisiones que condicionen al nuevo ejecutivo, pero tampoco impondrá a los 27 Estados Miembro de la UE la voluntad de un partido político que, a fecha de hoy, no tiene ningún rol ejecutivo en nuestro sistema político. Las instituciones merecen s...",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Spain",
+      "country": "Spain",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "El Gobierno solicita a Europa posponer las sanciones a Venezuela hasta que Feijóo sea presidente",
+          "url": "https://www.eldiario.es/politica/feijoo-pide-sanchez-vete-plan-europeo-levantar-sanciones-delcy-rodriguez_1_13730079.html",
+          "publisher": "eldiario.es",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 60
+    },
+    {
+      "id": "rss-spain-467b8c38ee",
+      "topic_ids": [
+        "spain"
+      ],
+      "headline": "Jesús Villegas, el juez tertuliano que ocupó el juzgado de Marlaska y ahora hace campaña para vetar su regreso a la judicatura",
+      "summary": "El Poder Judicial ha abierto de oficio una investigación al magistrado, que compatibiliza su labor en un juzgado de violencia de género de Valencia con una febril actividad en televisiones y redes sociales El Poder Judicial abre una investigación al juez que recoge firmas contra Marlaska En el primer trimestre de 2005, un joven Jesús Villegas tomó posesión como titular del Juzgado de Instrucción 2 de Bilbao. Era su tercer destino tras pasar también por Getxo en una época convulsa en el País Vasco. ETA todavía mataba. Unos años antes, por ese juzgado de Bilbao había pasado Fernando Grande-Ma...",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Spain",
+      "country": "Spain",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Jesús Villegas, el juez tertuliano que ocupó el juzgado de Marlaska y ahora hace campaña para vetar su regreso a la judicatura",
+          "url": "https://www.eldiario.es/politica/jesus-villegas-juez-tertuliano-ocupo-juzgado-marlaska-ahora-campana-vetar-regreso-judicatura_1_13731250.html",
+          "publisher": "eldiario.es",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 60
+    },
+    {
+      "id": "rss-spain-cc29dafa6b",
+      "topic_ids": [
+        "spain"
+      ],
+      "headline": "La Audiencia Nacional suspende la orden de Cultura para extinguir la Fundación Francisco Franco",
+      "summary": "El tribunal considera que si no paraliza este trámite, el proceso que se sigue ante la jurisdicción civil para cerrar esa fundación podría acabar con ella antes de que se pronuncie Víctimas del franquismo acusan a Ester Muñoz de “blanquear la dictadura” al querer derogar la ley de memoria La Audiencia Nacional ha acordado suspender de manera cautelar la resolución del Ministerio de Cultura de 14 de abril de 2026 por la que instaba a la Abogacía del Estado a iniciar trámites para la extinción judicial de la Fundación Nacional Francisco Franco. La Sala de lo Contencioso-Administrativo condena...",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Spain",
+      "country": "Spain",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "La Audiencia Nacional suspende la orden de Cultura para extinguir la Fundación Francisco Franco",
+          "url": "https://www.eldiario.es/sociedad/audiencia-nacional-suspende-orden-cultura-impulsaba-extincion-fundacion-nacional-francisco-franco_1_13730878.html",
+          "publisher": "eldiario.es",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 60
+    },
+    {
+      "id": "rss-spain-f2173ebdc1",
+      "topic_ids": [
+        "spain"
+      ],
+      "headline": "Lecciones y secuelas del caso Dani Alves: \"Existe el riesgo de volver a pedir a las víctimas un comportamiento heroico\"",
+      "summary": "Expertos en Derecho Penal y violencia sexual analizan las repercusiones y claves de la absolución del exfutbolista: “El Supremo se toma más en serio la presunción de inocencia con Alves que con el fiscal general\" Análisis | La absolución de Dani Alves y los “bailes insinuantes” de la denunciante; por Ana Requena Aguilar Aunque esperada, la confirmación de la absolución de Dani Alves ha vuelto a poner sobre la mesa debates sobre el sistema penal, la credibilidad que otorgan los jueces a las denunciantes de agresión sexual o si su forma de valorar las pruebas en este tipo de delitos está sesg...",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Spain",
+      "country": "Spain",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Lecciones y secuelas del caso Dani Alves: \"Existe el riesgo de volver a pedir a las víctimas un comportamiento heroico\"",
+          "url": "https://www.eldiario.es/catalunya/lecciones-secuelas-caso-dani-alves-existe-riesgo-volver-pedir-victimas-comportamiento-heroico_1_13730264.html",
+          "publisher": "eldiario.es",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 60
+    },
+    {
+      "id": "rss-spain-6f3f2394aa",
+      "topic_ids": [
+        "spain"
+      ],
+      "headline": "Los mejores libros de ficción de 2026",
+      "summary": "De las heridas de la memoria a la búsqueda de una vida propia, esta selección traza un mapa de las inquietudes de nuestro tiempo Eva Baltasar, escritora: “Aunque ves las señales del amor tóxico, a veces estás dispuesta a pagar el precio” Es complicado hacer una selección de los mejores libros del año. Siempre queda alguno importante fuera, alguno que quizá hasta ahora ha pasado desapercibido pero encontrará a sus lectores más adelante. Cuando los estudiosos del futuro echen la vista atrás, tal vez señalarán esas ausencias, pero aun así las listas son una oportunidad de descubrir libros, lib...",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Spain",
+      "country": "Spain",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Los mejores libros de ficción de 2026",
+          "url": "https://www.eldiario.es/cultura/libros/mejores-libros-ficcion-2026_1_13724680.html",
+          "publisher": "eldiario.es",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 60
+    },
+    {
+      "id": "rss-spain-058cabc957",
+      "topic_ids": [
+        "spain"
+      ],
+      "headline": "Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse",
+      "summary": "El líder de Vox estudia las ventajas de ser vicepresidente, sin cartera o con las competencias de Defensa",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Spain",
+      "country": "Spain",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-presidido-por-feijoo-sin-desgastarse.html",
+          "publisher": "EL PAÍS",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 59
+    },
+    {
+      "id": "rss-spain-cde8ebab3d",
+      "topic_ids": [
+        "spain"
+      ],
+      "headline": "Auditorías, hoteles y sospechas: Feijóo sigue la pista de Juan Manuel Moreno para pactar con Vox",
+      "summary": "Al igual que ahora el candidato nacional del PP, el líder andaluz trabajó su primer pacto con la ultraderecha con negociaciones en hoteles mientras anunciaba comisiones de investigación y ponía en duda las cuentas públicas",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Spain",
+      "country": "Spain",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Auditorías, hoteles y sospechas: Feijóo sigue la pista de Juan Manuel Moreno para pactar con Vox",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/auditorias-hoteles-y-sospechas-feijoo-sigue-la-pista-de-juan-manuel-moreno-para-pactar-con-vox.html",
+          "publisher": "EL PAÍS",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 59
+    },
+    {
+      "id": "rss-spain-7bfc434dae",
+      "topic_ids": [
+        "spain"
+      ],
+      "headline": "Confusión en Bruselas tras la exigencia del PP de mantener las sanciones a Delcy Rodríguez",
+      "summary": "La decisión pondría en riesgo el resto de medidas contra responsables venezolanos",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Spain",
+      "country": "Spain",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Confusión en Bruselas tras la exigencia del PP de mantener las sanciones a Delcy Rodríguez",
+          "url": "https://elpais.com/espana/2026-12-12/confusion-en-bruselas-tras-la-exigencia-del-pp-de-mantener-las-sanciones-a-delcy-rodriguez.html",
+          "publisher": "EL PAÍS",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 59
+    },
+    {
+      "id": "rss-spain-2f91c6ea08",
+      "topic_ids": [
+        "spain"
+      ],
+      "headline": "Los 50 mejores libros de 2026",
+      "summary": "La historia familiar de Emmanuel Carrère, a través de la que se cuentan los grandes conflictos del siglo XX hasta la guerra de Ucrania, se impone en una votación en la que han participado 90 expertos. La no ficción literaria y grandes novelas firmadas por escritoras protagonizan una lista con 50 títulos para todos los gustos",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Spain",
+      "country": "Spain",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Los 50 mejores libros de 2026",
+          "url": "https://elpais.com/babelia/2026-12-12/los-50-mejores-libros-de-2026.html",
+          "publisher": "EL PAÍS",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 59
+    },
+    {
+      "id": "rss-spain-7f94b6f45f",
+      "topic_ids": [
+        "spain"
+      ],
+      "headline": "El jurado literario de ‘Babelia’ en 2026",
+      "summary": "La selección de los mejores libros de este año ha contado con la participación de un panel de 90 expertos: escritores y críticos, profesores universitarios y periodistas culturales. Estos son sus integrantes",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Spain",
+      "country": "Spain",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "El jurado literario de ‘Babelia’ en 2026",
+          "url": "https://elpais.com/babelia/2026-12-12/el-jurado-literario-de-babelia-en-2026.html",
+          "publisher": "EL PAÍS",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 59
+    },
+    {
+      "id": "rss-spain-bf04ea04af",
+      "topic_ids": [
+        "spain"
+      ],
+      "headline": "Los títulos que este 2026 han impactado a Aitana Sánchez Gijón, Enrique Vila-Matas, Judeline y otros protagonistas del año cultural",
+      "summary": "La ganadora del Premio Cervantes Cristina Fernández Cubas, el dramaturgo Alberto Conejero o la directora premiada con el Goya Alauda Ruiz de Azúa descubren su mejor lectura de este año",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Spain",
+      "country": "Spain",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Los títulos que este 2026 han impactado a Aitana Sánchez Gijón, Enrique Vila-Matas, Judeline y otros protagonistas del año cultural",
+          "url": "https://elpais.com/babelia/2026-12-12/los-titulos-que-este-2026-han-impactado-a-aitana-sanchez-gijon-enrique-vila-matas-judeline-y-otros-protagonistas-del-ano-cultural.html",
+          "publisher": "EL PAÍS",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 59
+    },
+    {
+      "id": "rss-germany-833dc3bb1b",
+      "topic_ids": [
+        "germany"
+      ],
+      "headline": "Today Plus: Mit KI reich werden – geht das?",
+      "summary": "Investiert ein KI-Agent besser als ein Portfoliomanager? Das Handelsblatt hat den Versuch gestartet und beide gegeneinander antreten lassen.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Germany",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Today Plus: Mit KI reich werden – geht das?",
+          "url": "https://www.handelsblatt.com/audio/today/today-plus-mit-ki-reich-werden-geht-das/100277008.html",
+          "publisher": "Handelsblatt",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 60
+    },
+    {
+      "id": "rss-germany-e53575dd3c",
+      "topic_ids": [
+        "germany"
+      ],
+      "headline": "Today Plus: Mit KI reich werden – geht das?",
+      "summary": "Investiert ein KI-Agent besser als ein Portfoliomanager? Das Handelsblatt hat den Versuch gestartet und beide gegeneinander antreten lassen.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Germany",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Today Plus: Mit KI reich werden – geht das?",
+          "url": "https://www.handelsblatt.com/audio/today/today-plus-mit-ki-reich-werden-geht-das/100277155.html",
+          "publisher": "Handelsblatt",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 60
+    },
+    {
+      "id": "rss-germany-5316d751a2",
+      "topic_ids": [
+        "germany"
+      ],
+      "headline": "Lahme Nachfrage: Studie: Nur wenige Wechsler würden für Glasfaser mehr zahlen",
+      "summary": "Glasfaser gilt vielen als Schlüssel für die digitale Zukunft, doch nur wenige wären bereit, dafür tiefer in die Tasche zu greifen. Was eine Studie über Wechselpläne und Preisbarrieren zeigt.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Germany",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Lahme Nachfrage: Studie: Nur wenige Wechsler würden für Glasfaser mehr zahlen",
+          "url": "https://www.handelsblatt.com/technik/it-internet/lahme-nachfrage-studie-nur-wenige-wechsler-wuerden-fuer-glasfaser-mehr-zahlen/100277250.html",
+          "publisher": "Handelsblatt",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 60
+    },
+    {
+      "id": "rss-germany-8da707ec7a",
+      "topic_ids": [
+        "germany"
+      ],
+      "headline": "Trotz Automaten-Stationen: Filialnetz der Post hat Lücken, die es nicht geben dürfte",
+      "summary": "Die nächste Postfiliale? Die ist nicht allzu weit weg, so steht es zumindest im Postgesetz. Doch mancherorts müssen Verbraucher weiter laufen oder fahren, als es ihnen der Gesetzgeber zugesichert hat.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Germany",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Trotz Automaten-Stationen: Filialnetz der Post hat Lücken, die es nicht geben dürfte",
+          "url": "https://www.handelsblatt.com/politik/deutschland/trotz-automaten-stationen-filialnetz-der-post-hat-luecken-die-es-nicht-geben-duerfte/100277251.html",
+          "publisher": "Handelsblatt",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 60
+    },
+    {
+      "id": "rss-germany-314818fb29",
+      "topic_ids": [
+        "germany"
+      ],
+      "headline": "Wasserpfeifentabak: Shisha-Tabak wird in den kommenden Jahren wohl viel teurer",
+      "summary": "Wasserpfeifentabak ist ein Massenphänomen, in vielen Städten sind Shisha-Bars omnipräsent. Für diejenigen, die gern Wasserpfeife rauchen, gibt es nun schlechte Nachrichten.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Germany",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Wasserpfeifentabak: Shisha-Tabak wird in den kommenden Jahren wohl viel teurer",
+          "url": "https://www.handelsblatt.com/politik/deutschland/wasserpfeifentabak-shisha-tabak-wird-in-den-kommenden-jahren-wohl-viel-teurer/100277246.html",
+          "publisher": "Handelsblatt",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 60
+    },
+    {
+      "id": "rss-germany-0a4dd856f6",
+      "topic_ids": [
+        "germany"
+      ],
+      "headline": "Interview: DGB kündigt konkreten Widerstand gegen AfD-Politik an",
+      "summary": "Die AfD-Regierung in Magdeburg macht Tempo bei ihren Vorhaben. Was kommt auf Beschäftigte und Bürger zu? DGB-Chefin Yasmin Fahimi will bei problematischen Anweisungen konkrete Hilfe leisten.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Germany",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Interview: DGB kündigt konkreten Widerstand gegen AfD-Politik an",
+          "url": "https://www.handelsblatt.com/politik/deutschland/interview-dgb-kuendigt-konkreten-widerstand-gegen-afd-politik-an/100277243.html",
+          "publisher": "Handelsblatt",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 60
+    },
+    {
+      "id": "rss-germany-3cb3c0528d",
+      "topic_ids": [
+        "germany"
+      ],
+      "headline": "US-Regierungsgeschäfte: Kurz vor Ablauf der Frist: US-Kongress beschließt Haushalt",
+      "summary": "In der Nacht läuft die Finanzierung der US-Regierungsgeschäfte aus. Kurz zuvor einigt sich der Kongress auf einen Übergangshaushalt. Um einen Shutdown zu verhindern, fehlt nun noch ein Schritt.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Germany",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "US-Regierungsgeschäfte: Kurz vor Ablauf der Frist: US-Kongress beschließt Haushalt",
+          "url": "https://www.tagesspiegel.de/internationales/dpa-us-regierungsgeschafte-kurz-vor-ablauf-der-frist-us-kongress-beschliesst-haushalt-16400411.html",
+          "publisher": "Tagesspiegel",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 59
+    },
+    {
+      "id": "rss-germany-1253fe397c",
+      "topic_ids": [
+        "germany"
+      ],
+      "headline": "Aufgeben ist keine Option: So bekämpfen Anwältinnen und Ingenieurinnen die Klimakrise",
+      "summary": "Sie kommen aus Ecuador, Brasilien, Pakistan und Fidschi, arbeiten und forschen in Umweltrecht und Klimapolitik. Hier stellen fünf junge Frauen dar, wie ihre Heimat vor Katastrophen geschützt werden soll.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Germany",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Aufgeben ist keine Option: So bekämpfen Anwältinnen und Ingenieurinnen die Klimakrise",
+          "url": "https://www.tagesspiegel.de/wissen/aufgeben-ist-keine-option-so-bekampfen-anwaltinnen-und-ingenieurinnen-die-klimakrise-16391841.html",
+          "publisher": "Tagesspiegel",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 59
+    },
+    {
+      "id": "rss-germany-fcc4aa5734",
+      "topic_ids": [
+        "germany"
+      ],
+      "headline": "Londoner Wahrzeichen: Droht dem britischen Parlament das Schicksal von Notre-Dame?",
+      "summary": "Der Palace of Westminster bröckelt an allen Ecken und Enden und die Haustechnik ist marode. Eine umfassende Sanierung ist überfällig, doch die Abgeordneten tun sich schwer.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Germany",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Londoner Wahrzeichen: Droht dem britischen Parlament das Schicksal von Notre-Dame?",
+          "url": "https://www.tagesspiegel.de/gesellschaft/dpa-londoner-wahrzeichen-droht-dem-britischen-parlament-das-schicksal-von-notre-dame-16400457.html",
+          "publisher": "Tagesspiegel",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 59
+    },
+    {
+      "id": "rss-germany-49704b6417",
+      "topic_ids": [
+        "germany"
+      ],
+      "headline": "Pflegereform: Warum die Pflegereform die Probleme nur aufschiebt",
+      "summary": "Die Pflegereform soll Ausgaben einsparen, Pflegebedürftige müssen verzichten. Wen genau treffen die Kürzungen? Und: Wie sinnvoll ist ein AfD-Verbotsverfahren?",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Germany",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "Pflegereform: Warum die Pflegereform die Probleme nur aufschiebt",
+          "url": "https://www.zeit.de/politik/2026-12/pflegereform-bundestag-carsten-linnemann-nachrichtenpodcast",
+          "publisher": "Die Zeit",
+          "published_at": "2026-12-12",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ],
+      "relevance_score": 58
+    },
+    {
+      "id": "rss-germany-9ede54bbbe",
+      "topic_ids": [
+        "germany"
+      ],
+      "headline": "Große Schriftsteller: 100 Jahre Grass – 150 Jahre Hesse",
+      "summary": "Drei große runde Geburtstage stehen 2027 an: Günter Grass und Martin Walser wären 100 Jahre alt geworden, Hermann Hesse 150. Was haben Sie uns heute zu sagen?",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Germany",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "Große Schriftsteller: 100 Jahre Grass – 150 Jahre Hesse",
+          "url": "https://www.zeit.de/feuilleton/2026-12/grosse-schriftsteller-literatur-werke-buecherpodcast",
+          "publisher": "Die Zeit",
+          "published_at": "2026-12-12",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ],
+      "relevance_score": 58
+    },
+    {
+      "id": "rss-germany-a8d8739025",
+      "topic_ids": [
+        "germany"
+      ],
+      "headline": "AfD-Verbot: Bonus: Was Parteiverbote wirklich bringen",
+      "summary": "Ein AfD-Verbot wäre das größte europäische Parteienverbot seit 1945. Aber was kann es überhaupt bewirken? Beispiele aus der Geschichte zeigen: Es kommt auf Details an.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Germany",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "AfD-Verbot: Bonus: Was Parteiverbote wirklich bringen",
+          "url": "https://www.zeit.de/politik/2026-12/afd-verbot-wirkung-geschichte-nachrichtenpodcast",
+          "publisher": "Die Zeit",
+          "published_at": "2026-12-12",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ],
+      "relevance_score": 58
+    },
+    {
+      "id": "rss-berlin-39c73445b3",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "Milliarden für Sanierung: Bahn wird auf sanierter Strecke Hamburg-Berlin unpünktlicher",
+      "summary": "Zehn Monate lang war die Verbindung zwischen den beiden größten Städten Deutschlands komplett gesperrt. Seit mehreren Monaten fahren die Züge wieder - und verlieren weiterhin Zeit.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Milliarden für Sanierung: Bahn wird auf sanierter Strecke Hamburg-Berlin unpünktlicher",
+          "url": "https://www.tagesspiegel.de/wirtschaft/dpa-milliarden-fur-sanierung-bahn-wird-auf-sanierter-strecke-hamburg-berlin-unpunktlicher-16400425.html",
+          "publisher": "Tagesspiegel",
+          "published_at": "2026-12-12",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 72
+    },
+    {
+      "id": "rss-berlin-e9f1048a1f",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "Pilotprojekt startete in der Hauptstadt: Uber Eats liefert Berlinern jetzt auch Baumarktartikel nach Hause",
+      "summary": "Bohrmaschine oder Gartenerde vom Sofa aus bestellen: In Berlin ist das neuerdings bei zwei Heimwerkermärkten möglich. Was genau dahintersteckt – und wie es weitergeht.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Pilotprojekt startete in der Hauptstadt: Uber Eats liefert Berlinern jetzt auch Baumarktartikel nach Hause",
+          "url": "https://www.tagesspiegel.de/berlin/pilotprojekt-startete-in-der-hauptstadt-uber-eats-liefert-berlinern-jetzt-auch-baumarktartikel-nach-hause-16400319.html",
+          "publisher": "Tagesspiegel",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 72
+    },
+    {
+      "id": "rss-berlin-e8b47502b2",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "Bruchstellen für Koalitionsgespräche: Rot-Grün-Rot in Berlin ist in der inneren Sicherheit in vielen Punkten zerstritten",
+      "summary": "Bei der Innenpolitik zeigen sich tiefe Risse zwischen Linken, Grünen und SPD. Die Dachgruppe konnte am Freitag den Konflikt nicht lösen. Die Liste der neun Streitpunkte – und einiger Kompromisse.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Bruchstellen für Koalitionsgespräche: Rot-Grün-Rot in Berlin ist in der inneren Sicherheit in vielen Punkten zerstritten",
+          "url": "https://www.tagesspiegel.de/berlin/bruchstellen-fur-koalitionsgesprache-rot-grun-rot-in-berlin-ist-in-der-inneren-sicherheit-in-vielen-punkten-zerstritten-16400052.html",
+          "publisher": "Tagesspiegel",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 72
+    },
+    {
+      "id": "rss-berlin-3c2fcb7f0a",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "AfD-Kandidaten-Duo fällt doppelt durch: Treptow-Köpenick hat ein neues Bezirksamt – mit nur vier Leuten",
+      "summary": "Der Bezirk im Berliner Südosten wird erstmals von einem linken Bezirksbürgermeister regiert. Auch die AfD durfte zwei Bewerber für Posten vorschlagen – und stand dann als Verliererin da.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "AfD-Kandidaten-Duo fällt doppelt durch: Treptow-Köpenick hat ein neues Bezirksamt – mit nur vier Leuten",
+          "url": "https://www.tagesspiegel.de/berlin/afd-kandidaten-scheitern-auch-im-zweiten-wahlgang-treptow-kopenick-hat-ein-neues-bezirksamt--mit-nur-vier-leuten-16393669.html",
+          "publisher": "Tagesspiegel",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 72
+    },
+    {
+      "id": "rss-berlin-6f8985f81d",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "„Du wirst behandelt wie ein Krimineller“: In Berlin kauft der Freiheitsfonds den 2000. inhaftierten Schwarzfahrer frei",
+      "summary": "Tausende Menschen landen jährlich wegen des Fahrens ohne Fahrschein im Gefängnis. Einige von ihnen kauft der Freiheitsfonds wieder frei. So auch Juan José und Micha.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "„Du wirst behandelt wie ein Krimineller“: In Berlin kauft der Freiheitsfonds den 2000. inhaftierten Schwarzfahrer frei",
+          "url": "https://www.tagesspiegel.de/berlin/du-wirst-behandelt-wie-ein-krimineller-in-berlin-kauft-der-freiheitsfonds-den-2000-inhaftierten-schwarzfahrer-frei-16393544.html",
+          "publisher": "Tagesspiegel",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 72
+    },
+    {
+      "id": "rss-berlin-8025fd3b07",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "Wohnungen werden geräumt: Diese Einschränkungen und Sperrungen veranlasst die Polizei in der Rigaer Straße",
+      "summary": "Seit Jahren beschäftigt ein Haus in Berlin die Justiz. Nun steht eine Räumung an. Bereits im Vorfeld kommt es zu Zwischenfällen. Wie geht die Polizei damit um?",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Wohnungen werden geräumt: Diese Einschränkungen und Sperrungen veranlasst die Polizei in der Rigaer Straße",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-diese-einschrankungen-und-sperrungen-veranlasst-die-polizei-in-der-rigaer-strasse-16399315.html",
+          "publisher": "Tagesspiegel",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 72
+    },
+    {
+      "id": "rss-berlin-57414443c5",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "Festnahme in Berlin: Mann soll Tötungen in Auftrag gegeben haben",
+      "summary": "Festnahme in Berlin: Mann soll Tötungen in Auftrag gegeben haben",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Festnahme in Berlin: Mann soll Tötungen in Auftrag gegeben haben",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-ferrum-razzia-haftbefehl-waffe-sichergestellt-durchsuchung.html",
+          "publisher": "rbb24",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 70
+    },
+    {
+      "id": "rss-berlin-f36ded5b0a",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "Rigaer 94: Berliner Polizei bereitet Einsatz vor",
+      "summary": "Rigaer 94: Berliner Polizei bereitet Einsatz vor",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Rigaer 94: Berliner Polizei bereitet Einsatz vor",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-raeumung-wohnungen-rigaer-94-polizei-plant-einsatz.html",
+          "publisher": "rbb24",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 70
+    },
+    {
+      "id": "rss-berlin-5501c59cf0",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "Eilantrag soll Baumfällungen in der Berliner Torstraße verhindern",
+      "summary": "Die Berliner Verkehrsverwaltung will die Torstraße in Mitte umbauen und dafür mehr als 30 Bäume fällen. Dagegen gibt es nun einen Eilantrag beim Verwaltungsgericht.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Eilantrag soll Baumfällungen in der Berliner Torstraße verhindern",
+          "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-mitte-torstrasse-eilantrag-baumfaellungen-umbau.html",
+          "publisher": "rbb24",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 70
+    },
+    {
+      "id": "rss-berlin-1c001ccc3a",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "Razzia gegen Drogen-Taxis in Berlin: zehn Festnahmen",
+      "summary": "Razzia gegen Drogen-Taxis in Berlin: zehn Festnahmen",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Razzia gegen Drogen-Taxis in Berlin: zehn Festnahmen",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-polizei-razzia-drogen-taxis-festnahmen.html",
+          "publisher": "rbb24",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 70
+    },
+    {
+      "id": "rss-berlin-a4c9493b8a",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "Waldzustandsbericht 2026: Wäldern in Berlin und Brandenburg geht es schlecht",
+      "summary": "Waldzustandsbericht 2026: Wäldern in Berlin und Brandenburg geht es schlecht",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "Waldzustandsbericht 2026: Wäldern in Berlin und Brandenburg geht es schlecht",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-wald-baeume-schlechter-zustand-waldzustandsbericht-2026.html",
+          "publisher": "rbb24",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 70
+    },
+    {
+      "id": "rss-berlin-28c286ae36",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "\"Quartier 206\" in Berlin-Mitte: Zuschlag für 93,5 Millionen Euro",
+      "summary": "93,5 Millionen Euro: So viel Geld lässt sich eine Immobilien-Gesellschaft die Einkaufspassage \"Quartier 206\" in Berlin-Mitte kosten. Bis zum Zuschlag war es ein mühsamer Weg.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "\"Quartier 206\" in Berlin-Mitte: Zuschlag für 93,5 Millionen Euro",
+          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-friedrichstrasse-quartier-206-versteigerung-entscheidung-zuschlag.html",
+          "publisher": "rbb24",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 70
+    },
+    {
+      "id": "rss-world-f63e29a0c6",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
+      "summary": "US president says Russian leader to pause fighting after ‘productive’ phone call",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
+          "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "published_at": "2026-12-11",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ],
+      "relevance_score": 72
+    },
+    {
+      "id": "rss-world-d3f026eee2",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "How long should you leave food on the table?",
+      "summary": "Our holiday guide to keeping stomach bugs at bay",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "How long should you leave food on the table?",
+          "url": "https://www.economist.com/science-and-technology/2026/12/11/how-long-should-you-leave-food-on-the-table",
+          "publisher": "The Economist",
+          "published_at": "2026-12-11",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ],
+      "relevance_score": 71
+    },
+    {
+      "id": "rss-world-6057c483e1",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "People prefer films that mirror their personalities",
+      "summary": "Romcom fans come out well",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "People prefer films that mirror their personalities",
+          "url": "https://www.economist.com/science-and-technology/2026/12/09/people-prefer-films-that-mirror-their-personalities",
+          "publisher": "The Economist",
+          "published_at": "2026-12-09",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ],
+      "relevance_score": 71
+    },
+    {
+      "id": "rss-world-19371d3b8e",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "NASA’s new pictures are as important as they are beautiful",
+      "summary": "Data from a new telescope will be one of the great astronomical resources",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "NASA’s new pictures are as important as they are beautiful",
+          "url": "https://www.economist.com/science-and-technology/2026/12/09/nasas-new-pictures-are-as-important-as-they-are-beautiful",
+          "publisher": "The Economist",
+          "published_at": "2026-12-09",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ],
+      "relevance_score": 71
+    },
+    {
+      "id": "rss-world-da0eafc63e",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes. The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questione...",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+          "publisher": "The Guardian",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 70
+    },
+    {
+      "id": "rss-world-7ed39a6fa3",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "The case against a zero-sum AI race",
+      "summary": "A winner-take-all AI contest between the U.S. and China can slow global adoption, hamper open model innovation, and make the technology less safe for everyone.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "The case against a zero-sum AI race",
+          "url": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+          "publisher": "Rest of World",
+          "published_at": "2026-12-10",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 66
+    },
+    {
+      "id": "rss-world-56aa35b885",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "EU approves new sanctions on Russian athletes, ex-fighters, crypto",
+      "summary": "It is the bloc’s 22nd package of sanctions since Moscow invaded Ukraine in 2022.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "live",
+      "url_verify_notes": "ok",
+      "sources": [
+        {
+          "title": "EU approves new sanctions on Russian athletes, ex-fighters, crypto",
+          "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "publisher": "Politico Europe",
+          "published_at": "2026-12-11",
+          "url_live": "live",
+          "url_verify_notes": "ok"
+        }
+      ],
+      "relevance_score": 66
+    },
+    {
+      "id": "rss-world-77d08cc14e",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "Bessent’s market interventions fade as investors bet against ‘the house’",
+      "summary": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
+          "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "published_at": "2026-12-11",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ],
+      "relevance_score": 66
+    },
+    {
+      "id": "rss-world-85ab51e1a3",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "How to tell whether AI is safe",
+      "summary": "A key problem with testing is that we cannot simulate history in a lab. Just ask the mammoths",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "How to tell whether AI is safe",
+          "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+          "publisher": "Financial Times",
+          "published_at": "2026-12-12",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ],
+      "relevance_score": 66
+    },
+    {
+      "id": "rss-world-06d3291dce",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "Britain’s fatal laughter",
+      "summary": "How the nation’s sense of humour has contributed to its malaise",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "Britain’s fatal laughter",
+          "url": "https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "published_at": "2026-12-12",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ],
+      "relevance_score": 66
+    },
+    {
+      "id": "rss-world-cba5f9b540",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "Cyber security stocks soar as AI fears mount",
+      "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "Cyber security stocks soar as AI fears mount",
+          "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "published_at": "2026-12-11",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ],
+      "relevance_score": 66
+    },
+    {
+      "id": "rss-world-845e519b90",
+      "topic_ids": [
+        "world"
+      ],
+      "headline": "How to stave off a cryptographic crisis",
+      "summary": "The world must prepare to replace its encryption methods again and again",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "International",
+      "country": "",
+      "is_structural": false,
+      "material_development": true,
+      "ingestion_source": "rss",
+      "verified": true,
+      "url_live": "paywalled",
+      "url_verify_notes": "HTTP 403 (paywall or bot block)",
+      "sources": [
+        {
+          "title": "How to stave off a cryptographic crisis",
+          "url": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
+          "publisher": "The Economist",
+          "published_at": "2026-12-10",
+          "url_live": "paywalled",
+          "url_verify_notes": "HTTP 403 (paywall or bot block)"
+        }
+      ],
+      "relevance_score": 65
+    }
+  ],
+  "editorial_context": {
+    "recent_topics": [
+      {
+        "slug": "spain-pedraz-defers-sanchez-probe-cerdan-january",
+        "section": "spain",
+        "date": "2026-12-11"
+      },
+      {
+        "slug": "spain-esm-bank-bailout-penultimate-payment",
+        "section": "spain",
+        "date": "2026-12-11"
+      },
+      {
+        "slug": "spain-julieta-smallest-lung-transplant-la-paz",
+        "section": "spain",
+        "date": "2026-12-11"
+      },
+      {
+        "slug": "germany-two-realities-economy-morning-briefing",
+        "section": "germany",
+        "date": "2026-12-11"
+      },
+      {
+        "slug": "germany-schwesig-spd-chair-co-leader-search",
+        "section": "germany",
+        "date": "2026-12-11"
+      },
+      {
+        "slug": "germany-oxfam-g20-billionaires-richer",
+        "section": "germany",
+        "date": "2026-12-11"
+      },
+      {
+        "slug": "berlin-filips-linke-mayor-treptow-koepenick",
+        "section": "berlin",
+        "date": "2026-12-11"
+      },
+      {
+        "slug": "berlin-hitler-bunker-petition-hamburg-owners",
+        "section": "berlin",
+        "date": "2026-12-11"
+      },
+      {
+        "slug": "berlin-cdu-evers-afd-brandmauer-debate",
+        "section": "berlin",
+        "date": "2026-12-11"
+      },
+      {
+        "slug": "world-eisenkot-coalition-deal-ultra-orthodox-vote",
+        "section": "world",
+        "date": "2026-12-11"
+      },
+      {
+        "slug": "world-us-shutdown-looms-saturday-stopgap-expires",
+        "section": "world",
+        "date": "2026-12-11"
+      },
+      {
+        "slug": "world-sudan-starvation-weapon-cir-report-mcneill",
+        "section": "world",
+        "date": "2026-12-11"
+      },
+      {
+        "slug": "spain-pp-clash-caretaker-government-handover-cni",
+        "section": "spain",
+        "date": "2026-12-10"
+      },
+      {
+        "slug": "spain-abascal-paris-rome-madrid-ultra-axis",
+        "section": "spain",
+        "date": "2026-12-10"
+      },
+      {
+        "slug": "spain-vox-pensions-chollo-retiring-spain",
+        "section": "spain",
+        "date": "2026-12-10"
+      },
+      {
+        "slug": "germany-fruehrente-dgb-vs-employers",
+        "section": "germany",
+        "date": "2026-12-10"
+      },
+      {
+        "slug": "germany-ai-chatbot-personal-data-advertising-ruling",
+        "section": "germany",
+        "date": "2026-12-10"
+      },
+      {
+        "slug": "germany-bsw-breaks-cordon-sanitaire-saxony-anhalt",
+        "section": "germany",
+        "date": "2026-12-10"
+      },
+      {
+        "slug": "berlin-schulamt-fake-address-primary-school-registration",
+        "section": "berlin",
+        "date": "2026-12-10"
+      },
+      {
+        "slug": "berlin-aykal-green-mayor-steglitz-zehlendorf",
+        "section": "berlin",
+        "date": "2026-12-10"
+      },
+      {
+        "slug": "berlin-first-queer-homeless-overnight-shelter-kreuzberg",
+        "section": "berlin",
+        "date": "2026-12-10"
+      },
+      {
+        "slug": "world-fed-raises-rates-broadcom-asia-stocks",
+        "section": "world",
+        "date": "2026-12-10"
+      },
+      {
+        "slug": "world-colombia-president-helicopter-drone-attack-pasto",
+        "section": "world",
+        "date": "2026-12-10"
+      },
+      {
+        "slug": "world-apollo-rowan-nvidia-ai-investment-boom-risk",
+        "section": "world",
+        "date": "2026-12-10"
+      },
+      {
+        "slug": "spain-vox-silence-rule-pp-negotiation",
+        "section": "spain",
+        "date": "2026-12-09"
+      },
+      {
+        "slug": "spain-psoe-opposition-strategy-congress-after-may",
+        "section": "spain",
+        "date": "2026-12-09"
+      },
+      {
+        "slug": "spain-madrid-sermas-underfunding-audit",
+        "section": "spain",
+        "date": "2026-12-09"
+      },
+      {
+        "slug": "germany-merz-greets-siegmund-afd-premier",
+        "section": "germany",
+        "date": "2026-12-09"
+      },
+      {
+        "slug": "germany-thyssenkrupp-results-dividend-flat",
+        "section": "germany",
+        "date": "2026-12-09"
+      },
+      {
+        "slug": "germany-christmas-market-attack-fear-psychiatrist",
+        "section": "germany",
+        "date": "2026-12-09"
+      },
+      {
+        "slug": "berlin-russian-fake-news-berlin-election-cdu",
+        "section": "berlin",
+        "date": "2026-12-09"
+      },
+      {
+        "slug": "berlin-states-afd-ban-review-bundesrat",
+        "section": "berlin",
+        "date": "2026-12-09"
+      },
+      {
+        "slug": "berlin-bierpinsel-owner-misses-facade-deadline",
+        "section": "berlin",
+        "date": "2026-12-09"
+      },
+      {
+        "slug": "world-trump-aide-harp-emails-fed-rate-cut",
+        "section": "world",
+        "date": "2026-12-09"
+      },
+      {
+        "slug": "world-india-schools-ai-skills-demand",
+        "section": "world",
+        "date": "2026-12-09"
+      },
+      {
+        "slug": "world-new-zealand-emissions-plan-unlawful",
+        "section": "world",
+        "date": "2026-12-09"
+      },
+      {
+        "slug": "spain-pp-vox-electoral-system-commission",
+        "section": "spain",
+        "date": "2026-12-08"
+      },
+      {
+        "slug": "spain-stv-gestion-mazon-aide-pp-alicante-contracts",
+        "section": "spain",
+        "date": "2026-12-08"
+      },
+      {
+        "slug": "spain-rooral-benarraba-remote-workers",
+        "section": "spain",
+        "date": "2026-12-08"
+      },
+      {
+        "slug": "germany-apple-app-developer-centre-berlin",
+        "section": "germany",
+        "date": "2026-12-08"
+      },
+      {
+        "slug": "germany-budget-savings-hit-women-study",
+        "section": "germany",
+        "date": "2026-12-08"
+      },
+      {
+        "slug": "germany-antisemitism-commissioner-von-schulbein",
+        "section": "germany",
+        "date": "2026-12-08"
+      },
+      {
+        "slug": "berlin-senate-expo-2035-new-bid",
+        "section": "berlin",
+        "date": "2026-12-08"
+      },
+      {
+        "slug": "berlin-charite-verdi-pay-talks-broken-off",
+        "section": "berlin",
+        "date": "2026-12-08"
+      },
+      {
+        "slug": "berlin-erfurter-obdach-shelter-closes",
+        "section": "berlin",
+        "date": "2026-12-08"
+      },
+      {
+        "slug": "world-china-exports-jump-third",
+        "section": "world",
+        "date": "2026-12-08"
+      },
+      {
+        "slug": "world-vietnam-trump-tower-hanoi-trade-deal",
+        "section": "world",
+        "date": "2026-12-08"
+      },
+      {
+        "slug": "world-east-africans-trapped-yemen",
+        "section": "world",
+        "date": "2026-12-08"
+      },
+      {
+        "slug": "spain-pp-cgpj-judges-elect-12-of-20",
+        "section": "spain",
+        "date": "2026-12-07"
+      },
+      {
+        "slug": "spain-post-quantum-cryptography-eu-race",
+        "section": "spain",
+        "date": "2026-12-07"
+      },
+      {
+        "slug": "spain-perlora-francoist-holiday-town-privatisation",
+        "section": "spain",
+        "date": "2026-12-07"
+      },
+      {
+        "slug": "germany-wadephul-china-ukraine-peace",
+        "section": "germany",
+        "date": "2026-12-07"
+      },
+      {
+        "slug": "germany-kuendigung-paper-form",
+        "section": "germany",
+        "date": "2026-12-07"
+      },
+      {
+        "slug": "germany-tenhagen-finance-50-plus",
+        "section": "germany",
+        "date": "2026-12-07"
+      },
+      {
+        "slug": "berlin-vergesellschaftung-business-warnings",
+        "section": "berlin",
+        "date": "2026-12-07"
+      },
+      {
+        "slug": "berlin-oberschule-transition-parent-survey",
+        "section": "berlin",
+        "date": "2026-12-07"
+      },
+      {
+        "slug": "berlin-stasi-murder-friedrichstrasse-bgh",
+        "section": "berlin",
+        "date": "2026-12-07"
+      },
+      {
+        "slug": "world-eisenkot-minority-government-israel",
+        "section": "world",
+        "date": "2026-12-07"
+      },
+      {
+        "slug": "world-a7-ghana-gold-for-oil",
+        "section": "world",
+        "date": "2026-12-07"
+      },
+      {
+        "slug": "world-china-fujian-tunnel-fire",
+        "section": "world",
+        "date": "2026-12-07"
+      },
+      {
+        "slug": "spain-pp-vox-social-rights-contrarreforma",
+        "section": "spain",
+        "date": "2026-12-06"
+      },
+      {
+        "slug": "spain-pp-limits-vox-cabinet-defence",
+        "section": "spain",
+        "date": "2026-12-06"
+      },
+      {
+        "slug": "spain-who-gave-pp-vox-victory-poor-neighbourhoods",
+        "section": "spain",
+        "date": "2026-12-06"
+      },
+      {
+        "slug": "germany-exports-record-2026-europe-pillar",
+        "section": "germany",
+        "date": "2026-12-06"
+      },
+      {
+        "slug": "germany-pflege-applications-surge-before-reform",
+        "section": "germany",
+        "date": "2026-12-06"
+      },
+      {
+        "slug": "germany-jobcenter-cuts-ukrainians-income-check",
+        "section": "germany",
+        "date": "2026-12-06"
+      },
+      {
+        "slug": "berlin-wegner-nationwide-firework-sales-ban",
+        "section": "berlin",
+        "date": "2026-12-06"
+      },
+      {
+        "slug": "berlin-mercedes-keeps-all-german-plants-marienfelde",
+        "section": "berlin",
+        "date": "2026-12-06"
+      },
+      {
+        "slug": "berlin-nazi-code-plates-pinneberg-vs-berlin",
+        "section": "berlin",
+        "date": "2026-12-06"
+      },
+      {
+        "slug": "world-kenya-ol-pejeta-ceo-arrested-rhino-deaths",
+        "section": "world",
+        "date": "2026-12-06"
+      },
+      {
+        "slug": "world-openai-anthropic-post-quantum-cryptography-2027",
+        "section": "world",
+        "date": "2026-12-06"
+      },
+      {
+        "slug": "world-meloni-energy-aid-2027-reelection",
+        "section": "world",
+        "date": "2026-12-06"
+      },
+      {
+        "slug": "spain-psoe-takes-bng-seat-a-coruna-cera",
+        "section": "spain",
+        "date": "2026-12-05"
+      },
+      {
+        "slug": "spain-pp-vox-spending-cuts-budget-fantasy",
+        "section": "spain",
+        "date": "2026-12-05"
+      },
+      {
+        "slug": "spain-pujol-son-convicted-family-cleared",
+        "section": "spain",
+        "date": "2026-12-05"
+      },
+      {
+        "slug": "germany-iw-forecast-growth-slows-2027",
+        "section": "germany",
+        "date": "2026-12-05"
+      },
+      {
+        "slug": "germany-klingbeil-income-tax-reform-blockade",
+        "section": "germany",
+        "date": "2026-12-05"
+      },
+      {
+        "slug": "germany-erikativ-comic-language",
+        "section": "germany",
+        "date": "2026-12-05"
+      },
+      {
+        "slug": "berlin-hitler-bunker-demolition-internal-mails",
+        "section": "berlin",
+        "date": "2026-12-05"
+      },
+      {
+        "slug": "berlin-expropriation-poll-56-percent-against",
+        "section": "berlin",
+        "date": "2026-12-05"
+      },
+      {
+        "slug": "berlin-ao-hostel-founder-tourism-lull",
+        "section": "berlin",
+        "date": "2026-12-05"
+      },
+      {
+        "slug": "world-venezuela-gonzalez-returns-exile",
+        "section": "world",
+        "date": "2026-12-05"
+      },
+      {
+        "slug": "world-nvidia-filing-delay-taiwan-shipments",
+        "section": "world",
+        "date": "2026-12-05"
+      },
+      {
+        "slug": "world-pakistan-balochistan-copper-mine-hostages",
+        "section": "world",
+        "date": "2026-12-05"
+      }
+    ],
+    "rejected_candidates": [
+      {
+        "id": "rss-spain-104cb3508d",
+        "headline": "Trump anuncia varios días de alto el fuego en Ucrania durante la Navidad tras hablar con Putin",
+        "section": "spain",
+        "reason": "publisher_cap:eldiario.es",
+        "relevance_score": 60,
+        "notes": [
+          "feed:+35",
+          "publisher:+8"
+        ]
+      },
+      {
+        "id": "rss-spain-7d85dbce8f",
+        "headline": "¿Cómo votaron ricos y pobres? Vox y SALF crecieron en los barrios humildes",
+        "section": "spain",
+        "reason": "rank_below_cap",
+        "relevance_score": 59,
+        "notes": [
+          "feed:+35",
+          "publisher:+7"
+        ]
+      },
+      {
+        "id": "rss-spain-2682aa018d",
+        "headline": "Cuando mueren los últimos",
+        "section": "spain",
+        "reason": "rank_below_cap",
+        "relevance_score": 59,
+        "notes": [
+          "feed:+35",
+          "publisher:+7"
+        ]
+      },
+      {
+        "id": "rss-spain-ac7c50a68f",
+        "headline": "Las ‘pelis’ que le gustan a Abascal",
+        "section": "spain",
+        "reason": "rank_below_cap",
+        "relevance_score": 59,
+        "notes": [
+          "feed:+35",
+          "publisher:+7"
+        ]
+      },
+      {
+        "id": "rss-spain-080c631076",
+        "headline": "El hombre que abrió el sepulcro de Cristóbal Colón: ni un dato publicado en 23 años y acusaciones de vender humo",
+        "section": "spain",
+        "reason": "rank_below_cap",
+        "relevance_score": 59,
+        "notes": [
+          "feed:+35",
+          "publisher:+7"
+        ]
+      },
+      {
+        "id": "rss-spain-b8fa4ccdc9",
+        "headline": "Puigdemont vuelve a Catalunya nueve años después sin haber definido su futuro político",
+        "section": "spain",
+        "reason": "rank_below_cap",
+        "relevance_score": 58,
+        "notes": [
+          "feed:+35",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-spain-af43e8c416",
+        "headline": "Las primeras horas de Puigdemont en Catalunya: En coche oficial al Parlament y visita a Amer",
+        "section": "spain",
+        "reason": "rank_below_cap",
+        "relevance_score": 58,
+        "notes": [
+          "feed:+35",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-spain-8a4230cec6",
+        "headline": "¿Y ahora qué? Los deberes del expresident",
+        "section": "spain",
+        "reason": "rank_below_cap",
+        "relevance_score": 58,
+        "notes": [
+          "feed:+35",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-spain-34a4a8ebc2",
+        "headline": "Vuelve a casa, vuelve",
+        "section": "spain",
+        "reason": "rank_below_cap",
+        "relevance_score": 58,
+        "notes": [
+          "feed:+35",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-spain-311ac90a55",
+        "headline": "La JEC expedienta de nuevo a Intxaurrondo por poner una silla vacía para Feijóo en su programa",
+        "section": "spain",
+        "reason": "rank_below_cap",
+        "relevance_score": 58,
+        "notes": [
+          "feed:+35",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-spain-fe87b39014",
+        "headline": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Franco",
+        "section": "spain",
+        "reason": "rank_below_cap",
+        "relevance_score": 58,
+        "notes": [
+          "feed:+35",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-spain-d827c89911",
+        "headline": "Vox enfría un pacto inminente con el PP por “el caos y el desastre” de Sánchez",
+        "section": "spain",
+        "reason": "rank_below_cap",
+        "relevance_score": 58,
+        "notes": [
+          "feed:+35",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-germany-ce0d32a513",
+        "headline": "Virusinfektion: Wieder mehr Mpox in Deutschland - auch Baby infiziert",
+        "section": "germany",
+        "reason": "publisher_cap:handelsblatt.com",
+        "relevance_score": 60,
+        "notes": [
+          "feed:+35",
+          "publisher:+8"
+        ]
+      },
+      {
+        "id": "rss-germany-c8209e1f68",
+        "headline": "Schiffshebewerke Niederfinow: Ministerium: Hilfe für Besucherbetrieb nicht möglich",
+        "section": "germany",
+        "reason": "rank_below_cap",
+        "relevance_score": 58,
+        "notes": [
+          "feed:+35",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-germany-3b90c6a06d",
+        "headline": "Tiere und der Jahreswechsel: Flughäfen werden für Hunde an Silvester zum Rückzugsort",
+        "section": "germany",
+        "reason": "rank_below_cap",
+        "relevance_score": 58,
+        "notes": [
+          "feed:+35",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-germany-41e42f3430",
+        "headline": "Bahnstrecke Hamburg–Berlin: Fast jeder zweite Zug auf sanierter Strecke Hamburg–Berlin zu spät",
+        "section": "germany",
+        "reason": "rank_below_cap",
+        "relevance_score": 58,
+        "notes": [
+          "feed:+35",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-germany-d3ccd0af50",
+        "headline": "Bundesstraße: Auto prallt gegen Baum und fängt Feuer",
+        "section": "germany",
+        "reason": "rank_below_cap",
+        "relevance_score": 58,
+        "notes": [
+          "feed:+35",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-germany-73f2998ef0",
+        "headline": "Widerstands-Kollektiv: Die Luft ist raus",
+        "section": "germany",
+        "reason": "rank_below_cap",
+        "relevance_score": 58,
+        "notes": [
+          "feed:+35",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-germany-c265be00a7",
+        "headline": "Krieg in der Ukraine: Feuerpausen über Feiertage: Moskau und Kiew zeigen sich offen für Trumps Vorschlag",
+        "section": "germany",
+        "reason": "rank_below_cap",
+        "relevance_score": 57,
+        "notes": [
+          "feed:+35",
+          "publisher:+5"
+        ]
+      },
+      {
+        "id": "rss-germany-78843eb5c7",
+        "headline": "Demonstration auf dem Geschwister-Scholl-Platz: Die Demokratie leuchtet",
+        "section": "germany",
+        "reason": "rank_below_cap",
+        "relevance_score": 57,
+        "notes": [
+          "feed:+35",
+          "publisher:+5"
+        ]
+      },
+      {
+        "id": "rss-germany-93e6bfbf37",
+        "headline": "Newsblog zu Sachsen-Anhalt: Staatssekretärin in Siegmunds Regierung tritt Amt nicht an",
+        "section": "germany",
+        "reason": "rank_below_cap",
+        "relevance_score": 57,
+        "notes": [
+          "feed:+35",
+          "publisher:+5"
+        ]
+      },
+      {
+        "id": "rss-germany-afa5d8bcaf",
+        "headline": "Arbeitsplätze verschwinden: Was bleibt übrig von der deutschen Autoindustrie?",
+        "section": "germany",
+        "reason": "rank_below_cap",
+        "relevance_score": 56,
+        "notes": [
+          "feed:+35",
+          "publisher:+4"
+        ]
+      },
+      {
+        "id": "rss-germany-2a7cefd443",
+        "headline": "Deutschland Liveblog: Siegmunds Innenminister hat AfD-Akten des Verfassungsschutzes angefordert",
+        "section": "germany",
+        "reason": "rank_below_cap",
+        "relevance_score": 56,
+        "notes": [
+          "feed:+35",
+          "publisher:+4"
+        ]
+      },
+      {
+        "id": "rss-germany-929299aa92",
+        "headline": "Sachsen-Anhalt: „Es ist richtig, ein Zeichen zu setzen“",
+        "section": "germany",
+        "reason": "rank_below_cap",
+        "relevance_score": 56,
+        "notes": [
+          "feed:+35",
+          "publisher:+4"
+        ]
+      },
+      {
+        "id": "rss-berlin-52c6161016",
+        "headline": "Kriminalität: Mord in Auftrag gegeben? 45-Jähriger in Berlin festgenommen",
+        "section": "berlin",
+        "reason": "publisher_cap:tagesspiegel.de",
+        "relevance_score": 72,
+        "notes": [
+          "feed:+35",
+          "locality:+12",
+          "publisher:+8"
+        ]
+      },
+      {
+        "id": "rss-berlin-088c7c053a",
+        "headline": "Koalitionsverhandlungen: Rot-Grün-Rot bekennt sich weiter zur Vergesellschaftung",
+        "section": "berlin",
+        "reason": "rank_below_cap",
+        "relevance_score": 70,
+        "notes": [
+          "feed:+35",
+          "locality:+12",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-berlin-bd82986049",
+        "headline": "Frost, Schnee und Glätte für Berlin und Brandenburg angekündigt",
+        "section": "berlin",
+        "reason": "rank_below_cap",
+        "relevance_score": 70,
+        "notes": [
+          "feed:+35",
+          "locality:+12",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "wp-berlin-e912dc431f",
+        "headline": "The Berlin Wall Could Become a World Heritage Site",
+        "section": "berlin",
+        "reason": "rank_below_cap",
+        "relevance_score": 54,
+        "notes": [
+          "feed:+35",
+          "locality:+12",
+          "dedup:-15 (berlin-russian-fake-news-berlin-election-cdu)",
+          "publisher:+5"
+        ]
+      },
+      {
+        "id": "rss-berlin-8c6acd1f4c",
+        "headline": "Fußball-Bundesliga: Union zum Krisenduell in Stuttgart",
+        "section": "berlin",
+        "reason": "rank_below_cap",
+        "relevance_score": 42,
+        "notes": [
+          "feed:+35",
+          "locality:+12",
+          "sport:-30",
+          "publisher:+8"
+        ]
+      },
+      {
+        "id": "rss-berlin-0c25b52d28",
+        "headline": "2. Fußball-Bundesliga: Herthas Auftrag: Siebter Sieg im siebten Heimspiel",
+        "section": "berlin",
+        "reason": "rank_below_cap",
+        "relevance_score": 42,
+        "notes": [
+          "feed:+35",
+          "locality:+12",
+          "sport:-30",
+          "publisher:+8"
+        ]
+      },
+      {
+        "id": "rss-berlin-84c74d3466",
+        "headline": "Deutsche Eishockey Liga: 2:5: Eisbären müssen Spitzenreiter München ziehen lassen",
+        "section": "berlin",
+        "reason": "rank_below_cap",
+        "relevance_score": 42,
+        "notes": [
+          "feed:+35",
+          "locality:+12",
+          "sport:-30",
+          "publisher:+8"
+        ]
+      },
+      {
+        "id": "rss-berlin-0cc23f9599",
+        "headline": "Fußball-Regionalliga: Zwei Pleiten für Berlin, BFC holt Remis",
+        "section": "berlin",
+        "reason": "rank_below_cap",
+        "relevance_score": 40,
+        "notes": [
+          "feed:+35",
+          "locality:+12",
+          "sport:-30",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-berlin-9831530f8b",
+        "headline": "💩🎆#553: AfD state premier, AfD ban, Menorah damaged",
+        "section": "berlin",
+        "reason": "rank_below_cap",
+        "relevance_score": 38,
+        "notes": [
+          "feed:+35",
+          "locality:+12",
+          "dedup:-30 (germany-merz-greets-siegmund-afd-premier, berlin-states-afd-ban-review-bundesrat)",
+          "publisher:+4"
+        ]
+      },
+      {
+        "id": "rss-berlin-0bcc4afd60",
+        "headline": "Schiffshebewerke Niederfinow: Ministerium: Hilfe für Besucherbetrieb nicht möglich",
+        "section": "berlin",
+        "reason": "rank_below_cap",
+        "relevance_score": 35,
+        "notes": [
+          "feed:+35",
+          "locality_missing:-25",
+          "publisher:+8"
+        ]
+      },
+      {
+        "id": "rss-berlin-5ac7184812",
+        "headline": "Mehr Bürgernähe: SPD-Landrat Schmidt hofft auf mehr Schwung für Regierung",
+        "section": "berlin",
+        "reason": "rank_below_cap",
+        "relevance_score": 35,
+        "notes": [
+          "feed:+35",
+          "locality_missing:-25",
+          "publisher:+8"
+        ]
+      },
+      {
+        "id": "rss-berlin-d3401547bc",
+        "headline": "Silvester-Schäden: Kugelbomben-Explosion: Alle Verdächtigen ermittelt",
+        "section": "berlin",
+        "reason": "rank_below_cap",
+        "relevance_score": 35,
+        "notes": [
+          "feed:+35",
+          "locality_missing:-25",
+          "publisher:+8"
+        ]
+      },
+      {
+        "id": "rss-world-dd58271218",
+        "headline": "A surprising, welcome shift in China’s justice system",
+        "section": "world",
+        "reason": "rank_below_cap",
+        "relevance_score": 65,
+        "notes": [
+          "feed:+35",
+          "priority:+6",
+          "publisher:+7"
+        ]
+      },
+      {
+        "id": "rss-world-9f12629efe",
+        "headline": "How Putin’s war is wrecking Russia",
+        "section": "world",
+        "reason": "rank_below_cap",
+        "relevance_score": 65,
+        "notes": [
+          "feed:+35",
+          "priority:+6",
+          "publisher:+7"
+        ]
+      },
+      {
+        "id": "rss-world-52ebad720a",
+        "headline": "The danger of giving your boss feedback",
+        "section": "world",
+        "reason": "rank_below_cap",
+        "relevance_score": 65,
+        "notes": [
+          "feed:+35",
+          "priority:+6",
+          "publisher:+7"
+        ]
+      },
+      {
+        "id": "rss-world-329c0f9852",
+        "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+        "section": "world",
+        "reason": "rank_below_cap",
+        "relevance_score": 64,
+        "notes": [
+          "feed:+35",
+          "priority:+6",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-world-ddfaa3eb90",
+        "headline": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+        "section": "world",
+        "reason": "rank_below_cap",
+        "relevance_score": 64,
+        "notes": [
+          "feed:+35",
+          "priority:+6",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-world-147127eda4",
+        "headline": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+        "section": "world",
+        "reason": "rank_below_cap",
+        "relevance_score": 64,
+        "notes": [
+          "feed:+35",
+          "priority:+6",
+          "publisher:+6"
+        ]
+      },
+      {
+        "id": "rss-world-2d9cd265a5",
+        "headline": "Viral Chinese app lets users crowdsource opinions on impulse buys",
+        "section": "world",
+        "reason": "rank_below_cap",
+        "relevance_score": 63,
+        "notes": [
+          "feed:+35",
+          "priority:+6",
+          "publisher:+5"
+        ]
+      },
+      {
+        "id": "rss-world-9362739172",
+        "headline": "AI has weakened the cryptography underpinning the digital economy",
+        "section": "world",
+        "reason": "rank_below_cap",
+        "relevance_score": 62,
+        "notes": [
+          "feed:+35",
+          "priority:+18",
+          "dedup:-15 (spain-post-quantum-cryptography-eu-race)",
+          "publisher:+7"
+        ]
+      },
+      {
+        "id": "rss-world-17cff9d8be",
+        "headline": "Hacker Exposes Security Flaws in Six Countries’ Immigration Systems",
+        "section": "world",
+        "reason": "rank_below_cap",
+        "relevance_score": 61,
+        "notes": [
+          "feed:+35",
+          "priority:+6",
+          "publisher:+3"
+        ]
+      },
+      {
+        "id": "rss-world-cdbfc762b2",
+        "headline": "The Authoritarian AI Paradox",
+        "section": "world",
+        "reason": "rank_below_cap",
+        "relevance_score": 61,
+        "notes": [
+          "feed:+35",
+          "priority:+6",
+          "publisher:+3"
+        ]
+      },
+      {
+        "id": "rss-world-f94260a421",
+        "headline": "Here Comes a ‘Dr. Strangelove’ for AI",
+        "section": "world",
+        "reason": "rank_below_cap",
+        "relevance_score": 61,
+        "notes": [
+          "feed:+35",
+          "priority:+6",
+          "publisher:+3"
+        ]
+      },
+      {
+        "id": "rss-world-0f0987710d",
+        "headline": "Sánchez passes poisoned EU budget chalice to Feijóo",
+        "section": "world",
+        "reason": "rank_below_cap",
+        "relevance_score": 60,
+        "notes": [
+          "feed:+35",
+          "priority:+6",
+          "publisher:+2"
+        ]
+      }
+    ],
+    "running_stories_on_cooldown": [],
+    "note": "Pre-ranked with editorial relevance from topics.yaml, dedup_index.md, and news_relevance rules in sources.yaml. Synthesis must still apply hard reject rules in news-briefing-style.mdc. running_stories_on_cooldown: do not give these a Spain slot; park a one-liner in Other Headlines unless an extraordinary trigger hit."
+  },
+  "note": "Token-light slice for synthesis. Full warehouse is in -raw.json. All items come from RSS or WordPress feeds — copy source URLs verbatim."
+}
