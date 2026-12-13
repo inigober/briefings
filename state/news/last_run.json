@@ -1,18 +1,18 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-12",
-  "briefing_date": "2026-12-12",
-  "inbox_date": "2026-12-12",
+  "date": "2026-12-13",
+  "briefing_date": "2026-12-13",
+  "inbox_date": "2026-12-13",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-12.md",
-  "inbox_path": "inbox/news/2026-12-12-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-13.md",
+  "inbox_path": "inbox/news/2026-12-13-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "eldiario.es/EL PAÍS PP–Vox foreign-policy and Abascal vice-presidency pieces; Moreno-style pact analysis; Babelia/books lists; Villegas judge profile", "section": "spain", "reason": "PP–Vox talks and Abascal role covered 2026-12-06/09/10 without material development; books lists are culture, not news"},
-    {"headline": "Handelsblatt Today Plus AI podcast (x2), Shisha tobacco; Tagesspiegel Westminster restoration, climate-lawyers feature; Handelsblatt DGB/AfD interview; Zeit AfD-ban and Grass/Hesse podcasts", "section": "germany", "reason": "podcast duplicates and low novelty; Westminster/climate features not Germany-focused; AfD theme covered 2026-12-09/10; US budget moved to World; shisha parked in Other Headlines"},
-    {"headline": "Tagesspiegel Hamburg–Berlin rail delays, Uber Eats DIY delivery, Freiheitsfonds, Treptow-Köpenick Bezirksamt; rbb24 drug-taxi raid, contract-killing arrest, Waldzustand, Quartier 206", "section": "berlin", "reason": "Treptow-Köpenick covered 2026-12-11; crime and property items parked in Other Headlines; Hamburg–Berlin rail is a Germany-wide Bahn theme; publisher_cap on Tagesspiegel respected"},
-    {"headline": "Economist leaders/newsletters (food, films, NASA, AI safety), FT Bessent, cyber stocks, Politico EU sanctions, Guardian Eritrea, Nikkei Chinese app, Rest of World zero-sum AI race", "section": "world", "reason": "Economist features low novelty; Eritrea parked 2026-12-11; zero-sum AI race used in Selected Reads 2026-12-11; markets and sanctions parked in Other Headlines or Selected Reads"}
+    {"headline": "Puigdemont/Junts commentary, Abascal in Rome, 'Borrar la memoria' newsletter, working-poor feature, Mitterrand duplicates", "section": "spain", "reason": "PP–Vox talks covered 2026-12-06/09/10 without material development; Puigdemont return parked 2026-12-12; duplicate GAL pieces collapsed to one; remaining items parked in Other Headlines"},
+    {"headline": "Handelsblatt/Tagesspiegel duplicate wire items (Islamist funding, G20, Afghans, Bahn); Mittelstand succession; Mike Krüger AI interview", "section": "germany", "reason": "duplicates across publishers collapsed; funding and succession parked in Other Headlines; Krüger is culture, not news"},
+    {"headline": "BSW leadership vote, Friedrichshain protest, Westend fatal crash, Tegel fire, Reuter West noises, weekend tips", "section": "berlin", "reason": "one-off incidents and listings parked in Other Headlines or skipped; weekend tips belong in culture briefing"},
+    {"headline": "Economist food/feedback/China-justice pieces, Guardian ostrich feathers, Atlantic AI wife, Rest of World zero-sum AI race, Nikkei Chennai", "section": "world", "reason": "low novelty or lifestyle; zero-sum AI race used in Selected Reads 2026-12-11; Eritrea and UAE-Sudan parked in Other Headlines"}
   ],
-  "notes": "Fresh inbox dated 2026-12-12, built via backup cron. Publishers: Spain EL PAÍS + eldiario.es x2; Germany Handelsblatt x2 + Die Zeit; Berlin Tagesspiegel x2 + rbb24; World FT, The Guardian, Tagesspiegel. World regions: North America (US budget), Latin America (Venezuela). publisher_pool_thin not triggered. Dedup entries older than 14 days and selected-reads entries older than 5 briefings not trimmed."
+  "notes": "Fresh inbox dated 2026-12-13, built via backup cron. Publishers: Spain eldiario.es + EL PAÍS x2; Germany Handelsblatt x2 + Tagesspiegel; Berlin Tagesspiegel + rbb24 + Berliner Zeitung; World Handelsblatt, EL PAÍS, Tagesspiegel. World regions: Middle East (Israel), Latin America (Cuba), North America (G20 Miami). Dedup entries older than 14 days and selected-reads entries older than 5 briefings not trimmed."
 }

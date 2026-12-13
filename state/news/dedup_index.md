@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-13
+
+- **spain-mitterrand-archives-gonzalez-gal** — eldiario.es/Mediapart: Mitterrand archives say Felipe González knew of GAL actions (section: spain)
+- **spain-pp-remigracion-eu-return-regulation** — EL PAÍS: PP seeks legal fit for Vox's remigration in EU return regulation (section: spain)
+- **spain-galicia-narco-more-active** — EL PAÍS: Galician drug trade more active than ever after Sito Miñanco arrest (section: spain)
+- **germany-bahn-new-timetable-it-problems** — Handelsblatt: new Bahn timetable starts with major IT problems (section: germany)
+- **germany-afghans-admission-pledges-four-may-enter** — Tagesspiegel/dpa: only four Afghans with admission pledges may enter (section: germany)
+- **germany-interhyp-mortgage-rates-price-cuts** — Handelsblatt: mortgage rates above 4% force sellers to cut prices (section: germany)
+- **berlin-giffey-no-member-vote-coalition** — Tagesspiegel/dpa: Giffey will vote No in SPD member ballot on coalition (section: berlin)
+- **berlin-tvo-expressway-coalition-doubts** — rbb24: red-green-red sees little prospect for Tangentialverbindung Ost (section: berlin)
+- **berlin-aeroflot-892-40th-anniversary** — Berliner Zeitung: 40 years since Aeroflot crash at Bohnsdorf, 72 dead (section: berlin)
+- **world-israel-netanyahu-defiant-protests-new-government** — Handelsblatt: Netanyahu vows fight, clashes at Tel Aviv protests after change of power (section: world)
+- **world-trump-cuba-something-will-happen-diaz-canel** — EL PAÍS: Trump on Cuba "something will happen"; Díaz-Canel defiant (section: world)
+- **world-g20-miami-trump-golf-hotel** — Tagesspiegel/dpa: G20 summit in Trump's Miami golf hotel (section: world)
+
 ## 2026-12-12
 
 - **spain-pp-venezuela-sanctions-delcy-rodriguez-brussels** — EL PAÍS: PP demands EU keep sanctions on Delcy Rodríguez, confusion in Brussels (section: spain)

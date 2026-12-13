@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-13
+
+- [Kremlin-backed fintech laundered $10bn using Tether](https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1) — Financial Times
+- [At least 1,600 injured, 11 killed by blast at Serbian explosives factory](https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
+- [US, China each have an Achilles' heel in the race to dominate AI](https://asia.nikkei.com/spotlight/comment/us-china-each-have-an-achilles-heel-in-the-race-to-dominate-ai) — Nikkei Asia
+- [How Putin’s war is wrecking Russia](https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia) — The Economist
+
 ## 2026-12-12
 
 - [Bessent’s market interventions fade as investors bet against ‘the house’](https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1) — Financial Times
