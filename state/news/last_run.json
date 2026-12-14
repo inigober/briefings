@@ -1,18 +1,18 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-13",
-  "briefing_date": "2026-12-13",
-  "inbox_date": "2026-12-13",
+  "date": "2026-12-14",
+  "briefing_date": "2026-12-14",
+  "inbox_date": "2026-12-14",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-13.md",
-  "inbox_path": "inbox/news/2026-12-13-synthesis.json",
-  "items_count": 12,
+  "briefing_path": "briefings/news/2026-12-14.md",
+  "inbox_path": "inbox/news/2026-12-14-synthesis.json",
+  "items_count": 11,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Puigdemont/Junts commentary, Abascal in Rome, 'Borrar la memoria' newsletter, working-poor feature, Mitterrand duplicates", "section": "spain", "reason": "PP–Vox talks covered 2026-12-06/09/10 without material development; Puigdemont return parked 2026-12-12; duplicate GAL pieces collapsed to one; remaining items parked in Other Headlines"},
-    {"headline": "Handelsblatt/Tagesspiegel duplicate wire items (Islamist funding, G20, Afghans, Bahn); Mittelstand succession; Mike Krüger AI interview", "section": "germany", "reason": "duplicates across publishers collapsed; funding and succession parked in Other Headlines; Krüger is culture, not news"},
-    {"headline": "BSW leadership vote, Friedrichshain protest, Westend fatal crash, Tegel fire, Reuter West noises, weekend tips", "section": "berlin", "reason": "one-off incidents and listings parked in Other Headlines or skipped; weekend tips belong in culture briefing"},
-    {"headline": "Economist food/feedback/China-justice pieces, Guardian ostrich feathers, Atlantic AI wife, Rest of World zero-sum AI race, Nikkei Chennai", "section": "world", "reason": "low novelty or lifestyle; zero-sum AI race used in Selected Reads 2026-12-11; Eritrea and UAE-Sudan parked in Other Headlines"}
+    {"headline": "Maragall tributes and opinion pieces (eldiario.es x3, EL PAÍS x5)", "section": "spain", "reason": "one theme per section: one Maragall obituary kept, remaining pieces parked in Other Headlines; Spain has only 2 stories because the remaining eligible pool is the handover or Maragall duplicates (rejected candidates carry no URLs)"},
+    {"headline": "Anthropic chief on model risk, Handelsblatt/Tagesspiegel DLR duplicate, ski-holiday rights, Siegmund Miosga talk, AfD aesthetics", "section": "germany", "reason": "AI story is global (Other Headlines); DLR duplicate collapsed; ski rights is service content; Siegmund and AfD pieces are commentary on a topic covered 2026-12-09"},
+    {"headline": "Wegner calls Left a 'security risk', Neukölln mayoral candidate Abed, BSW leadership, Fahrplanwechsel, Flixbus crash, stolen bus, snow gallery, Weihnachtsmänner Ludwigsfelde", "section": "berlin", "reason": "RRG internal-security dispute covered 2026-12-12 (one coalition theme only); remaining items one-off incidents, off-area or timetable already covered 2026-12-13; parked in Other Headlines or skipped"},
+    {"headline": "Economist stomach bugs, SoftBank, Wall Street 2027 forecast, Santa rally, Kyiv car bomb, French journalist North Korea, US statehouses AI regulation", "section": "world", "reason": "lifestyle or market noise; AI themes used in Selected Reads; Kyiv bomb and markets parked in Other Headlines; publisher_pool_thin not triggered"}
   ],
-  "notes": "Fresh inbox dated 2026-12-13, built via backup cron. Publishers: Spain eldiario.es + EL PAÍS x2; Germany Handelsblatt x2 + Tagesspiegel; Berlin Tagesspiegel + rbb24 + Berliner Zeitung; World Handelsblatt, EL PAÍS, Tagesspiegel. World regions: Middle East (Israel), Latin America (Cuba), North America (G20 Miami). Dedup entries older than 14 days and selected-reads entries older than 5 briefings not trimmed."
+  "notes": "Fresh inbox dated 2026-12-14. Publishers: Spain EL PAÍS + eldiario.es (2 stories only, thin pool); Germany Handelsblatt x2 + Tagesspiegel; Berlin Tagesspiegel x2 + rbb24; World FT + Guardian x2. World regions: East Asia (China x2), Middle East (Gulf). Dedup entries older than 14 days and selected-reads entries older than 5 briefings not trimmed. Gap: Spain has 2 stories, not 3."
 }

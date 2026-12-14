@@ -6,6 +6,20 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-14
+
+- **spain-maragall-dies-85** — EL PAÍS: Pasqual Maragall, ex-president of Catalonia and Barcelona mayor, dies at 85 (section: spain)
+- **spain-sanchez-feijoo-moncloa-handover** — eldiario.es: Sánchez and Feijóo meet in Moncloa to begin handover of power (section: spain)
+- **germany-dlr-regional-airports-study** — Handelsblatt: DLR study of 15 regional airports finds they can do more (section: germany)
+- **germany-katastrophenschutz-leuchttuerme-berlin** — Tagesspiegel: fewer than half of Berlin's 56 disaster-relief points ready (section: germany)
+- **germany-telekom-ai-call-assistant** — Handelsblatt: Telekom launches AI assistant for mobile calls, 17 languages (section: germany)
+- **berlin-spd-forum-against-rrg** — Tagesspiegel: SPD-internal opponents of red-green-red hold forum (section: berlin)
+- **berlin-westendbruecke-crane-lift** — rbb24: Westendbrücke replacement, 72 m crane lifts 200 t parts over Ringbahn (section: berlin)
+- **berlin-tafel-volunteers-after-christmas** — Tagesspiegel: Berliner Tafel seeks helpers to pack 5,200 food bags (section: berlin)
+- **world-xi-warns-eu-de-sinicising-g20** — Financial Times: Xi warns EU against "de-Sinicising" trade as G20 opens (section: world)
+- **world-china-gansu-earthquake-39-dead** — The Guardian: magnitude 5.4 Gansu quake kills at least 39 (section: world)
+- **world-eu-gcc-human-rights-brussels** — The Guardian: rights groups urge EU to press Gulf states at EU–GCC meeting (section: world)
+
 ## 2026-12-13
 
 - **spain-mitterrand-archives-gonzalez-gal** — eldiario.es/Mediapart: Mitterrand archives say Felipe González knew of GAL actions (section: spain)

@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-14
+
+- [Chip-backed AI debt deals surpass $200bn](https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1) — Financial Times
+- [The Authoritarian AI Paradox](https://foreignpolicy.com/2026/12/11/artificial-intelligence-ai-authoritarian-governments-dictatorship-information-problem/) — Foreign Policy
+- [When will AI start improving itself recursively?](https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively) — The Economist
+- [Le Joe Rogan expérience: French election favorites embrace new media](https://www.politico.eu/article/joe-rogan-experience-france-election-new-media/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
+
 ## 2026-12-13
 
 - [Kremlin-backed fintech laundered $10bn using Tether](https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1) — Financial Times
