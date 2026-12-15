@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-15
+
+- **spain-vox-threatens-leave-if-epp-dictates-pp-policy** — eldiario.es: Vox says it will not join a Feijóo government if the EPP sets PP policy (section: spain)
+- **spain-gibraltar-picardo-treaty-no-renegotiation** — EL PAÍS: outgoing chief minister Picardo says treaty cannot be renegotiated (section: spain)
+- **spain-nietos-law-instruction-repeal-nationalities** — EL PAÍS: experts on whether repealing the grandchildren's-law instruction voids nationalities (section: spain)
+- **germany-dobrindt-anti-socialisation-law-cabinet** — Tagesspiegel/dpa: Dobrindt bill to bar state expropriation of homes goes to cabinet Wednesday (section: germany)
+- **germany-siegmund-100-day-plans-saxony-anhalt** — Die Zeit: AfD premier Siegmund's first government statement, 100-day plans (section: germany)
+- **germany-boerse-zew-us-inflation** — Handelsblatt: investors watch ZEW index and US inflation data (section: germany)
+- **berlin-rigaer-94-eviction-begins** — Tagesspiegel: bailiffs and police begin checking flats in Rigaer 94 (section: berlin)
+- **berlin-christmas-market-ban-three-islamists** — rbb24: three Islamists barred from Christmas markets (section: berlin)
+- **berlin-mitte-linke-keller-bsw-mayor-vote** — Tagesspiegel: Mitte Left hopes for BSW votes in mayoral election after Greens split (section: berlin)
+- **world-raoni-metuktire-dies-brazil** — The Guardian: Indigenous leader Raoni Metuktire dies (section: world)
+- **world-somali-airlines-relaunch-35-years** — The Guardian: Somali Airlines flies again, Mogadishu to Nairobi (section: world)
+- **world-india-iphone-makers-talent-war** — Rest of World: Tata and Foxconn fight over talent in India (section: world)
+
 ## 2026-12-14
 
 - **spain-maragall-dies-85** — EL PAÍS: Pasqual Maragall, ex-president of Catalonia and Barcelona mayor, dies at 85 (section: spain)

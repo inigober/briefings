@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-15
+
+- [Europe’s new migration bargain: work here, grow old elsewhere](https://www.ft.com/content/dde9d24d-f2a4-4a68-9def-f0be8dc48d1f) — Financial Times
+- [The Winter War Is About Ukraine’s Will](https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will/) — Foreign Policy
+- [Lisnard’s French election surge swamps his tiny campaign team](https://www.politico.eu/article/david-lisnard-campaign-struggles-manage-rapid-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
+- [Is Oracle betting the house on OpenAI?](https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai) — The Economist
+
 ## 2026-12-14
 
 - [Chip-backed AI debt deals surpass $200bn](https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1) — Financial Times
