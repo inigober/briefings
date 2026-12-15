@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-15",
+  "cap_usd": 2.0,
+  "spent_usd": 0.46016,
+  "estimated": true,
+  "cap_exceeded": false,
+  "calls": [
+    {
+      "section": "culture_search_music",
+      "model": "gpt-6.1-sol",
+      "input_tokens": 26616,
+      "cached_tokens": 0,
+      "output_tokens": 1190,
+      "web_search_calls": 4,
+      "cost_usd": 0.105132,
+      "at": "2026-12-15T08:04:13.549226+00:00"
+    },
+    {
+      "section": "culture_search_exhibitions",
+      "model": "gpt-6.1-sol",
+      "input_tokens": 31665,
+      "cached_tokens": 4580,
+      "output_tokens": 1257,
+      "web_search_calls": 4,
+      "cost_usd": 0.107198,
+      "at": "2026-12-15T08:04:47.748471+00:00"
+    },
+    {
+      "section": "culture_search_film",
+      "model": "gpt-6.1-sol",
+      "input_tokens": 30555,
+      "cached_tokens": 4580,
+      "output_tokens": 1586,
+      "web_search_calls": 4,
+      "cost_usd": 0.108268,
+      "at": "2026-12-15T08:05:30.166715+00:00"
+    },
+    {
+      "section": "culture_search_performing_arts",
+      "model": "gpt-6.1-sol",
+      "input_tokens": 31655,
+      "cached_tokens": 4580,
+      "output_tokens": 2097,
+      "web_search_calls": 4,
+      "cost_usd": 0.115578,
+      "at": "2026-12-15T08:06:26.716537+00:00"
+    },
+    {
+      "section": "culture_structure",
+      "model": "gpt-6.1-sol",
+      "input_tokens": 4577,
+      "cached_tokens": 0,
+      "output_tokens": 1483,
+      "web_search_calls": 0,
+      "cost_usd": 0.023984,
+      "at": "2026-12-15T08:06:50.739074+00:00"
+    }
+  ],
+  "last_run_at": "2026-12-15T08:06:50.739105+00:00"
+}

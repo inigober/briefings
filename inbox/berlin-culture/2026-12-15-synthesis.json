@@ -1,0 +1,601 @@
+{
+  "briefing_type": "berlin-culture",
+  "date": "2026-12-15",
+  "week_start": "2026-12-16",
+  "week_end": "2026-12-22",
+  "week_label": "December 16–22, 2026",
+  "source_raw": "inbox/berlin-culture/2026-12-15-raw.json",
+  "built_at": "2026-12-15T08:08:37.031794+00:00",
+  "model": "gpt-6.1-sol",
+  "raw_item_count": 86,
+  "section_counts": {
+    "exhibitions": 4,
+    "film": 0,
+    "performing_arts": 1,
+    "music": 2,
+    "wildcards": 4,
+    "advance_radar": 0
+  },
+  "items": [
+    {
+      "id": "exhibitions-ryuichi-sakamoto-seeing-sound-hearing-time-2026",
+      "topic_ids": [
+        "exhibitions",
+        "sound-art",
+        "moving-image",
+        "experimental-electronic"
+      ],
+      "title": "Ryuichi Sakamoto — seeing sound, hearing time",
+      "venue": "Hamburger Bahnhof – Nationalgalerie der Gegenwart, Rieckhallen",
+      "dates": "28 March 2023",
+      "times": "December 16–20 and 22: 10:00–18:00; last admission 17:30. Closed December 21.",
+      "artists": [
+        "Ryuichi Sakamoto",
+        "Shiro Takatani",
+        "Carsten Nicolai",
+        "Apichatpong Weerasethakul"
+      ],
+      "official_url": "https://www.smb.museum/en/exhibitions/detail/ryuichi-sakamoto",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Seven works across five large-scale installations connect experimental electronic music, sound art and moving image, including a tsunami-damaged piano activated through earthquake data.",
+      "ingestion_source": "openai",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": true
+    },
+    {
+      "id": "exhibitions-lina-lapelyte-we-make-years-out-of-hours-2026",
+      "topic_ids": [
+        "exhibitions",
+        "participatory-art",
+        "sound-art",
+        "performance"
+      ],
+      "title": "CHANEL Commission: Lina Lapelytė — We Make Years Out of Hours",
+      "venue": "Hamburger Bahnhof – Nationalgalerie der Gegenwart, Historic Hall",
+      "dates": "25 December 2026",
+      "times": "December 16–20 and 22: 10:00–18:00; last admission 17:30. Closed December 21. These are exhibition visiting hours; performance-session times are not independently verified.",
+      "artists": [
+        "Lina Lapelytė"
+      ],
+      "official_url": "https://www.smb.museum/en/exhibitions/detail/chanel-commission-lina-lapelyte-we-make-years-out-of-hours/",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Participatory installation combining sculpture, performance and sound: performers and visitors rearrange 400,000 wooden cubes, exploring collective action, care, time and coexistence.",
+      "ingestion_source": "openai",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": true
+    },
+    {
+      "id": "index-berlin-html-exhibitions-ac00e23a61",
+      "topic_ids": [
+        "exhibitions"
+      ],
+      "title": "Eine Buchverzweigung - Die Solothurner Paneele von 1976",
+      "venue": "Ebensperger",
+      "dates": "until February 6, 2027",
+      "times": "",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/exhibitions/list/46139/eine-buchverzweigung-die-solothurner-paneele-von-1976",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "INDEX Berlin listing (fewdays) — until February 6, 2027",
+      "ingestion_source": "index_berlin_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-html-exhibitions-f02821d2de",
+      "topic_ids": [
+        "exhibitions"
+      ],
+      "title": "Modell für Malerei",
+      "venue": "Ebensperger",
+      "dates": "until February 6, 2027",
+      "times": "",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/exhibitions/list/45368/modell-fur-malerei",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "INDEX Berlin listing (fewdays) — until February 6, 2027",
+      "ingestion_source": "index_berlin_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "performing-arts-ground-zero-showing-2026-12-19",
+      "topic_ids": [
+        "performing_arts",
+        "contemporary-dance",
+        "circus",
+        "interdisciplinary-performance"
+      ],
+      "title": "Ground Zero. Showing",
+      "venue": "DOCK 11 EDEN, Breite Straße 43, Berlin-Pankow",
+      "dates": "19 December 2026",
+      "times": "17:00",
+      "artists": [
+        "Shared Levitation",
+        "Marion Sparber",
+        "Alan Fuentes Guerra",
+        "20 international dance and circus artists"
+      ],
+      "official_url": "https://dock11-berlin.de/en/tanzschule/program/kalender/ground-zero-showing",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Free public presentation of short pieces developed during a seven-week partnering creation programme, offering a smaller-scale discovery in contemporary dance and interdisciplinary circus. No advance registration required.",
+      "ingestion_source": "openai",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "silent-green-html-music-beeab5663e",
+      "topic_ids": [
+        "music"
+      ],
+      "title": "Elegie für das letzte Licht – Book launch",
+      "venue": "Silent Green (Kuppelhalle)",
+      "dates": "",
+      "times": "07:30",
+      "artists": [],
+      "official_url": "https://www.silent-green.net/en/programme/detail/elegie-fuer-das-letzte-licht?tx_news_pi1%5Bday%5D=1&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026&cHash=73b84cc0ec836f577ff3b90b98aa50b6",
+      "closing_soon": false,
+      "verified": false,
+      "url_live": true,
+      "why_candidate": "Silent Green programme — see venue page",
+      "ingestion_source": "silent_green_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "silent-green-html-music-33635b0554",
+      "topic_ids": [
+        "music"
+      ],
+      "title": "Dedicated Play Festival",
+      "venue": "Silent Green (Kuppelhalle)",
+      "dates": "",
+      "times": "08:00",
+      "artists": [],
+      "official_url": "https://www.silent-green.net/en/programme/detail/dedicated-play-festival?tx_news_pi1%5Bday%5D=2&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026&cHash=670491c210c6a6609a9df87ba2f4bdbb",
+      "closing_soon": false,
+      "verified": false,
+      "url_live": true,
+      "why_candidate": "Silent Green programme — see venue page",
+      "ingestion_source": "silent_green_html",
+      "series_id": "dedicated-play-festival",
+      "event_kind": "festival_overview",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-429f146ffa",
+      "topic_ids": [
+        "wildcards"
+      ],
+      "title": "Filmvorführung The Long Road to The Director’s Chair von Vibeke Løkkeberg",
+      "venue": "Schierker Str. 8 12051 Berlin",
+      "dates": "17 December 2026",
+      "times": "18:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46626/filmvorfuhrung-the-long-road-to-the-director-s-chair-von-vibeke-lokkeberg",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Filmvorführung The Long Road to The Director’s Chair von Vibeke Løkkeberg",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-fde75d5cff",
+      "topic_ids": [
+        "wildcards"
+      ],
+      "title": "Late Night Editions-Weihnachtsmarkt",
+      "venue": "Potsdamer Straße 93 10785 Berlin",
+      "dates": "18 December 2026",
+      "times": "15:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/47102/late-night-editions-weihnachtsmarkt",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Late Night Editions-Weihnachtsmarkt",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-19c15bc628",
+      "topic_ids": [
+        "wildcards"
+      ],
+      "title": "Unspeakable Sittenausstellung. Eine Improvisation",
+      "venue": "Dorotheenstr. 3 10117 Berlin",
+      "dates": "19 December 2026",
+      "times": "13:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/47173/unspeakable-sittenausstellung-eine-improvisation",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Unspeakable Sittenausstellung. Eine Improvisation",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-a1bd08752b",
+      "topic_ids": [
+        "wildcards"
+      ],
+      "title": "Open Studios",
+      "venue": "Regina-Jonas-Str. 41–43\\, Entrace Kottbusser Str. 10\\n 10999 Berlin",
+      "dates": "20 December 2026",
+      "times": "16:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/47170/open-studios",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Open Studios",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "open-studios",
+      "event_kind": "festival_overview",
+      "missing_end_date": false
+    }
+  ],
+  "editorial_context": {
+    "rejected_candidates": [
+      {
+        "id": "index-berlin-html-exhibitions-b39311294c",
+        "title": "Oje oje",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-62da297e0e",
+        "title": "I Lost You",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-460dd16ca8",
+        "title": "Escapist Tendencies",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-eb5b7ad163",
+        "title": "Let’s Get Married, Let’s Get Lost",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-cf19b70252",
+        "title": "opaque waters",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-635391d2cd",
+        "title": "Poltergeist Presence",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-dd222a774e",
+        "title": "Men in Shades",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-258d92401c",
+        "title": "Gestern ist Heute",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-8aa9605a8e",
+        "title": "The Labyrinth of Albisola",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-5f8d29418d",
+        "title": "WAVE WEAVE & SONO OBI",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-5f29d9e232",
+        "title": "Drunken Boat curated by Augusto Arbizo",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-54c7508980",
+        "title": "New Paintings (keep on keeping on)",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-021926b9ab",
+        "title": "Elephant",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-4041755deb",
+        "title": "Make A Wish",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-2a2ef08bb3",
+        "title": "The Department",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-74e26e8192",
+        "title": "LABA Berlin: Name",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "laba-berlin",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-5dc277274e",
+        "title": "Projektionen auf den Osten – Neuer Berliner Kunstverein (n.b.k.) in Kooperation mit dem Schinkel Pavillon",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-32b0012fa7",
+        "title": "Wallpaper. Mitgliederausstellung",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-b42bd98395",
+        "title": "Cryptochrome",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-734cc9dbf0",
+        "title": "It was never really that good",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-d28d00d3e9",
+        "title": "Lucid Rhapsody. Ballad of a Schizophrenic",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-3fab64ce34",
+        "title": "Die Vögel",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-32f6409913",
+        "title": "KNOW YOUR BUSINESS",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-ecb31ae54c",
+        "title": "Ironic Curtain. Works from 1966 to 1990",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-1df40b49f1",
+        "title": "Group exhibition: How did we get here?",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-30b83f9c7c",
+        "title": "Waschbären, Wildschweine, Windhunde. Arbeiten auf Papier im Georg Kolbe Museum",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-fa03df4e57",
+        "title": "Loss Gives Rise To Longing",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-79f6deb31f",
+        "title": "Worlds in Repair",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-2bf6c72bbd",
+        "title": "Breath After Breath",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-33b577767c",
+        "title": "Die Zeichen stehen gut",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "silent-green-html-music-4a23d81599",
+        "title": "Mississippi Records pres. A People’s History of Music",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green"
+      },
+      {
+        "id": "silent-green-html-music-44cc4cb57e",
+        "title": "Sonic Matters VII – Independent Label Market",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Betonhalle)"
+      },
+      {
+        "id": "silent-green-html-music-165ad5b5e8",
+        "title": "Sintonia 2026 Attunement III: Tuce Alba + Mo'ong & Bilawa",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "sintonia-2026-attunement-iii",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-12b3b777a7",
+        "title": "KONTEXT pres. Rezzett + Ludwig Wandinger",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-55eaf79f86",
+        "title": "Mink pres. Return To Sender + Elsdeer",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-6034568e91",
+        "title": "Historische Führung",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green"
+      },
+      {
+        "id": "silent-green-html-music-203ab9fc27",
+        "title": "WiegenKlang: Nachtlieder (Parental Leave Concert)",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-37f2c42da2",
+        "title": "LAKE [memory]",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-0618d766fe",
+        "title": "Historische Führung",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green"
+      },
+      {
+        "id": "silent-green-html-music-74b09f7ed0",
+        "title": "The Little Prince by Antoine de Saint-Exupéry – an interactive reading with film and live music",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-a4899a22a0",
+        "title": "da Googie + Cara Tivey",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      }
+    ],
+    "diversification_caps": {
+      "max_per_venue": 2,
+      "max_per_series": 1
+    },
+    "missing_end_date_count": 2,
+    "note": "Pre-ranked with venue/series/event de-duplication across sections. Synthesis must still apply one-event-one-slot and Top Picks cross-reference rules. Items with missing_end_date:true need a closing date from the official page; if still unknown, drop the pick and log it (python scripts/culture_missing_end_log.py)."
+  },
+  "note": "Token-light culture slice for synthesis. Items with verified:true passed pre-fetch URL/schedule checks; synthesis spot-checks only unverified Top Picks and closing-soon items."
+}
