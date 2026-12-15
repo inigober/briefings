@@ -1,37 +1,38 @@
 {
   "briefing_type": "berlin-culture",
-  "date": "2026-12-08",
-  "briefing_date": "2026-12-08",
-  "inbox_date": "2026-12-08",
-  "week_start": "2026-12-09",
-  "week_end": "2026-12-15",
+  "date": "2026-12-15",
+  "briefing_date": "2026-12-15",
+  "inbox_date": "2026-12-15",
+  "week_start": "2026-12-16",
+  "week_end": "2026-12-22",
   "status": "success",
-  "briefing_path": "briefings/berlin-culture/2026-12-08.md",
-  "inbox_path": "inbox/berlin-culture/2026-12-08-synthesis.json",
-  "items_count": 5,
+  "briefing_path": "briefings/berlin-culture/2026-12-15.md",
+  "inbox_path": "inbox/berlin-culture/2026-12-15-synthesis.json",
+  "items_count": 7,
   "section_counts": {
     "top_picks": 3,
-    "exhibitions": 0,
-    "film": 0,
-    "performing_arts": 0,
-    "music": 2,
-    "wildcards": 0,
+    "exhibitions": 1,
+    "film": 1,
+    "performing_arts": 1,
+    "music": 0,
+    "wildcards": 1,
     "advance_radar": 0
   },
-  "thin_sections": ["music"],
-  "omitted_sections": ["exhibitions", "film", "performing_arts", "wildcards", "advance_radar"],
+  "thin_sections": ["exhibitions", "film", "performing_arts"],
+  "omitted_sections": ["music", "advance_radar"],
   "validation_warnings": [
-    "Section 'exhibitions' has 0 entries (style minimum 4)",
-    "Section 'film' has 0 entries (style minimum 2)",
-    "Section 'performing_arts' has 0 entries (style minimum 2)",
-    "Section 'music' has 2 entries (style minimum 3)",
-    "Section 'wildcards' has 0 entries (style minimum 1)"
+    "Section 'exhibitions' has 1 entries (style minimum 4)",
+    "Section 'film' has 1 entries (style minimum 2)",
+    "Section 'performing_arts' has 1 entries (style minimum 2)",
+    "Section 'music' has 0 entries (style minimum 3)"
   ],
   "dropped_missing_end_dates": [],
   "calendar_fills": [
-    {"title": "Worlds in Repair", "section": "top_picks", "official_url": "https://www.indexberlin.com/exhibitions/list/46870/worlds-in-repair"}
+    {"title": "BODEN — Sophie Yukiko & ZOE", "section": "top_picks", "official_url": "https://www.indexberlin.com/events/list/46683/boden"},
+    {"title": "The Long Road to The Director's Chair — Vibeke Løkkeberg", "section": "film", "official_url": "https://www.indexberlin.com/events/list/46626/filmvorfuhrung-the-long-road-to-the-director-s-chair-von-vibeke-lokkeberg"},
+    {"title": "all over you — Sheena McGrandles & Eli Cohen", "section": "performing_arts", "official_url": "https://www.indexberlin.com/events/list/46686/all-over-you"}
   ],
-  "calendar_fill_notes": "Ebensperger exhibition rows not used: the feed attributes every listing to that venue, so venue and descriptions are unreliable. domizil records 30 years (12 Dec, silent green) is a strong fit but was left out by the 2-per-venue cap (Sintonia and KONTEXT already used). Ryuichi Sakamoto at Hamburger Bahnhof skipped: featured in earlier briefings and the inbox has no closing date. Other feed talks (Spike artist talk, Leyla Yenirce, Sol Calero, etc.) not fetched; several belong to the Worlds in Repair programme already covered by one entry.",
+  "calendar_fill_notes": "Ebensperger exhibition rows not used: the feed attributes every listing to that venue, so venue and descriptions are unreliable. Silent green items in the feed are out of window (Dec 1-15 or Jan 2027). Late Night Editions-Weihnachtsmarkt (market) and Open Studios (series overview) not used. No in-window music found.",
   "verification_fetches": 7,
-  "notes": "Zweiland dates and times taken from the Radialsystem page (10-13 Dec); inbox 'dates' field listed only 11 Dec. Worlds in Repair run dates (11-22 Dec) taken from the INDEX exhibition page 46870, which was not in the inbox; the page lists opening hours only to 21 Dec."
+  "notes": "Sakamoto inbox dates ('28 March 2023') and Lapelyte dates ('25 December 2026') were wrong; run dates taken from the SMB pages (Sakamoto 11 Sep 2026 - 20 Jun 2027; Lapelyte 1 May 2026 - 10 Jan 2027, performance sessions 14:00-17:00 Tue/Thu/Fri/Sat). Ground Zero has two showings (13:00, 17:00) per DOCK 11 page; inbox listed only 17:00. Gorki 'Unspeakable Sittenausstellung' venue taken from INDEX page; description is minimal."
 }

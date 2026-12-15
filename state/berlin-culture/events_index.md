@@ -146,3 +146,10 @@ Tracks recommended events/exhibitions to avoid repeating across weekly briefings
 2026-12-08 | top_picks | Bethan Huws | Neuer Berliner Kunstverein (n.b.k.), Showroom | https://www.nbk.org/de/ausstellungen/huws
 2026-12-08 | music | Sintonia 2026 Attunement III: Tuce Alba + Mo'ong & Bilawa | silent green Kulturquartier, Kuppelhalle | https://www.silent-green.net/en/programme/detail/sintonia-2026-attunement-iii?cHash=3a1769a8288037dc7e705fb94b457447&tx_news_pi1%5Bday%5D=9&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026
 2026-12-08 | music | KONTEXT pres. Rezzett + Ludwig Wandinger | silent green Kulturquartier, Kuppelhalle | https://www.silent-green.net/en/programme/detail/kontext-pres-rezzett-ludwig-wandinger?cHash=d06539c259f74b1f00b1ef4573987d39&tx_news_pi1%5Bday%5D=11&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026
+2026-12-15 | top_picks | CHANEL Commission: Lina Lapelytė — We Make Years Out of Hours | Hamburger Bahnhof – Nationalgalerie der Gegenwart | https://www.smb.museum/en/exhibitions/detail/chanel-commission-lina-lapelyte-we-make-years-out-of-hours/
+2026-12-15 | top_picks | BODEN — Sophie Yukiko & ZOE | HAU Hebbel am Ufer | https://www.indexberlin.com/events/list/46683/boden
+2026-12-15 | top_picks | Ground Zero. Showing | DOCK 11 EDEN | https://dock11-berlin.de/en/tanzschule/program/kalender/ground-zero-showing
+2026-12-15 | exhibitions | Ryuichi Sakamoto — seeing sound, hearing time | Hamburger Bahnhof – Nationalgalerie der Gegenwart | https://www.smb.museum/en/exhibitions/detail/ryuichi-sakamoto
+2026-12-15 | film | The Long Road to The Director's Chair — Vibeke Løkkeberg | Galerie im Körnerpark | https://www.indexberlin.com/events/list/46626/filmvorfuhrung-the-long-road-to-the-director-s-chair-von-vibeke-lokkeberg
+2026-12-15 | performing_arts | all over you — Sheena McGrandles & Eli Cohen | HAU Hebbel am Ufer | https://www.indexberlin.com/events/list/46686/all-over-you
+2026-12-15 | wildcards | Unspeakable Sittenausstellung. Eine Improvisation | Maxim Gorki Theater | https://www.indexberlin.com/events/list/47173/unspeakable-sittenausstellung-eine-improvisation
