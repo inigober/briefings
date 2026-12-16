@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-16
+
+- **spain-kitchen-fernandez-diaz-12-years** — La Vanguardia: ex-interior minister Fernández Díaz and Francisco Martínez get 12 years over Operation Kitchen (section: spain)
+- **spain-frente-amplio-deputies-first-meeting-colau-delgado** — eldiario.es: Frente Amplio deputies meet to organise parliamentary group (section: spain)
+- **spain-immigration-depopulation-opinion-extinguirse** — EL PAÍS: opinion on immigration and depopulation (section: spain)
+- **germany-zdf-magazin-royale-ends-boehmermann** — Tagesspiegel/dpa: ZDF Magazin Royale ends (section: germany)
+- **germany-dahmen-greens-more-health-reforms** — Die Zeit: Dahmen urges further swift health reforms (section: germany)
+- **germany-boerse-ecb-boe-decisions-pmi** — Handelsblatt: investors await PMIs and US data before ECB and BoE decisions (section: germany)
+- **berlin-rrg-transport-city-toll-agreed-open-points** — Tagesspiegel: red-green-red transport agreements, city toll, resident parking (section: berlin)
+- **berlin-neukoelln-abed-mayor-vote-no-majority** — Tagesspiegel: Linke's Ahmed Abed lacks majority for Neukölln mayor (section: berlin)
+- **berlin-brandenburg-asylum-documentation-office** — rbb24: joint asylum documentation office (section: berlin)
+- **world-takaichi-xi-90-seconds-g20** — Nikkei Asia/FT: Takaichi and Xi speak 90 seconds at G20 (section: world)
+- **world-oracle-refunds-13bn-ai-chip-export-rules** — Financial Times: Oracle refunds $13.3bn after US tightens AI chip export rules (section: world)
+- **world-trump-stronger-baghdad-government-backfire** — Foreign Policy: stronger Baghdad government to counter Iran could backfire (section: world)
+
 ## 2026-12-15
 
 - **spain-vox-threatens-leave-if-epp-dictates-pp-policy** — eldiario.es: Vox says it will not join a Feijóo government if the EPP sets PP policy (section: spain)

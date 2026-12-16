@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-16
+
+- [What climate change can teach us about AI](https://www.ft.com/content/165754ca-e984-49ea-9f7e-f99f14c8575c?syn-25a6b1a6=1) — Financial Times
+- [Where Does Myanmar Stand With ASEAN?](https://foreignpolicy.com/2026/12/15/myanmar-asean-engagement-singapore-malaysia-icj-ruling/) — Foreign Policy
+- [The War Room newsletter: Songs of war](https://www.economist.com/international/2026/12/14/the-war-room-newsletter-songs-of-war) — The Economist
+- [Farage plots fightback with ‘big bang’ candidate reveal](https://www.politico.eu/article/nigel-farage-reform-uk-candidate-reveal-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
+
 ## 2026-12-15
 
 - [Europe’s new migration bargain: work here, grow old elsewhere](https://www.ft.com/content/dde9d24d-f2a4-4a68-9def-f0be8dc48d1f) — Financial Times

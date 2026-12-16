@@ -1,20 +1,24 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-15",
-  "briefing_date": "2026-12-15",
-  "inbox_date": "2026-12-15",
+  "date": "2026-12-16",
+  "briefing_date": "2026-12-16",
+  "inbox_date": "2026-12-16",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-15.md",
-  "inbox_path": "inbox/news/2026-12-15-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-16.md",
+  "inbox_path": "inbox/news/2026-12-16-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Feijóo se abre a la remigración de Vox con una versión limitada", "section": "spain", "reason": "same PP–Vox coalition theme as the Vox ultimatum; parked in Other Headlines"},
-    {"headline": "Maragall funeral and tributes (La Vanguardia x3, EL PAÍS x7)", "section": "spain", "reason": "Maragall obituary covered 2026-12-14; follow-up tributes parked in Other Headlines"},
-    {"headline": "Quién paga de verdad los impuestos; TVE fiction; masculinity op-eds", "section": "spain", "reason": "opinion or culture commentary, no news development"},
-    {"headline": "Nairobi park 80th anniversary, Suzuki Ignis test, debt tips, browser train sim", "section": "germany", "reason": "service/lifestyle content, not Germany news"},
-    {"headline": "Vorkaufsrecht Berlin, Lumumba drink, Wildpark Baruth, Euro banknote design, Neukölln Körnerpark verdict, Schirach play, Potsdam youth violence", "section": "berlin", "reason": "Vorkaufsrecht overlaps property theme in Germany; others culture/lifestyle, Brandenburg or one-off crime"},
-    {"headline": "Economist recursive AI, Economist War Room songs, Winter War, Lisnard, Oracle, Bloomberg markets/gold, Japan death sentence", "section": "world", "reason": "AI story already a Selected Read on 2026-12-14; Europe-focused or market items used in Selected Reads or Other Headlines; Japan sentence parked in Other Headlines"}
+    {"headline": "Operation Kitchen follow-ups (EL PAÍS x5, La Vanguardia x2, eldiario.es, PP 'no somos el partido del lawfare' reaction)", "section": "spain", "reason": "one theme per section: only the conviction story kept; PP/PSOE reaction parked in Other Headlines; profile and explainers duplicate it"},
+    {"headline": "Kitchen, perversión de Estado; Lo de la viga en el ojo propio", "section": "spain", "reason": "opinion columns on the Kitchen theme already covered"},
+    {"headline": "Whiskey comeback, Christmas donation tax tips, Norwegian winter tips, Nebenwerte podcast x2, fire and weather wire items", "section": "germany", "reason": "service/lifestyle content, not Germany news; podcast duplicated"},
+    {"headline": "Nvidia chief admits further affairs in congressional hearing", "section": "germany", "reason": "US story, wrong section; gossip angle with no structural value"},
+    {"headline": "Vergesellschaftung explainer; Rigaer 94 partial clearance in pictures; SPD debate over red-green-red; KaDeWe food hall; Komödie am Kurfürstendamm; euro banknote design; Eisbären CHL", "section": "berlin", "reason": "Vergesellschaftung, Rigaer 94 and SPD debate covered 2026-12-14/15; others lifestyle, culture or sport:-"},
+    {"headline": "When will AI start improving itself recursively; Is Oracle betting the house on OpenAI", "section": "world", "reason": "already Selected Reads on 2026-12-14 / 2026-12-15"},
+    {"headline": "Bootleggers sell access to Claude in China; investors hunt bonds for 2027 rate cuts; Asian stocks bounce", "section": "world", "reason": "market/tech items parked in Other Headlines"},
+    {"headline": "What a waste: When clean water comes at the wrong price", "section": "world", "reason": "Politico sponsored content, not editorial"},
+    {"headline": "Farage plots fightback; Where Does Myanmar Stand With ASEAN", "section": "world", "reason": "Europe-focused / used as Selected Reads"},
+    {"headline": "Spain pool", "section": "spain", "reason": "publisher_pool_thin: only one non-Kitchen news story (Frente Amplio) remained, third slot filled with an EL PAÍS opinion column"}
   ],
-  "notes": "Fresh inbox dated 2026-12-15. Publishers: Spain eldiario.es + EL PAÍS x2; Germany Tagesspiegel + Die Zeit + Handelsblatt; Berlin Tagesspiegel x2 + rbb24; World Guardian x2 + Rest of World. World regions: Latin America, Africa, South Asia. Germany pool thin: third slot is a market-calendar item."
+  "notes": "Fresh inbox dated 2026-12-16. Publishers: Spain La Vanguardia + eldiario.es + EL PAÍS; Germany Tagesspiegel + Die Zeit + Handelsblatt; Berlin Tagesspiegel x2 + rbb24; World Nikkei Asia/FT + FT + Foreign Policy. World regions: East Asia, North America, Middle East. Germany and Spain pools thin."
 }
