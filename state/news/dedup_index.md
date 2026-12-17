@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-17
+
+- **spain-eppo-vox-parliament-assistants** — EL PAÍS: European Public Prosecutor's Office scrutinises 29 Vox assistants paid by the European Parliament (section: spain)
+- **spain-constitutional-court-rhodes-law-custody** — eldiario.es: Constitutional Court upholds loss of shared custody for parents accused of gender violence (section: spain)
+- **spain-ine-time-use-survey** — EL PAÍS: INE time-use survey, largest in 15 years (section: spain)
+- **germany-peruvians-sue-rwe-essen** — The Guardian: Peruvian claimants file climate-damage case against RWE in Essen (section: germany)
+- **germany-midtail-cargo-bike-test** — Handelsblatt: midtail cargo-bike road test (section: germany)
+- **germany-lanz-most-frequent-guests-2026** — Tagesspiegel/dpa: Markus Lanz most frequent guests of 2026 (section: germany)
+- **berlin-friedrichshain-kreuzberg-perez-dominguez-mayor** — rbb24: René Pérez Domínguez elected mayor of Friedrichshain-Kreuzberg (section: berlin)
+- **berlin-landeseigene-faulty-rent-increases-gewobag** — Tagesspiegel: state-owned landlords sent hundreds of faulty rent increases in 2026 (section: berlin)
+- **berlin-neukoelln-youth-office-cuts** — Tagesspiegel: Neukölln youth office must save €1.5m, services on six-month contracts (section: berlin)
+- **world-trump-veto-epstein-bill** — Tagesspiegel/dpa: Trump vetoes Epstein follow-up bill (section: world)
+- **world-us-gas-datacenters-emissions-eip** — The Guardian: planned gas plants for US datacenters could emit as much as Germany (section: world)
+- **world-vietnam-advanced-packaging-lab** — Nikkei Asia: Vietnam advanced chip packaging lab (section: world)
+
 ## 2026-12-16
 
 - **spain-kitchen-fernandez-diaz-12-years** — La Vanguardia: ex-interior minister Fernández Díaz and Francisco Martínez get 12 years over Operation Kitchen (section: spain)

@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-17
+
+- [We're About to Find Out Whether AI Companies Believe Their Own Warnings](https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/?utm_source=feed) — The Atlantic
+- [US and UK banks enjoy $2.2tn boost from watered-down capital rules](https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1) — Financial Times
+- [Japan's Murata eyes AI agents as electronic devices become more complex](https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-murata-eyes-ai-agents-as-electronic-devices-become-more-complex) — Nikkei Asia
+- [Sergey Brin's remaking of Google](https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1) — Financial Times
+
 ## 2026-12-16
 
 - [What climate change can teach us about AI](https://www.ft.com/content/165754ca-e984-49ea-9f7e-f99f14c8575c?syn-25a6b1a6=1) — Financial Times

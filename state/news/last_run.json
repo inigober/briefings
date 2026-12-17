@@ -1,24 +1,24 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-16",
-  "briefing_date": "2026-12-16",
-  "inbox_date": "2026-12-16",
+  "date": "2026-12-17",
+  "briefing_date": "2026-12-17",
+  "inbox_date": "2026-12-17",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-16.md",
-  "inbox_path": "inbox/news/2026-12-16-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-17.md",
+  "inbox_path": "inbox/news/2026-12-17-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Operation Kitchen follow-ups (EL PAÍS x5, La Vanguardia x2, eldiario.es, PP 'no somos el partido del lawfare' reaction)", "section": "spain", "reason": "one theme per section: only the conviction story kept; PP/PSOE reaction parked in Other Headlines; profile and explainers duplicate it"},
-    {"headline": "Kitchen, perversión de Estado; Lo de la viga en el ojo propio", "section": "spain", "reason": "opinion columns on the Kitchen theme already covered"},
-    {"headline": "Whiskey comeback, Christmas donation tax tips, Norwegian winter tips, Nebenwerte podcast x2, fire and weather wire items", "section": "germany", "reason": "service/lifestyle content, not Germany news; podcast duplicated"},
-    {"headline": "Nvidia chief admits further affairs in congressional hearing", "section": "germany", "reason": "US story, wrong section; gossip angle with no structural value"},
-    {"headline": "Vergesellschaftung explainer; Rigaer 94 partial clearance in pictures; SPD debate over red-green-red; KaDeWe food hall; Komödie am Kurfürstendamm; euro banknote design; Eisbären CHL", "section": "berlin", "reason": "Vergesellschaftung, Rigaer 94 and SPD debate covered 2026-12-14/15; others lifestyle, culture or sport:-"},
-    {"headline": "When will AI start improving itself recursively; Is Oracle betting the house on OpenAI", "section": "world", "reason": "already Selected Reads on 2026-12-14 / 2026-12-15"},
-    {"headline": "Bootleggers sell access to Claude in China; investors hunt bonds for 2027 rate cuts; Asian stocks bounce", "section": "world", "reason": "market/tech items parked in Other Headlines"},
-    {"headline": "What a waste: When clean water comes at the wrong price", "section": "world", "reason": "Politico sponsored content, not editorial"},
-    {"headline": "Farage plots fightback; Where Does Myanmar Stand With ASEAN", "section": "world", "reason": "Europe-focused / used as Selected Reads"},
-    {"headline": "Spain pool", "section": "spain", "reason": "publisher_pool_thin: only one non-Kitchen news story (Frente Amplio) remained, third slot filled with an EL PAÍS opinion column"}
+    {"headline": "El PSOE estudia pedir la imputación de Rajoy y Cospedal; Los audios inéditos de Villarejo; Lecciones sobre la Kitchen", "section": "spain", "reason": "Kitchen theme led the 2026-12-16 Spain section; follow-ups parked in Other Headlines"},
+    {"headline": "Catalunya se vuelca en el último adiós a Pasqual Maragall; La mañana de la despedida; Maragall, un soñador despierto", "section": "spain", "reason": "Maragall's death covered 2026-12-14; funeral coverage parked in Other Headlines"},
+    {"headline": "Un alto cargo de Ayuso se desvincula del escándalo de la FP", "section": "spain", "reason": "incremental court-testimony update; parked in Other Headlines"},
+    {"headline": "Buxadé, el 'ministrable' al que la Fiscalía Europea puede dejar en la cuneta", "section": "spain", "reason": "same theme as the EPPO/Vox assistants story already selected"},
+    {"headline": "Epstein veto (Handelsblatt, Die Zeit duplicates)", "section": "germany", "reason": "US story, wrong section; used once in World (Tagesspiegel/dpa)"},
+    {"headline": "Gmail feature changes; Cybercab robotaxi in Miami; Nikkei/Topix market report; Last-Christmas calculator; stiff-shoulder advice; tram derailment wire item", "section": "germany", "reason": "service/lifestyle or non-Germany content; market and robotaxi items parked in Other Headlines"},
+    {"headline": "Germany section", "section": "germany", "reason": "publisher_pool_thin: few Germany-relevant news items; RWE climate case (German court, German company) and two lighter items used"},
+    {"headline": "Rigaer 94 further eviction titles; Verdi BVG 7% demand; Humboldt University building; Marzahn bridges; Berlin taxi fixed fares; Prenzlauer Berg Altbau prices", "section": "berlin", "reason": "Rigaer 94 covered 2026-12-12/15; Prenzlauer Berg prices covered 2026-12-03; others lower priority, parked in Other Headlines or dropped"},
+    {"headline": "Berlinale 2027 Gus Van Sant honorary Golden Bear; Klassik-Tipps; toy trends; Böller workshop", "section": "berlin", "reason": "culture and lifestyle filler"},
+    {"headline": "Superconductor at 0°C; BepiColombo; Gulf states and Iran; Chinese researcher and encryption; Nationalise AI", "section": "world", "reason": "not selected; thin summaries or lower priority, some parked in Other Headlines"}
   ],
-  "notes": "Fresh inbox dated 2026-12-16. Publishers: Spain La Vanguardia + eldiario.es + EL PAÍS; Germany Tagesspiegel + Die Zeit + Handelsblatt; Berlin Tagesspiegel x2 + rbb24; World Nikkei Asia/FT + FT + Foreign Policy. World regions: East Asia, North America, Middle East. Germany and Spain pools thin."
+  "notes": "Fresh inbox dated 2026-12-17. Publishers: Spain EL PAÍS x2 + eldiario.es; Germany The Guardian + Handelsblatt + Tagesspiegel; Berlin rbb24 + Tagesspiegel x2; World Tagesspiegel + The Guardian + Nikkei Asia. World regions: North America, Southeast Asia. Selected Reads: Atlantic, FT x2, Nikkei Asia. Germany pool thin. Older dedup/selected-reads entries were not trimmed this run (shell writes were unavailable)."
 }
