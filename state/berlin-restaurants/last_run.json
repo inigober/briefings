@@ -1,18 +1,18 @@
 {
   "briefing_type": "berlin-restaurants",
-  "date": "2026-12-10",
+  "date": "2026-12-17",
   "status": "success",
-  "briefing_path": "briefings/berlin-restaurants/2026-12-10.md",
-  "inbox_path": "inbox/berlin-restaurants/2026-12-10-synthesis.json",
-  "verified_count": 17,
+  "briefing_path": "briefings/berlin-restaurants/2026-12-17.md",
+  "inbox_path": "inbox/berlin-restaurants/2026-12-17-synthesis.json",
+  "verified_count": 18,
   "selected_count": 6,
   "selected_restaurants": [
-    "Fu Li Lai",
-    "Nußbaumerin",
-    "Berkis Imbiss",
-    "Theke",
-    "Humbaba",
-    "Loumi"
+    "Holly China Restaurant",
+    "Mr. Grill",
+    "Güllü Lahmacun",
+    "Papaya am Südstern",
+    "Zur Bratpfanne",
+    "Remi"
   ],
-  "notes": "6 entries from 17 verified inbox items; 11 items were repeats within the 10-week window (Kongfu Chili, Lon Men's, Chon Thong, Papaya Mum, Nusantara, Nutts, Salhino, Doyum, Malakeh, La Pecora Nera, Irma la Douce). Loumi chosen as the single fine dining entry. Openings list empty, so the openings section was omitted and openings_reported.json left unchanged. Neighborhoods: Steglitz, Charlottenburg, Schöneberg, Wedding, Moabit, Kreuzberg."
+  "notes": "6 entries from 18 verified inbox items; 11 were repeats within the 10-week window. Remi chosen as the single fine dining entry. Hours omitted for Mr. Grill and Zur Bratpfanne (Sunday 01:00 opening looks like a data glitch). Openings list empty, so the openings section was omitted and openings_reported.json left unchanged."
 }

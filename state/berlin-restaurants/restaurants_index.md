@@ -68,3 +68,9 @@ Tracks restaurants already covered in weekly Berlin restaurant briefings. Trim e
 2026-12-10 | Theke | Wedding | https://maps.google.com/?cid=185732555823402141&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-12-10 | Humbaba | Moabit | https://maps.google.com/?cid=12810863486234152422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-12-10 | Loumi | Kreuzberg | https://maps.google.com/?cid=11932174364994117585&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-17 | Holly China Restaurant | Charlottenburg | https://maps.google.com/?cid=4307595915358650379&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-17 | Mr. Grill | Neukölln | https://maps.google.com/?cid=16711454051515895258&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-17 | Güllü Lahmacun | Moabit | https://maps.google.com/?cid=6515880672792156939&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-17 | Papaya am Südstern | Kreuzberg | https://maps.google.com/?cid=10291170622616128438&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-17 | Zur Bratpfanne | Steglitz | https://maps.google.com/?cid=9338042296626195919&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-17 | Remi | Mitte | https://maps.google.com/?cid=7490903436226405012&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
