@@ -23,6 +23,10 @@ from culture_url_verify import check_url_live
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
+# Bandcamp often takes 5-10 s per page and stalls GitHub runners past the 20 s default
+# (2026-12-18: two live albums failed with "Read timed out"). (connect, read) seconds.
+BANDCAMP_TIMEOUT_SECONDS = (10, 45)
+
 # Markdown links and images: [text](url) / ![alt](url)
 MARKDOWN_URL_RE = re.compile(r"!?\[[^\]]*\]\((https?://[^)\s]+)\)")
 # HTML href / src used for Listen favicon anchors and occasional raw tags
@@ -186,7 +190,11 @@ def verify_music_briefing_urls(
     for index, url in enumerate(urls):
         if index and sleep_ms > 0:
             time.sleep(sleep_ms / 1000.0)
-        ok, note = check_url_live(url, session=sess)
+        host = (urlparse(url).hostname or "").lower()
+        if host == "bandcamp.com" or host.endswith(".bandcamp.com"):
+            ok, note = check_url_live(url, session=sess, timeout=BANDCAMP_TIMEOUT_SECONDS)
+        else:
+            ok, note = check_url_live(url, session=sess)
         if ok:
             live.append(url)
         else:
