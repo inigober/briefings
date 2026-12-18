@@ -133,9 +133,9 @@
       "ingestion_source": "openai",
       "known_label": false,
       "blocked_reason": null,
-      "verified": true,
-      "url_live": "live",
-      "url_verify_notes": "bandcamp_html: bot wall (html_len=3036); cover_url: from Cover Art Archive",
+      "verified": false,
+      "url_live": "dead",
+      "url_verify_notes": "bandcamp_url: HTTP 404 (invented subdomain; removed manually 2026-12-18)",
       "url_field_status": {
         "bandcamp_url": "live",
         "cover_url": "from_coverartarchive",
