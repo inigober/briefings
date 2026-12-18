@@ -11,8 +11,15 @@ synthesis parsing issue. Cover fallback order (still Bandcamp art when possible)
 
 1. Bandcamp HTML (og:image / image_src / bcbits art id) when the page is real
 2. MusicBrainz + Cover Art Archive, title- and artist-matched (no daily quota)
-3. Microlink metadata for the same Bandcamp URL (their fetchers are not on
+3. iTunes Search API, title- and artist-matched (no key, no daily quota)
+4. Deezer search API, title- and artist-matched (no key, no daily quota)
+5. Microlink metadata for the same Bandcamp URL (their fetchers are not on
    GitHub's IP ranges; returns the Bandcamp bcbits cover)
+
+iTunes and Deezer were added after 2026-12-18: Bandcamp walled 6 of 14 pages,
+MusicBrainz answered 503 (rate limit on the shared runner IP) and Microlink 429
+on its first call, so 4 of 6 home-listening albums were dropped and synthesis
+could not meet the 3 club + 3 home featured split.
 
 Microlink is last because its free tier allows 25 requests/day per IP, and
 GitHub runners share IPs with other users: on 2026-11-27 it answered 5 albums,
@@ -60,6 +67,10 @@ DEFAULT_TIMEOUT_SECONDS = 20
 OPTIONAL_FIELDS = ("youtube_url", "writeup_url", "dig_url")
 BOT_WALL_MAX_HTML = 20_000
 MUSICBRAINZ_MIN_INTERVAL_SECONDS = 1.1
+# MusicBrainz answers 503 when the (shared) runner IP is over its rate limit.
+MUSICBRAINZ_503_RETRY_WAITS = (2.0, 5.0)
+# Featured split in config/briefings/music-discovery/style-rules.md: 3 club + 3 home.
+MIN_VERIFIED_PER_MODE = {"club": 3, "home": 3}
 
 # Browser-like UA — Bandcamp/GitHub runners often 403 the BriefingBot UA on bursts.
 BROWSER_UA = (
@@ -79,6 +90,8 @@ MICROLINK_URL = "https://api.microlink.io"
 MICROLINK_PRO_URL = "https://pro.microlink.io"
 YTM_SEARCH_URL = "https://music.youtube.com/youtubei/v1/search"
 MUSICBRAINZ_RELEASE_URL = "https://musicbrainz.org/ws/2/release/"
+ITUNES_SEARCH_URL = "https://itunes.apple.com/search"
+DEEZER_SEARCH_URL = "https://api.deezer.com/search/album"
 COVERART_RELEASE_URL = "https://coverartarchive.org/release/{mbid}/front-500"
 COVERART_RELEASE_GROUP_URL = "https://coverartarchive.org/release-group/{mbid}/front-500"
 
@@ -430,8 +443,10 @@ def lookup_coverartarchive_cover(
         session=session,
         params={"query": query, "fmt": "json", "limit": 5},
     )
-    if status == 503:
-        time.sleep(wait)
+    for retry_wait in MUSICBRAINZ_503_RETRY_WAITS:
+        if status != 503:
+            break
+        time.sleep(max(wait, retry_wait))
         status, payload, err = fetch_json(
             MUSICBRAINZ_RELEASE_URL,
             session=session,
@@ -454,6 +469,114 @@ def lookup_coverartarchive_cover(
         ok, final, _note = follow_image_url(url, session=session)
         if ok:
             return final
+    return None
+
+
+def strip_store_suffix(title: str) -> str:
+    """Drop store suffixes like ' - EP' / ' - Single' that iTunes adds to titles."""
+    return re.sub(r"\s+-\s+(ep|single|lp|album)\s*$", "", title or "", flags=re.IGNORECASE)
+
+
+def pick_store_album(
+    rows: list[dict], artist: str, release: str, *, artist_key, title_key
+) -> dict | None:
+    various = is_various_artist(artist)
+    for row in rows or []:
+        title = strip_store_suffix(str(title_key(row) or ""))
+        row_artist = str(artist_key(row) or "")
+        if not release_titles_match(release, title):
+            continue
+        if various:
+            if row_artist and not (
+                is_various_artist(row_artist) or names_match(artist, row_artist)
+            ):
+                continue
+        elif not names_match(artist, row_artist):
+            continue
+        return row
+    return None
+
+
+def pick_itunes_album(results: list[dict], artist: str, release: str) -> dict | None:
+    return pick_store_album(
+        results,
+        artist,
+        release,
+        artist_key=lambda r: r.get("artistName"),
+        title_key=lambda r: r.get("collectionName"),
+    )
+
+
+def pick_deezer_album(results: list[dict], artist: str, release: str) -> dict | None:
+    return pick_store_album(
+        results,
+        artist,
+        release,
+        artist_key=lambda r: (r.get("artist") or {}).get("name"),
+        title_key=lambda r: r.get("title"),
+    )
+
+
+def lookup_itunes_cover(
+    artist: str,
+    release: str,
+    *,
+    session: requests.Session,
+    sleep_ms: int = DEFAULT_SLEEP_MS,
+) -> str | None:
+    """Album art from the iTunes Search API (no key). Upscaled to 600x600."""
+    if not artist or not release:
+        return None
+    if sleep_ms > 0:
+        time.sleep(sleep_ms / 1000.0)
+    status, payload, err = fetch_json(
+        ITUNES_SEARCH_URL,
+        session=session,
+        params={"term": f"{artist} {release}", "entity": "album", "limit": 10},
+    )
+    if err or not isinstance(payload, dict):
+        log(f"    iTunes search failed for {artist} — {release}: {err or 'bad payload'}")
+        return None
+    row = pick_itunes_album(payload.get("results") or [], artist, release)
+    art = str((row or {}).get("artworkUrl100") or "").strip()
+    if not is_http_url(art):
+        return None
+    art = re.sub(r"/\d+x\d+bb\.(jpg|png)$", r"/600x600bb.\1", art)
+    ok, final, note = follow_image_url(art, session=session)
+    if ok:
+        return final
+    log(f"    iTunes image dead for {artist} — {release}: {note}")
+    return None
+
+
+def lookup_deezer_cover(
+    artist: str,
+    release: str,
+    *,
+    session: requests.Session,
+    sleep_ms: int = DEFAULT_SLEEP_MS,
+) -> str | None:
+    """Album art from Deezer's public search API (no key)."""
+    if not artist or not release:
+        return None
+    if sleep_ms > 0:
+        time.sleep(sleep_ms / 1000.0)
+    status, payload, err = fetch_json(
+        DEEZER_SEARCH_URL,
+        session=session,
+        params={"q": f"{artist} {release}", "limit": 10},
+    )
+    if err or not isinstance(payload, dict):
+        log(f"    Deezer search failed for {artist} — {release}: {err or 'bad payload'}")
+        return None
+    row = pick_deezer_album(payload.get("data") or [], artist, release)
+    art = str((row or {}).get("cover_xl") or (row or {}).get("cover_big") or "").strip()
+    if not is_http_url(art):
+        return None
+    ok, final, note = follow_image_url(art, session=session)
+    if ok:
+        return final
+    log(f"    Deezer image dead for {artist} — {release}: {note}")
     return None
 
 
@@ -686,6 +809,16 @@ def resolve_cover_url(
         notes.append("cover_url: from Cover Art Archive")
         return caa, "from_coverartarchive", notes
 
+    itunes = lookup_itunes_cover(artist, release, session=session, sleep_ms=sleep_ms)
+    if itunes:
+        notes.append("cover_url: from iTunes")
+        return itunes, "from_itunes", notes
+
+    deezer = lookup_deezer_cover(artist, release, session=session, sleep_ms=sleep_ms)
+    if deezer:
+        notes.append("cover_url: from Deezer")
+        return deezer, "from_deezer", notes
+
     microlink = lookup_microlink_cover(bandcamp, session=session, sleep_ms=sleep_ms)
     if microlink:
         notes.append("cover_url: Bandcamp og:image via Microlink")
@@ -841,6 +974,16 @@ def verify_music_items(
     }
 
 
+def verified_mode_shortfalls(items: list[dict]) -> dict[str, int]:
+    """Return {mode: verified_count} for each mode below MIN_VERIFIED_PER_MODE."""
+    counts = {mode: 0 for mode in MIN_VERIFIED_PER_MODE}
+    for item in items:
+        mode = item.get("mode")
+        if item.get("verified") and mode in counts:
+            counts[mode] += 1
+    return {m: n for m, n in counts.items() if n < MIN_VERIFIED_PER_MODE[m]}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="HTTP-verify music-discovery raw inbox Bandcamp/cover/Dig URLs"
@@ -895,6 +1038,17 @@ def main() -> int:
         log(
             f"FAIL: only {stats['verified_after']} verified music candidates "
             f"(need {args.min_verified}). Each needs a live Bandcamp page and a cover image."
+        )
+        return 1
+    short = verified_mode_shortfalls(items)
+    if short:
+        detail = ", ".join(
+            f"{mode} {count} (need {MIN_VERIFIED_PER_MODE[mode]})" for mode, count in short.items()
+        )
+        log(
+            f"FAIL: verified pool cannot fill the featured club/home split: {detail}. "
+            "See style-rules.md 'Featured split'. Unverified items usually lacked a "
+            "cover image; re-run the pre-fetch."
         )
         return 1
     return 0
