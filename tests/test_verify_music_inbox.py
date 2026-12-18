@@ -494,3 +494,77 @@ class TestVerifiedModeShortfalls(unittest.TestCase):
     def test_balanced_pool_passes(self) -> None:
         items = [{"mode": "club", "verified": True}] * 3 + [{"mode": "home", "verified": True}] * 3
         self.assertEqual(verified_mode_shortfalls(items), {})
+
+
+class TestBotWallRetry(unittest.TestCase):
+    """2026-12-18: an invented Bandcamp URL 'verified' because the bot wall answers 200."""
+
+    ITEM = {
+        "artist": "Reptant",
+        "release": "Return To Planet X'trapolis",
+        "bandcamp_url": "https://reptant-the-lizard.bandcamp.com/album/return-to-planet-xtrapolis-2",
+        "cover_url": "",
+    }
+
+    def test_wall_then_real_404_is_unverified(self) -> None:
+        pages = [(200, BOT_WALL_HTML, ""), (404, "<html>" + "x" * 40000, "")]
+        with (
+            patch("verify_music_inbox_urls.fetch_html", side_effect=pages) as fh,
+            patch("verify_music_inbox_urls.lookup_coverartarchive_cover") as caa,
+            patch("verify_music_inbox_urls.time.sleep"),
+        ):
+            result = verify_music_item(dict(self.ITEM), session=MagicMock(), sleep_ms=200)
+        self.assertEqual(fh.call_count, 2)
+        caa.assert_not_called()
+        self.assertFalse(result["verified"])
+        self.assertIn("HTTP 404", result["url_verify_notes"])
+
+    def test_wall_then_real_page_uses_bandcamp_cover(self) -> None:
+        pages = [(200, BOT_WALL_HTML, ""), (200, BANDCAMP_HTML + "x" * 30000, "")]
+        with (
+            patch("verify_music_inbox_urls.fetch_html", side_effect=pages),
+            patch("verify_music_inbox_urls.lookup_youtube_music_album", return_value=None),
+            patch("verify_music_inbox_urls.time.sleep"),
+        ):
+            result = verify_music_item(dict(self.ITEM), session=MagicMock(), sleep_ms=200)
+        self.assertTrue(result["verified"])
+        self.assertEqual(result["url_field_status"]["cover_url"], "from_bandcamp_html")
+
+    def test_wall_every_try_is_noted_and_falls_back(self) -> None:
+        art = "https://archive.org/download/mbid-abc/front-500.jpg"
+        with (
+            patch(
+                "verify_music_inbox_urls.fetch_html", return_value=(200, BOT_WALL_HTML, "")
+            ) as fh,
+            patch("verify_music_inbox_urls.lookup_coverartarchive_cover", return_value=art),
+            patch("verify_music_inbox_urls.lookup_youtube_music_album", return_value=None),
+            patch("verify_music_inbox_urls.time.sleep"),
+        ):
+            result = verify_music_item(dict(self.ITEM), session=MagicMock(), sleep_ms=200)
+        self.assertEqual(fh.call_count, 3)  # first try + 2 retries
+        self.assertTrue(result["verified"])
+        self.assertIn("page not confirmed", result["url_verify_notes"])
+
+    def test_walled_bandcamp_dig_url_that_is_404_is_cleared(self) -> None:
+        item = dict(self.ITEM)
+        item["bandcamp_url"] = "https://real.bandcamp.com/album/ok"
+        item["dig_url"] = "https://reptant-the-lizard.bandcamp.com/album/the-new-adaptive-lacerta"
+
+        def fake_fetch(url, *, session=None, **_kwargs):  # noqa: ANN001
+            if "real.bandcamp" in url:
+                return 200, BANDCAMP_HTML + "x" * 30000, ""
+            fake_fetch.dig_calls += 1
+            if fake_fetch.dig_calls == 1:
+                return 200, BOT_WALL_HTML, ""
+            return 404, "<html>" + "x" * 40000, ""
+
+        fake_fetch.dig_calls = 0
+        with (
+            patch("verify_music_inbox_urls.fetch_html", side_effect=fake_fetch),
+            patch("verify_music_inbox_urls.lookup_youtube_music_album", return_value=None),
+            patch("verify_music_inbox_urls.time.sleep"),
+        ):
+            result = verify_music_item(item, session=MagicMock(), sleep_ms=200)
+        self.assertTrue(result["verified"])
+        self.assertEqual(result["dig_url"], "")
+        self.assertIn("dig_url: HTTP 404", result["url_verify_notes"])

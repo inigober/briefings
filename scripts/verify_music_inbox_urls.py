@@ -66,6 +66,11 @@ DEFAULT_SLEEP_MS = 200
 DEFAULT_TIMEOUT_SECONDS = 20
 OPTIONAL_FIELDS = ("youtube_url", "writeup_url", "dig_url")
 BOT_WALL_MAX_HTML = 20_000
+# A bot-wall page answers HTTP 200 for any URL, even an invented one (2026-12-18:
+# reptant-the-lizard.bandcamp.com does not exist but "verified" behind the wall).
+# Retry before trusting it; a later real page or real 404 decides.
+BOT_WALL_RETRY_WAITS = (4.0, 12.0)
+BOT_WALL_RETRY_TIMEOUT_SECONDS = 45
 MUSICBRAINZ_MIN_INTERVAL_SECONDS = 1.1
 # MusicBrainz answers 503 when the (shared) runner IP is over its rate limit.
 MUSICBRAINZ_503_RETRY_WAITS = (2.0, 5.0)
@@ -358,13 +363,48 @@ def follow_image_url(
         return False, "", str(exc)[:160]
 
 
+def is_bandcamp_page_url(url: str) -> bool:
+    host = (urlparse(url or "").hostname or "").lower()
+    return host == "bandcamp.com" or host.endswith(".bandcamp.com")
+
+
+def fetch_bandcamp_page(
+    url: str,
+    *,
+    session: requests.Session,
+    sleep_ms: int = DEFAULT_SLEEP_MS,
+) -> tuple[int | None, str, str, bool]:
+    """GET a Bandcamp page, retrying while it serves the bot wall.
+
+    Returns (status, html, error_note, still_walled). still_walled means every try got
+    the challenge page, so HTTP 200 does not prove the album exists.
+    """
+    status, html, err = fetch_html(url, session=session)
+    for wait in BOT_WALL_RETRY_WAITS:
+        if err or status is None or status >= 400 or not looks_like_bot_wall(html):
+            return status, html, err, False
+        if sleep_ms > 0:
+            time.sleep(wait)
+        status, html, err = fetch_html(
+            url, session=session, timeout=BOT_WALL_RETRY_TIMEOUT_SECONDS
+        )
+    walled = not err and status is not None and status < 400 and looks_like_bot_wall(html)
+    return status, html, err, walled
+
+
 def check_music_url_live(
     url: str,
     *,
     session: requests.Session,
+    sleep_ms: int = DEFAULT_SLEEP_MS,
 ) -> tuple[bool, str]:
     """GET-only live check (skip HEAD — Bandcamp/CDN often 403 it)."""
-    status, _body, err = fetch_html(url, session=session)
+    if is_bandcamp_page_url(url):
+        status, _body, err, _walled = fetch_bandcamp_page(
+            url, session=session, sleep_ms=sleep_ms
+        )
+    else:
+        status, _body, err = fetch_html(url, session=session)
     if err:
         return False, err
     if status is None:
@@ -865,7 +905,11 @@ def verify_music_item(
 
     if sleep_ms > 0:
         time.sleep(sleep_ms / 1000.0)
-    status, html, err = fetch_html(bandcamp, session=sess)
+    status, html, err, still_walled = fetch_bandcamp_page(
+        bandcamp, session=sess, sleep_ms=sleep_ms
+    )
+    if still_walled:
+        notes.append("bandcamp_url: bot wall on every try, page not confirmed")
     if err or status is None or status >= 400:
         note = err or f"HTTP {status}"
         notes.append(f"bandcamp_url: {note}")
@@ -898,7 +942,7 @@ def verify_music_item(
             continue
         if sleep_ms > 0:
             time.sleep(sleep_ms / 1000.0)
-        ok, note = check_music_url_live(url, session=sess)
+        ok, note = check_music_url_live(url, session=sess, sleep_ms=sleep_ms)
         if ok:
             live_fields[field] = "live"
         else:

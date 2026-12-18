@@ -178,7 +178,7 @@ class TestVerifyMusicBriefingUrls(unittest.TestCase):
             "https://antinoterecordings.bandcamp.com/album/comme-a",
         ]
 
-        def fake_live(url: str, *, session=None):  # noqa: ANN001
+        def fake_live(url: str, *, session=None, **_kwargs):  # noqa: ANN001
             if "comme-a" in url and "atn020" not in url:
                 return False, "HTTP 404"
             return True, ""
@@ -191,12 +191,25 @@ class TestVerifyMusicBriefingUrls(unittest.TestCase):
         self.assertEqual(dead[0][0], urls[1])
         self.assertIn("404", dead[0][1])
 
+    def test_bandcamp_gets_longer_timeout(self) -> None:
+        seen: dict[str, object] = {}
+
+        def fake_live(url: str, *, session=None, timeout=None, **_kwargs):  # noqa: ANN001
+            seen[url] = timeout
+            return True, ""
+
+        urls = ["https://x.bandcamp.com/album/a", "https://example.org/review"]
+        with patch("verify_music_urls.check_url_live", side_effect=fake_live):
+            verify_music_briefing_urls(urls, sleep_ms=0)
+        self.assertEqual(seen[urls[0]], verify_music_urls.BANDCAMP_TIMEOUT_SECONDS)
+        self.assertIsNone(seen[urls[1]])
+
     def test_cli_fails_on_dead_link(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "2026-07-31.md"
             path.write_text(COMPLETE_BRIEFING, encoding="utf-8")
 
-            def fake_live(url: str, *, session=None):  # noqa: ANN001
+            def fake_live(url: str, *, session=None, **_kwargs):  # noqa: ANN001
                 if url.endswith("/album/two"):
                     return False, "HTTP 404"
                 return True, ""
