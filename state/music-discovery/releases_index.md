@@ -2,6 +2,19 @@
 
 Anti-repetition for weekly briefings. Append `artist — release` after each run; trim entries older than 12 weeks.
 
+## 2026-12-18
+
+- Olsvangèr — Honey Tangerine
+- Bex Burch — There is Only Love and Fear
+- Angel D’lite & LUXE — Enchanted EP
+- Sofie Birch & Antonina Nowacka — Hiraeth
+- Fantastic Man — The Axis of People
+- Yetsuby — 4EVA
+- Vitess — Reframed (Deluxe)
+- Abdul Raeva — No Risk, No Reward
+- Various Artists — Common Ground vol.4
+- Shatter Hands & Friends — Live At SMK Fridays
+
 ## 2026-12-11
 
 - CCL — Plot Twist
