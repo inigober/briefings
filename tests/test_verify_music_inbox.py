@@ -18,10 +18,13 @@ from verify_music_inbox_urls import (  # noqa: E402
     extract_microlink_image,
     extract_og_image,
     looks_like_bot_wall,
+    pick_deezer_album,
+    pick_itunes_album,
     pick_musicbrainz_release,
     pick_youtube_music_playlist,
     release_titles_match,
     simplify_release_title,
+    verified_mode_shortfalls,
     verify_music_item,
     youtube_search_queries,
     ytm_album_hits,
@@ -209,6 +212,8 @@ class TestVerifyMusicInboxItem(unittest.TestCase):
             patch(
                 "verify_music_inbox_urls.lookup_coverartarchive_cover", return_value=None
             ) as caa,
+            patch("verify_music_inbox_urls.lookup_itunes_cover", return_value=None),
+            patch("verify_music_inbox_urls.lookup_deezer_cover", return_value=None),
         ):
             result = verify_music_item(item, session=MagicMock(), sleep_ms=0)
 
@@ -326,6 +331,8 @@ class TestVerifyMusicInboxItem(unittest.TestCase):
             patch("verify_music_inbox_urls.fetch_html", side_effect=fake_fetch),
             patch("verify_music_inbox_urls.lookup_microlink_cover", return_value=None),
             patch("verify_music_inbox_urls.lookup_coverartarchive_cover", return_value=None),
+            patch("verify_music_inbox_urls.lookup_itunes_cover", return_value=None),
+            patch("verify_music_inbox_urls.lookup_deezer_cover", return_value=None),
         ):
             result = verify_music_item(item, session=MagicMock(), sleep_ms=0)
 
@@ -400,3 +407,90 @@ class TestSlimMusicInbox(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestStoreCoverFallbacks(unittest.TestCase):
+    """iTunes / Deezer covers when Bandcamp is walled and MusicBrainz/Microlink fail (2026-12-18)."""
+
+    def test_itunes_match_strips_ep_suffix(self) -> None:
+        rows = [
+            {"artistName": "Other", "collectionName": "Don't Get Me Wrong - EP"},
+            {"artistName": "Dazion", "collectionName": "Don't Get Me Wrong - EP"},
+        ]
+        row = pick_itunes_album(rows, "Dazion", "Don't Get Me Wrong EP")
+        self.assertEqual(row["artistName"], "Dazion")
+
+    def test_itunes_rejects_wrong_artist(self) -> None:
+        rows = [{"artistName": "Evening Glow", "collectionName": "Perfect Harmony - EP"}]
+        self.assertIsNone(
+            pick_itunes_album(rows, "Guy Contact & Solar Suite", "Perfect Harmony EP")
+        )
+
+    def test_deezer_match(self) -> None:
+        rows = [{"artist": {"name": "E Ruscha V"}, "title": "Who Are You", "cover_xl": "x"}]
+        self.assertIsNotNone(pick_deezer_album(rows, "E Ruscha V", "Who Are You"))
+
+    def test_itunes_cover_upscaled(self) -> None:
+        import verify_music_inbox_urls as vmi
+
+        payload = {
+            "results": [
+                {
+                    "artistName": "Jeremy Young",
+                    "collectionName": "Cablcar",
+                    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/a/b/100x100bb.jpg",
+                }
+            ]
+        }
+        with (
+            patch("verify_music_inbox_urls.fetch_json", return_value=(200, payload, "")),
+            patch(
+                "verify_music_inbox_urls.follow_image_url",
+                side_effect=lambda url, **_k: (True, url, ""),
+            ),
+        ):
+            url = vmi.lookup_itunes_cover("Jeremy Young", "Cablcar", session=MagicMock(), sleep_ms=0)
+        self.assertEqual(url, "https://is1-ssl.mzstatic.com/image/thumb/a/b/600x600bb.jpg")
+
+    def test_bot_wall_uses_itunes_before_microlink(self) -> None:
+        item = {
+            "artist": "Jeremy Young",
+            "release": "Cablcar",
+            "bandcamp_url": "https://jeremyyoung.bandcamp.com/album/cablcar",
+            "cover_url": "",
+        }
+        art = "https://is1-ssl.mzstatic.com/image/thumb/a/b/600x600bb.jpg"
+        with (
+            patch("verify_music_inbox_urls.fetch_html", return_value=(200, BOT_WALL_HTML, "")),
+            patch("verify_music_inbox_urls.lookup_coverartarchive_cover", return_value=None),
+            patch("verify_music_inbox_urls.lookup_itunes_cover", return_value=art),
+            patch("verify_music_inbox_urls.lookup_microlink_cover") as microlink,
+            patch("verify_music_inbox_urls.lookup_youtube_music_album", return_value=None),
+        ):
+            result = verify_music_item(item, session=MagicMock(), sleep_ms=0)
+        microlink.assert_not_called()
+        self.assertTrue(result["verified"])
+        self.assertEqual(result["url_field_status"]["cover_url"], "from_itunes")
+
+    def test_musicbrainz_retries_503_twice(self) -> None:
+        import verify_music_inbox_urls as vmi
+
+        responses = [(503, None, "HTTP 503"), (503, None, "HTTP 503"), (200, {"releases": []}, "")]
+        with (
+            patch("verify_music_inbox_urls.fetch_json", side_effect=responses) as fj,
+            patch("verify_music_inbox_urls.time.sleep"),
+        ):
+            vmi.lookup_coverartarchive_cover("A", "B", session=MagicMock(), sleep_ms=0)
+        self.assertEqual(fj.call_count, 3)
+
+
+class TestVerifiedModeShortfalls(unittest.TestCase):
+    def test_two_home_is_short(self) -> None:
+        items = [{"mode": "club", "verified": True}] * 6 + [
+            {"mode": "home", "verified": True}
+        ] * 2 + [{"mode": "home", "verified": False}] * 4
+        self.assertEqual(verified_mode_shortfalls(items), {"home": 2})
+
+    def test_balanced_pool_passes(self) -> None:
+        items = [{"mode": "club", "verified": True}] * 3 + [{"mode": "home", "verified": True}] * 3
+        self.assertEqual(verified_mode_shortfalls(items), {})
