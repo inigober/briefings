@@ -1,24 +1,24 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-17",
-  "briefing_date": "2026-12-17",
-  "inbox_date": "2026-12-17",
+  "date": "2026-12-18",
+  "briefing_date": "2026-12-18",
+  "inbox_date": "2026-12-18",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-17.md",
-  "inbox_path": "inbox/news/2026-12-17-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-18.md",
+  "inbox_path": "inbox/news/2026-12-18-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "El PSOE estudia pedir la imputación de Rajoy y Cospedal; Los audios inéditos de Villarejo; Lecciones sobre la Kitchen", "section": "spain", "reason": "Kitchen theme led the 2026-12-16 Spain section; follow-ups parked in Other Headlines"},
-    {"headline": "Catalunya se vuelca en el último adiós a Pasqual Maragall; La mañana de la despedida; Maragall, un soñador despierto", "section": "spain", "reason": "Maragall's death covered 2026-12-14; funeral coverage parked in Other Headlines"},
-    {"headline": "Un alto cargo de Ayuso se desvincula del escándalo de la FP", "section": "spain", "reason": "incremental court-testimony update; parked in Other Headlines"},
-    {"headline": "Buxadé, el 'ministrable' al que la Fiscalía Europea puede dejar en la cuneta", "section": "spain", "reason": "same theme as the EPPO/Vox assistants story already selected"},
-    {"headline": "Epstein veto (Handelsblatt, Die Zeit duplicates)", "section": "germany", "reason": "US story, wrong section; used once in World (Tagesspiegel/dpa)"},
-    {"headline": "Gmail feature changes; Cybercab robotaxi in Miami; Nikkei/Topix market report; Last-Christmas calculator; stiff-shoulder advice; tram derailment wire item", "section": "germany", "reason": "service/lifestyle or non-Germany content; market and robotaxi items parked in Other Headlines"},
-    {"headline": "Germany section", "section": "germany", "reason": "publisher_pool_thin: few Germany-relevant news items; RWE climate case (German court, German company) and two lighter items used"},
-    {"headline": "Rigaer 94 further eviction titles; Verdi BVG 7% demand; Humboldt University building; Marzahn bridges; Berlin taxi fixed fares; Prenzlauer Berg Altbau prices", "section": "berlin", "reason": "Rigaer 94 covered 2026-12-12/15; Prenzlauer Berg prices covered 2026-12-03; others lower priority, parked in Other Headlines or dropped"},
-    {"headline": "Berlinale 2027 Gus Van Sant honorary Golden Bear; Klassik-Tipps; toy trends; Böller workshop", "section": "berlin", "reason": "culture and lifestyle filler"},
-    {"headline": "Superconductor at 0°C; BepiColombo; Gulf states and Iran; Chinese researcher and encryption; Nationalise AI", "section": "world", "reason": "not selected; thin summaries or lower priority, some parked in Other Headlines"}
+    {"headline": "Franco Foundation: Justice makes dissolution less likely (eldiario.es)", "section": "spain", "reason": "Franco Foundation suspension covered 2026-12-12; no new material development; parked in Other Headlines"},
+    {"headline": "El PP aísla su negociación con Vox de la investigación del caso Buxadé; Y Feijóo, calladito; Lección a Vox; Buxadé profiles and immunity explainers", "section": "spain", "reason": "same theme as the Vox raid story already selected; PP reaction parked in Other Headlines"},
+    {"headline": "Mehrere Gerichte aktiv: Kommt Raser um Fahrverbot herum?; Gefangen im Beruf; Weiße Weihnachten; Herzmuskel patient story", "section": "germany", "reason": "service/lifestyle content, not news"},
+    {"headline": "Märkte Asien: Asiens Börsen im Plus – Yen zieht nach BOJ-Zinserhöhung an; Israel protests against Eisenkot government", "section": "germany", "reason": "non-Germany content (markets, Israel); parked in Other Headlines"},
+    {"headline": "Mit 41 zum lebenslangen Ruhegehalt; Rauswurf von gewalttätigen Studierenden", "section": "germany", "reason": "Berlin-specific stories, wrong section"},
+    {"headline": "Germany section", "section": "germany", "reason": "publisher_pool_thin: few Germany-relevant news items; Brandenburg refuges item has a one-line summary only"},
+    {"headline": "Zehn Jahre nach dem Terroranschlag: Breitscheidplatz soll schöner werden; Chronologie des Attentats; Opferbeauftragter über das Attentat", "section": "berlin", "reason": "same Breitscheidplatz theme; one story kept (rbb24 protection piece), rest are anniversary retrospectives"},
+    {"headline": "Harry Styles war auch schon da: Voo Store; Bürgermeisterwahl Charlottenburg-Wilmersdorf; Lichtenberg mayor Schuler; Hauptstadtzulage Hochschulen; Wegner on red-green-red", "section": "berlin", "reason": "lifestyle filler, or borough-mayor and coalition items already covered in recent days; some parked in Other Headlines"},
+    {"headline": "Egypt Gaza police (kept); Uganda Muhoozi repeal call", "section": "world", "reason": "Uganda piece used as Selected Read instead"},
+    {"headline": "AI-takeover, Goldilocks AI scare, US retail AI exposure, AI company boundaries", "section": "world", "reason": "AI commentary used as Selected Reads or parked; no new hard event"}
   ],
-  "notes": "Fresh inbox dated 2026-12-17. Publishers: Spain EL PAÍS x2 + eldiario.es; Germany The Guardian + Handelsblatt + Tagesspiegel; Berlin rbb24 + Tagesspiegel x2; World Tagesspiegel + The Guardian + Nikkei Asia. World regions: North America, Southeast Asia. Selected Reads: Atlantic, FT x2, Nikkei Asia. Germany pool thin. Older dedup/selected-reads entries were not trimmed this run (shell writes were unavailable)."
+  "notes": "Fresh inbox dated 2026-12-18 (backup cron run). Publishers: Spain EL PAÍS x2 + eldiario.es; Germany Handelsblatt + Tagesspiegel + Die Zeit; Berlin rbb24 + Tagesspiegel x2; World FT/Nikkei Asia + The Guardian + The Economist. World regions: East Asia, Middle East. Selected Reads: FT, Atlantic, Guardian, Politico Europe. Germany pool thin. Older dedup/selected-reads entries (>14 days / >5 briefings) were not trimmed this run because shell writes are not permitted in CI."
 }

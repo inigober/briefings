@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-18
+
+- **spain-eppo-udef-search-vox-hq-buxade-assistants** — EL PAÍS: EPPO and UDEF spend 10+ hours searching Vox HQ for emails on diverted EU funds (section: spain)
+- **spain-anticorrupcion-audits-ayuso-mask-contracts** — eldiario.es: Anti-Corruption prosecutors audit €133m Madrid pandemic mask contracts after Ábalos complaint (section: spain)
+- **spain-franco-law-blocks-kitchen-police-medals** — EL PAÍS: Franco-era law prevents withdrawing medals from three police chiefs convicted over Kitchen (section: spain)
+- **germany-altersvorsorgedepot-2027-launch-explainer** — Handelsblatt: new subsidised retirement-savings account starts 2027, no need to rush (section: germany)
+- **germany-soeder-olympia-munich-eu-russia-sport-sanctions** — Tagesspiegel/dpa: Söder fears EU sanctions on Russian sport hurt Munich Olympic bid, Rauhe disagrees (section: germany)
+- **germany-brandenburg-frauenhaeuser-open-saxony-anhalt** — Die Zeit/dpa: Brandenburg women's refuges open to Saxony-Anhalt (section: germany)
+- **berlin-breitscheidplatz-no-permanent-protection-ten-years** — rbb24: Breitscheidplatz still guarded by temporary bollards, permanent fix years away (section: berlin)
+- **berlin-deutsche-wohnen-name-disappears-2027** — Tagesspiegel: Deutsche Wohnen name to vanish in Berlin from 2027 (section: berlin)
+- **berlin-rrg-education-dissent-gymnasium-grade-5** — Tagesspiegel: red-green-red split on dozens of school-policy points (section: berlin)
+- **world-boj-raises-rates-1-5-percent-31-year-high** — Financial Times/Nikkei Asia: BOJ lifts rate to 1.5%, most hikes in a year since 1989 (section: world)
+- **world-egypt-trains-gaza-police-board-of-peace** — The Guardian: Egypt to train new civilian police force for Gaza (section: world)
+- **world-superconductor-record-0c-high-pressure** — The Economist: new material superconducts at 0°C under colossal pressure (section: world)
+
 ## 2026-12-17
 
 - **spain-eppo-vox-parliament-assistants** — EL PAÍS: European Public Prosecutor's Office scrutinises 29 Vox assistants paid by the European Parliament (section: spain)

@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-18
+
+- [Why the world should hope for a ‘Goldilocks’ AI scare](https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1) — Financial Times
+- [Is The AI Takeover Just Six Months Away?](https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?utm_source=feed) — The Atlantic
+- [Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws](https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws) — The Guardian
+- [2027: The year ahead in 45 minutes](https://www.politico.eu/podcast/westminster-insider/2027-the-year-ahead-in-45-minutes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
+
 ## 2026-12-17
 
 - [We're About to Find Out Whether AI Companies Believe Their Own Warnings](https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/?utm_source=feed) — The Atlantic
