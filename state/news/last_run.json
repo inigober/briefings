@@ -1,24 +1,26 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-18",
-  "briefing_date": "2026-12-18",
-  "inbox_date": "2026-12-18",
+  "date": "2026-12-19",
+  "briefing_date": "2026-12-19",
+  "inbox_date": "2026-12-19",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-18.md",
-  "inbox_path": "inbox/news/2026-12-18-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-19.md",
+  "inbox_path": "inbox/news/2026-12-19-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Franco Foundation: Justice makes dissolution less likely (eldiario.es)", "section": "spain", "reason": "Franco Foundation suspension covered 2026-12-12; no new material development; parked in Other Headlines"},
-    {"headline": "El PP aísla su negociación con Vox de la investigación del caso Buxadé; Y Feijóo, calladito; Lección a Vox; Buxadé profiles and immunity explainers", "section": "spain", "reason": "same theme as the Vox raid story already selected; PP reaction parked in Other Headlines"},
-    {"headline": "Mehrere Gerichte aktiv: Kommt Raser um Fahrverbot herum?; Gefangen im Beruf; Weiße Weihnachten; Herzmuskel patient story", "section": "germany", "reason": "service/lifestyle content, not news"},
-    {"headline": "Märkte Asien: Asiens Börsen im Plus – Yen zieht nach BOJ-Zinserhöhung an; Israel protests against Eisenkot government", "section": "germany", "reason": "non-Germany content (markets, Israel); parked in Other Headlines"},
-    {"headline": "Mit 41 zum lebenslangen Ruhegehalt; Rauswurf von gewalttätigen Studierenden", "section": "germany", "reason": "Berlin-specific stories, wrong section"},
-    {"headline": "Germany section", "section": "germany", "reason": "publisher_pool_thin: few Germany-relevant news items; Brandenburg refuges item has a one-line summary only"},
-    {"headline": "Zehn Jahre nach dem Terroranschlag: Breitscheidplatz soll schöner werden; Chronologie des Attentats; Opferbeauftragter über das Attentat", "section": "berlin", "reason": "same Breitscheidplatz theme; one story kept (rbb24 protection piece), rest are anniversary retrospectives"},
-    {"headline": "Harry Styles war auch schon da: Voo Store; Bürgermeisterwahl Charlottenburg-Wilmersdorf; Lichtenberg mayor Schuler; Hauptstadtzulage Hochschulen; Wegner on red-green-red", "section": "berlin", "reason": "lifestyle filler, or borough-mayor and coalition items already covered in recent days; some parked in Other Headlines"},
-    {"headline": "Egypt Gaza police (kept); Uganda Muhoozi repeal call", "section": "world", "reason": "Uganda piece used as Selected Read instead"},
-    {"headline": "AI-takeover, Goldilocks AI scare, US retail AI exposure, AI company boundaries", "section": "world", "reason": "AI commentary used as Selected Reads or parked; no new hard event"}
+    {"headline": "Paco Martínez, en el purgatorio de Kitchen; Por el bien del Estado", "section": "spain", "reason": "Kitchen sentencing covered 2026-12-16 and medals 2026-12-18; no new material development; parked in Other Headlines"},
+    {"headline": "Más madrugones, siestas, trabajo y vida social...; ¿Con quién pasamos nuestra vida?", "section": "spain", "reason": "INE time-use survey covered 2026-12-17"},
+    {"headline": "Firmar lo mismo, contarlo distinto; PP y Vox serán más inflexibles en el Congreso", "section": "spain", "reason": "PP–Vox pact theme heavily covered; parked in Other Headlines"},
+    {"headline": "El rey y Feijóo pierden una oportunidad para acercarse a Catalunya", "section": "spain", "reason": "Maragall death covered 2026-12-14; opinion piece"},
+    {"headline": "US-Demokraten stellen Gesetzespläne vor (Handelsblatt)", "section": "germany", "reason": "US story belongs in World; parked in Other Headlines"},
+    {"headline": "EU-Sanktionen: DOSB warnt vor Schaden für europäischen Sport", "section": "germany", "reason": "Russian-sport sanctions covered 2026-12-18 (Söder); sport"},
+    {"headline": "Hausärzte kritisieren Regeln zur Teilkrankschreibung", "section": "germany", "reason": "labour-policy theme overlaps Aktivrente; parked in Other Headlines"},
+    {"headline": "ICE rammt Auto bei Potsdam; Mangione 35 Jahre Haft; Weihnachtsplanung", "section": "germany", "reason": "one-off accident, US story, lifestyle filler"},
+    {"headline": "Erst Weihnachtspause, dann finale Runden: Koalitionsverhandlungen Berlin", "section": "berlin", "reason": "procedural coalition update, theme covered repeatedly; parked in Other Headlines"},
+    {"headline": "Rigaer 94 Chlorreiniger", "section": "berlin", "reason": "eviction covered 2026-12-12 and 2026-12-15; parked in Other Headlines"},
+    {"headline": "New Law is Game-Changer for Berlin Clubs", "section": "berlin", "reason": "avoid_unless_material: club reclassification"},
+    {"headline": "Kopfhörer-Tipps; Geschenke-Ideen; Mitte mayor Keller", "section": "berlin", "reason": "lifestyle filler; borough mayors covered in recent days"}
   ],
-  "notes": "Fresh inbox dated 2026-12-18 (backup cron run). Publishers: Spain EL PAÍS x2 + eldiario.es; Germany Handelsblatt + Tagesspiegel + Die Zeit; Berlin rbb24 + Tagesspiegel x2; World FT/Nikkei Asia + The Guardian + The Economist. World regions: East Asia, Middle East. Selected Reads: FT, Atlantic, Guardian, Politico Europe. Germany pool thin. Older dedup/selected-reads entries (>14 days / >5 briefings) were not trimmed this run because shell writes are not permitted in CI."
+  "notes": "Fresh inbox dated 2026-12-19. Publishers: Spain EL PAÍS x2 + eldiario.es; Germany Handelsblatt + Tagesspiegel x2; Berlin Tagesspiegel x2 + rbb24; World FT + The Guardian + The Economist. World regions: North America, Africa/Middle East, South Asia. Selected Reads: Nikkei Asia, Politico Europe, The Atlantic, FT (Uganda Guardian candidate blocked by 2026-12-18 index). Trimming of >14-day dedup entries and >5-briefing selected-read entries was not done this run (no shell writes in CI)."
 }

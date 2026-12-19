@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-19
+
+- **spain-decree-law-economic-shields-monday** — EL PAÍS: caretaker government bundles anti-bankruptcy and anti-takeover shields in one urgent decree-law Monday (section: spain)
+- **spain-psoe-barons-urge-armengol-run-leadership** — EL PAÍS: regional PSOE leaders ask caretaker chair Armengol to run, she refuses (section: spain)
+- **spain-ayuso-budget-hunting-bullfighting-wine** — eldiario.es: Madrid budget raises hunting, bullfighting, wine and private-school funding (section: spain)
+- **germany-ig-metall-benner-concessions-deindustrialisation** — Handelsblatt: IG Metall ready for wage restraint and temporary extra hours, not for free (section: germany)
+- **germany-aktivrente-costlier-than-planned** — Tagesspiegel: Aktivrente tax bonus may cost more as many more pensioners work (section: germany)
+- **germany-wolf-population-stalls** — Tagesspiegel: German wolf population barely growing, few new packs (section: germany)
+- **berlin-breitscheidplatz-10th-anniversary-what-changed** — Tagesspiegel/dpa: ten years after the terror attack, what changed (section: berlin)
+- **berlin-flu-covid-wave-early** — rbb24: flu wave early in Berlin and Brandenburg, Covid rising (section: berlin)
+- **berlin-naturalisations-decline-central-authority** — Tagesspiegel/dpa: Berlin naturalisations falling after initial surge (section: berlin)
+- **world-warsh-fed-inflation-tough-love** — Financial Times: Fed chair Warsh fights inflation despite Wall Street and Trump (section: world)
+- **world-uk-urges-release-un-report-uae-sudan** — The Guardian: UK presses for UN experts' report on UAE arming Sudan factions (section: world)
+- **world-india-borrowing-against-family-gold** — The Economist: Indians borrow against family gold (section: world)
+
 ## 2026-12-18
 
 - **spain-eppo-udef-search-vox-hq-buxade-assistants** — EL PAÍS: EPPO and UDEF spend 10+ hours searching Vox HQ for emails on diverted EU funds (section: spain)

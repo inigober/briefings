@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-19
+
+- [Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis](https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis) — Nikkei Asia
+- [France passes 2027 budget, but specter of financial crisis remains](https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
+- [The Profound Unlikability of Tech Leaders](https://www.theatlantic.com/technology/2026/12/ai-leaders-need-a-spokesperson/689833/?utm_source=feed) — The Atlantic
+- [Santa Claude is coming to town. No more checking it twice](https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1) — Financial Times
+
 ## 2026-12-18
 
 - [Why the world should hope for a ‘Goldilocks’ AI scare](https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1) — Financial Times
