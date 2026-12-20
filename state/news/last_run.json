@@ -1,26 +1,23 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-19",
-  "briefing_date": "2026-12-19",
-  "inbox_date": "2026-12-19",
+  "date": "2026-12-20",
+  "briefing_date": "2026-12-20",
+  "inbox_date": "2026-12-20",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-19.md",
-  "inbox_path": "inbox/news/2026-12-19-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-20.md",
+  "inbox_path": "inbox/news/2026-12-20-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Paco Martínez, en el purgatorio de Kitchen; Por el bien del Estado", "section": "spain", "reason": "Kitchen sentencing covered 2026-12-16 and medals 2026-12-18; no new material development; parked in Other Headlines"},
-    {"headline": "Más madrugones, siestas, trabajo y vida social...; ¿Con quién pasamos nuestra vida?", "section": "spain", "reason": "INE time-use survey covered 2026-12-17"},
-    {"headline": "Firmar lo mismo, contarlo distinto; PP y Vox serán más inflexibles en el Congreso", "section": "spain", "reason": "PP–Vox pact theme heavily covered; parked in Other Headlines"},
-    {"headline": "El rey y Feijóo pierden una oportunidad para acercarse a Catalunya", "section": "spain", "reason": "Maragall death covered 2026-12-14; opinion piece"},
-    {"headline": "US-Demokraten stellen Gesetzespläne vor (Handelsblatt)", "section": "germany", "reason": "US story belongs in World; parked in Other Headlines"},
-    {"headline": "EU-Sanktionen: DOSB warnt vor Schaden für europäischen Sport", "section": "germany", "reason": "Russian-sport sanctions covered 2026-12-18 (Söder); sport"},
-    {"headline": "Hausärzte kritisieren Regeln zur Teilkrankschreibung", "section": "germany", "reason": "labour-policy theme overlaps Aktivrente; parked in Other Headlines"},
-    {"headline": "ICE rammt Auto bei Potsdam; Mangione 35 Jahre Haft; Weihnachtsplanung", "section": "germany", "reason": "one-off accident, US story, lifestyle filler"},
-    {"headline": "Erst Weihnachtspause, dann finale Runden: Koalitionsverhandlungen Berlin", "section": "berlin", "reason": "procedural coalition update, theme covered repeatedly; parked in Other Headlines"},
-    {"headline": "Rigaer 94 Chlorreiniger", "section": "berlin", "reason": "eviction covered 2026-12-12 and 2026-12-15; parked in Other Headlines"},
+    {"headline": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes", "section": "spain", "reason": "PP–Vox pact theme heavily covered; parked in Other Headlines"},
+    {"headline": "La guerra sucia del PP ... sigue impune tras la sentencia de Kitchen", "section": "spain", "reason": "Kitchen sentencing covered 2026-12-16 and 2026-12-18; no new material development; parked in Other Headlines"},
+    {"headline": "El año terrible de los cubanos", "section": "spain", "reason": "Cuba covered 2026-12-13; feature piece; parked in Other Headlines"},
+    {"headline": "Nach Machtwechsel in Israel: Netanjahu ruft zu Protesten auf", "section": "germany", "reason": "Israel story belongs in World and was covered 2026-12-13; parked in Other Headlines"},
+    {"headline": "AfD-Verbotsprüfung: SPD erwartet Unterstützung von Dobrindt", "section": "germany", "reason": "AfD ban review covered recently; procedural; parked in Other Headlines"},
+    {"headline": "Tesla plant Tausende neue Mitarbeiter (Tagesspiegel duplicate)", "section": "germany", "reason": "duplicate of Handelsblatt item"},
+    {"headline": "Zehn Jahre nach Terroranschlag: Breitscheidplatz (Tagesspiegel/rbb24)", "section": "berlin", "reason": "anniversary covered 2026-12-18 and 2026-12-19"},
     {"headline": "New Law is Game-Changer for Berlin Clubs", "section": "berlin", "reason": "avoid_unless_material: club reclassification"},
-    {"headline": "Kopfhörer-Tipps; Geschenke-Ideen; Mitte mayor Keller", "section": "berlin", "reason": "lifestyle filler; borough mayors covered in recent days"}
+    {"headline": "France passes 2027 budget", "section": "world", "reason": "European story; used in 2026-12-19 Selected Reads"}
   ],
-  "notes": "Fresh inbox dated 2026-12-19. Publishers: Spain EL PAÍS x2 + eldiario.es; Germany Handelsblatt + Tagesspiegel x2; Berlin Tagesspiegel x2 + rbb24; World FT + The Guardian + The Economist. World regions: North America, Africa/Middle East, South Asia. Selected Reads: Nikkei Asia, Politico Europe, The Atlantic, FT (Uganda Guardian candidate blocked by 2026-12-18 index). Trimming of >14-day dedup entries and >5-briefing selected-read entries was not done this run (no shell writes in CI)."
+  "notes": "Fresh inbox dated 2026-12-20. Publishers: Spain eldiario.es x2 + EL PAÍS; Germany Handelsblatt + Tagesspiegel + Die Zeit; Berlin Tagesspiegel x2 + rbb24; World The Guardian + Foreign Policy + FT. World regions: Latin America, East Asia, North America. Selected Reads: Economist, Nikkei Asia, FT, The Guardian. Trimming of >14-day dedup entries and >5-briefing selected-read entries was not done this run."
 }

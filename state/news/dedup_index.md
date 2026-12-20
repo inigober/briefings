@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-20
+
+- **spain-pp-constitutional-court-renewal-hardline-candidates** — eldiario.es: PP plans to end Constitutional Court blockade with hard-line candidates (section: spain)
+- **spain-indulto-ex-fiscal-general-garcia-ortiz** — EL PAÍS: government has legal case ready to pardon ex-attorney general (section: spain)
+- **spain-data-breach-notifications-triple-ai** — eldiario.es: data-breach notifications triple in a year, partly AI-driven (section: spain)
+- **germany-tesla-gruenheide-cybercab-expansion-hiring** — Handelsblatt: Tesla plans thousands of hires and 20,000 piles for Gigafactory expansion (section: germany)
+- **germany-minijobs-pension-contributions-schweitzer** — Tagesspiegel: plan to end pension-insurance exemption for mini-jobs (section: germany)
+- **germany-stawitzki-armaments-delivery-delays** — Die Zeit: defence procurement chief rebukes industry over slow deliveries (section: germany)
+- **berlin-drugchecking-half-samples-conspicuous** — Tagesspiegel/dpa: nearly half of drug-checking samples flagged, new compound poisoning (section: berlin)
+- **berlin-islamist-gefaehrder-preventive-custody-christmas-markets** — rbb24: 23-year-old Islamist threat suspect held until Boxing Day (section: berlin)
+- **berlin-marienfelde-refugee-camp-memorial-renovation-2029** — Tagesspiegel/dpa: Marienfelde memorial closes for renovation until 2029 (section: berlin)
+- **world-el-nino-peru-ecuador-paraguay-floods** — The Guardian: landslide kills 21 in Peru, floods in Ecuador and Paraguay (section: world)
+- **world-japan-security-strategy-pacifism** — Foreign Policy: Japan approves strategy to prepare for prolonged regional war (section: world)
+- **world-vance-booed-turning-point-2028** — Financial Times: Vance booed by Republican activists as 2028 race heats up (section: world)
+
 ## 2026-12-19
 
 - **spain-decree-law-economic-shields-monday** — EL PAÍS: caretaker government bundles anti-bankruptcy and anti-takeover shields in one urgent decree-law Monday (section: spain)

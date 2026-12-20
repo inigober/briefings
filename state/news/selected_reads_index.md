@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-20
+
+- [A rare chance to rescue Haiti from rule by gangsters](https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters) — The Economist
+- [LG pivots to physical AI as Chinese rivals surge in appliances](https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances) — Nikkei Asia
+- [Year in a word: P(doom)](https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1) — Financial Times
+- [Rio beaches’ zero-tolerance operation ’targeting Black and poor people’](https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people) — The Guardian
+
 ## 2026-12-19
 
 - [Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis](https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis) — Nikkei Asia
