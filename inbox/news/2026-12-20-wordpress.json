@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-20",
+  "fetched_at": "2026-12-20T05:31:02.991816+00:00",
+  "source": "wordpress",
+  "item_format": "news",
+  "items": [
+    {
+      "id": "wp-berlin-8faad1aca5",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "New Law is Game-Changer for Berlin Clubs",
+      "summary": "Nightclubs now have their own planning category, which means stronger protection.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "is_follow_up": false,
+      "material_development": true,
+      "ingestion_source": "wordpress",
+      "sources": [
+        {
+          "title": "New Law is Game-Changer for Berlin Clubs",
+          "url": "https://www.the-berliner.com/news/new-law-is-game-changer-for-berlin-clubs/",
+          "publisher": "The Berliner",
+          "published_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "wp-berlin-89b8e50ff5",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "Women in Berlin Earn 10% Less than Men",
+      "summary": "Women earn an average of €26.27 gross per hour, while men earn €2.85 more.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "is_follow_up": false,
+      "material_development": true,
+      "ingestion_source": "wordpress",
+      "sources": [
+        {
+          "title": "Women in Berlin Earn 10% Less than Men",
+          "url": "https://www.the-berliner.com/news/women-in-berlin-earn-less-than-men/",
+          "publisher": "The Berliner",
+          "published_at": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "feed_counts": [
+    "The Berliner: 2"
+  ],
+  "errors": []
+}
