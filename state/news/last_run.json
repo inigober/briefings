@@ -1,23 +1,26 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-20",
-  "briefing_date": "2026-12-20",
-  "inbox_date": "2026-12-20",
+  "date": "2026-12-21",
+  "briefing_date": "2026-12-21",
+  "inbox_date": "2026-12-21",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-20.md",
-  "inbox_path": "inbox/news/2026-12-20-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-21.md",
+  "inbox_path": "inbox/news/2026-12-21-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes", "section": "spain", "reason": "PP–Vox pact theme heavily covered; parked in Other Headlines"},
-    {"headline": "La guerra sucia del PP ... sigue impune tras la sentencia de Kitchen", "section": "spain", "reason": "Kitchen sentencing covered 2026-12-16 and 2026-12-18; no new material development; parked in Other Headlines"},
-    {"headline": "El año terrible de los cubanos", "section": "spain", "reason": "Cuba covered 2026-12-13; feature piece; parked in Other Headlines"},
-    {"headline": "Nach Machtwechsel in Israel: Netanjahu ruft zu Protesten auf", "section": "germany", "reason": "Israel story belongs in World and was covered 2026-12-13; parked in Other Headlines"},
-    {"headline": "AfD-Verbotsprüfung: SPD erwartet Unterstützung von Dobrindt", "section": "germany", "reason": "AfD ban review covered recently; procedural; parked in Other Headlines"},
-    {"headline": "Tesla plant Tausende neue Mitarbeiter (Tagesspiegel duplicate)", "section": "germany", "reason": "duplicate of Handelsblatt item"},
-    {"headline": "Zehn Jahre nach Terroranschlag: Breitscheidplatz (Tagesspiegel/rbb24)", "section": "berlin", "reason": "anniversary covered 2026-12-18 and 2026-12-19"},
+    {"headline": "Indulto y traspaso de poderes: una relación jurídicamente pacífica", "section": "spain", "reason": "pardon covered 2026-12-20; opinion piece, no new material development; parked in Other Headlines"},
+    {"headline": "El expolítico del PP Rodrigo de Santos enfila la prisión", "section": "spain", "reason": "publisher_pool: third eldiario.es item; parked in Other Headlines"},
+    {"headline": "Un día nos reiremos de esto / Es menos lo que nos une (EL PAÍS opinion)", "section": "spain", "reason": "opinion columns, no news beat"},
+    {"headline": "La fotografía de Allende que dio la vuelta al mundo", "section": "spain", "reason": "geographic fit: Chile story, not Spain-focused"},
+    {"headline": "Drugchecking in Berlin: Fast jede zweite Drogenprobe ist auffällig", "section": "berlin", "reason": "covered 2026-12-20; no new development"},
+    {"headline": "Berliner Polizei nimmt Islamisten fest (commentary)", "section": "berlin", "reason": "Islamist custody covered 2026-12-20; commentary only"},
+    {"headline": "Noch keine Lösung für Berlins Milliarden-Loch", "section": "berlin", "reason": "same coalition-talks theme as civil-servant pay item; parked in Other Headlines"},
+    {"headline": "Boxen: 16-jähriger Berliner jüngster WBA-Weltmeister / Alba Berlin", "section": "berlin", "reason": "sport: demoted"},
     {"headline": "New Law is Game-Changer for Berlin Clubs", "section": "berlin", "reason": "avoid_unless_material: club reclassification"},
-    {"headline": "France passes 2027 budget", "section": "world", "reason": "European story; used in 2026-12-19 Selected Reads"}
+    {"headline": "Nach Aussage des Regierenden Bürgermeisters: Darf Kai Wegner WhatsApp nutzen?", "section": "germany", "reason": "Berlin story, not Germany; parked in Other Headlines"},
+    {"headline": "Börse am 18. Dezember (Handelsblatt)", "section": "germany", "reason": "stale market wrap; third Handelsblatt item"},
+    {"headline": "Rio beaches' zero-tolerance operation", "section": "world", "reason": "used in 2026-12-20 Selected Reads"}
   ],
-  "notes": "Fresh inbox dated 2026-12-20. Publishers: Spain eldiario.es x2 + EL PAÍS; Germany Handelsblatt + Tagesspiegel + Die Zeit; Berlin Tagesspiegel x2 + rbb24; World The Guardian + Foreign Policy + FT. World regions: Latin America, East Asia, North America. Selected Reads: Economist, Nikkei Asia, FT, The Guardian. Trimming of >14-day dedup entries and >5-briefing selected-read entries was not done this run."
+  "notes": "Fresh inbox dated 2026-12-21 (backup cron run). Publishers: Spain eldiario.es x2 + EL PAÍS; Germany Handelsblatt x2 + Tagesspiegel; Berlin Tagesspiegel x2 + rbb24; World The Guardian + FT + Nikkei Asia. World regions: Latin America, North America, South-East Asia. Selected Reads: FT, Foreign Policy, The Guardian, Nikkei Asia. Selected-reads index trimmed to 5 briefings; dedup index entries older than 14 days were not trimmed this run (no shell available for the bulk delete). Spain slot 3 and Germany/World summaries are thin because several inbox items carried headline-only summaries; no 💡 annotations used."
 }

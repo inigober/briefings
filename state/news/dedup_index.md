@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-21
+
+- **spain-pp-vox-first-deal-remigracion-legislature-opens** — eldiario.es: PP and Vox race to a first deal before the 23 Dec opening, wrestle over "remigración" (section: spain)
+- **spain-madrid-education-strike-term-ends-no-grades** — eldiario.es: ten-week Madrid teachers' strike closes the term deadlocked, CGT wins elections (section: spain)
+- **spain-roscon-vs-panetone** — EL PAÍS: panetone sales grow but do not displace the roscón (section: spain)
+- **germany-oil-gas-prices-fall-third** — Handelsblatt: oil and gas almost a third cheaper after winter-supply worries (section: germany)
+- **germany-afd-review-working-group-saxony-anhalt-exclusion** — Tagesspiegel: SPD's Eichwede proposes excluding Saxony-Anhalt from the federal–state AfD working group (section: germany)
+- **germany-kassenaerzte-urgent-appointments** — Handelsblatt: public-insurance doctors back prioritising urgent appointments (section: germany)
+- **berlin-senate-cyberattack-data-leak-review-slow** — Tagesspiegel: four months on, Senate staff must check leaked data themselves (section: berlin)
+- **berlin-prosecutors-overwhelmed-e-file** — rbb24: Berlin prosecutors overloaded, e-file brings no relief (section: berlin)
+- **berlin-rrg-civil-servant-pay-ruling-plan** — Tagesspiegel: red-green-red plan on civil-servant pay, back payments, end of capital allowance (section: berlin)
+- **world-anglo-american-chile-mapocho-spill** — The Guardian: Anglo American mine still spilling contaminated water in Chile, Santiago health alert (section: world)
+- **world-openai-lenders-harsher-terms** — Financial Times: lenders demand stricter terms from OpenAI (section: world)
+- **world-vietnam-kim-long-byd-battery-plant** — Nikkei Asia: Vietnam's Kim Long taps BYD technology for a battery plant (section: world)
+
 ## 2026-12-20
 
 - **spain-pp-constitutional-court-renewal-hardline-candidates** — eldiario.es: PP plans to end Constitutional Court blockade with hard-line candidates (section: spain)
