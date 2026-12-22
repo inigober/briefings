@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-22
+
+- [Ukraine’s Front Line Now Runs Through Slovakia](https://foreignpolicy.com/2026/12/21/slovakia-election-fico-ukraine-russia/) — Foreign Policy
+- [Carl Icahn’s empire brought low by billions in bad market bets](https://www.ft.com/content/bf20a3c9-7750-4d10-bb80-55c00b4ad6a1?syn-25a6b1a6=1) — Financial Times
+- [The Billionaire at the Center of Russia’s Weapons Deals With Iran](https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html) — The New York Times
+- [Which economy did best in 2026?](https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026) — The Economist
+
 ## 2026-12-21
 
 - [Act now to avoid an AI sudden stop to the economy](https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1) — Financial Times
@@ -31,13 +38,6 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 - [Is The AI Takeover Just Six Months Away?](https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?utm_source=feed) — The Atlantic
 - [Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws](https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws) — The Guardian
 - [2027: The year ahead in 45 minutes](https://www.politico.eu/podcast/westminster-insider/2027-the-year-ahead-in-45-minutes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
-
-## 2026-12-17
-
-- [We're About to Find Out Whether AI Companies Believe Their Own Warnings](https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/?utm_source=feed) — The Atlantic
-- [US and UK banks enjoy $2.2tn boost from watered-down capital rules](https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1) — Financial Times
-- [Japan's Murata eyes AI agents as electronic devices become more complex](https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-murata-eyes-ai-agents-as-electronic-devices-become-more-complex) — Nikkei Asia
-- [Sergey Brin's remaking of Google](https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1) — Financial Times
 
 ## Blocked until 5+ briefings have passed
 

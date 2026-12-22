@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-22
+
+- **spain-diputacion-permanente-five-decree-laws-final-social-measures** — eldiario.es: Congress standing committee votes Tuesday on five decree-laws (bereavement leave, bank tax, transport aid, 2027 pensions) (section: spain)
+- **spain-pp-presides-congress-senate-vox-deal** — La Vanguardia: PP to preside both chambers after deal with Vox, Vox on governing boards (section: spain)
+- **spain-christmas-lottery-hacienda-withholding-186m** — EL PAÍS: Christmas Lottery €2.87bn, Treasury withholding up to €186m (section: spain)
+- **germany-made-in-europe-rules-china-wind-80-percent** — Handelsblatt: EU quarrels over Made-in-Europe rules while China supplies 80% of new wind turbines (section: germany)
+- **germany-eu-ev-registrations-byd-tesla-surge** — Tagesspiegel/dpa: high fuel prices lift EV share, BYD and Tesla grow fastest (section: germany)
+- **germany-post-covid-94-studies-symptoms-ease** — Tagesspiegel: review of 94 studies, long-Covid symptoms often ease within six months (section: germany)
+- **berlin-vehicle-arson-property-industry-rigaer-94-link** — rbb24: seven cars tied to property industry burn, possible Rigaer Straße 94 link (section: berlin)
+- **berlin-bsw-515k-campaign-loan-king-compliance** — Tagesspiegel: Berlin BSW disputes €515,000 federal-party campaign loan (section: berlin)
+- **berlin-fatal-cycling-accidents-rise-2026** — Tagesspiegel/dpa: fatal cycling accidents in Berlin up slightly (section: berlin)
+- **world-us-cuba-threats-guantanamo-troops** — The Guardian: US troops to Guantánamo, new sanctions, fears of surprise attack on Cuba (section: world)
+- **world-us-congress-ai-chip-export-controls-china** — Financial Times: lawmakers vote sweeping AI chip export controls to China (section: world)
+- **world-china-mers-first-cases-since-2015** — The Guardian: three Mers cases in Urumqi, one death, first in China since 2015 (section: world)
+
 ## 2026-12-21
 
 - **spain-pp-vox-first-deal-remigracion-legislature-opens** — eldiario.es: PP and Vox race to a first deal before the 23 Dec opening, wrestle over "remigración" (section: spain)
