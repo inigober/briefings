@@ -32,6 +32,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
         with:
+          # Manual dispatch: take the latest main. Synthesis dispatches this seconds
+          # after pushing the briefing, and github.sha can still be the older commit.
+          # Push events keep the pushed commit so the changed-file diff stays correct.
+          ref: ${{ github.event_name == 'workflow_dispatch' && github.ref_name || github.sha }}
           # Need parent commits so git diff(before, sha) works; depth=1 caused
           # "fatal: bad object" and an empty CHANGED_FILES → wrong briefing sent.
           fetch-depth: 0
