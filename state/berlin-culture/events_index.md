@@ -153,3 +153,7 @@ Tracks recommended events/exhibitions to avoid repeating across weekly briefings
 2026-12-15 | film | The Long Road to The Director's Chair — Vibeke Løkkeberg | Galerie im Körnerpark | https://www.indexberlin.com/events/list/46626/filmvorfuhrung-the-long-road-to-the-director-s-chair-von-vibeke-lokkeberg
 2026-12-15 | performing_arts | all over you — Sheena McGrandles & Eli Cohen | HAU Hebbel am Ufer | https://www.indexberlin.com/events/list/46686/all-over-you
 2026-12-15 | wildcards | Unspeakable Sittenausstellung. Eine Improvisation | Maxim Gorki Theater | https://www.indexberlin.com/events/list/47173/unspeakable-sittenausstellung-eine-improvisation
+2026-12-22 | top_picks | Shilpa Gupta — What Still Holds | Hamburger Bahnhof – Nationalgalerie der Gegenwart | https://www.smb.museum/en/museums-institutions/nationalgalerie/exhibitions/detail/shilpa-gupta/
+2026-12-22 | top_picks | Sophie Calle — Is It Better? | Hamburger Bahnhof – Nationalgalerie der Gegenwart | https://www.smb.museum/en/exhibitions/detail/sophie-calle/
+2026-12-22 | top_picks | A Future Held in Common. Fundraiser for SAVVY Contemporary | PSM | https://www.indexberlin.com/exhibitions/list/46272/a-future-held-in-common-fundraiser-for-savvy-contemporary
+2026-12-22 | exhibitions | 24/12 | Galerie Crone | https://www.indexberlin.com/exhibitions/list/46158/24-12

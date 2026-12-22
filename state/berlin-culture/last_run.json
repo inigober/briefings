@@ -1,38 +1,29 @@
 {
   "briefing_type": "berlin-culture",
-  "date": "2026-12-15",
-  "briefing_date": "2026-12-15",
-  "inbox_date": "2026-12-15",
-  "week_start": "2026-12-16",
-  "week_end": "2026-12-22",
+  "date": "2026-12-22",
+  "briefing_date": "2026-12-22",
+  "inbox_date": "2026-12-22",
+  "week_start": "2026-12-23",
+  "week_end": "2026-12-29",
   "status": "success",
-  "briefing_path": "briefings/berlin-culture/2026-12-15.md",
-  "inbox_path": "inbox/berlin-culture/2026-12-15-synthesis.json",
-  "items_count": 7,
+  "briefing_path": "briefings/berlin-culture/2026-12-22.md",
+  "inbox_path": "inbox/berlin-culture/2026-12-22-synthesis.json",
+  "items_count": 4,
   "section_counts": {
     "top_picks": 3,
     "exhibitions": 1,
-    "film": 1,
-    "performing_arts": 1,
+    "film": 0,
+    "performing_arts": 0,
     "music": 0,
-    "wildcards": 1,
+    "wildcards": 0,
     "advance_radar": 0
   },
-  "thin_sections": ["exhibitions", "film", "performing_arts"],
-  "omitted_sections": ["music", "advance_radar"],
-  "validation_warnings": [
-    "Section 'exhibitions' has 1 entries (style minimum 4)",
-    "Section 'film' has 1 entries (style minimum 2)",
-    "Section 'performing_arts' has 1 entries (style minimum 2)",
-    "Section 'music' has 0 entries (style minimum 3)"
-  ],
+  "thin_sections": ["exhibitions"],
+  "omitted_sections": ["film", "performing_arts", "music", "wildcards", "advance_radar"],
+  "validation_warnings": [],
   "dropped_missing_end_dates": [],
-  "calendar_fills": [
-    {"title": "BODEN — Sophie Yukiko & ZOE", "section": "top_picks", "official_url": "https://www.indexberlin.com/events/list/46683/boden"},
-    {"title": "The Long Road to The Director's Chair — Vibeke Løkkeberg", "section": "film", "official_url": "https://www.indexberlin.com/events/list/46626/filmvorfuhrung-the-long-road-to-the-director-s-chair-von-vibeke-lokkeberg"},
-    {"title": "all over you — Sheena McGrandles & Eli Cohen", "section": "performing_arts", "official_url": "https://www.indexberlin.com/events/list/46686/all-over-you"}
-  ],
-  "calendar_fill_notes": "Ebensperger exhibition rows not used: the feed attributes every listing to that venue, so venue and descriptions are unreliable. Silent green items in the feed are out of window (Dec 1-15 or Jan 2027). Late Night Editions-Weihnachtsmarkt (market) and Open Studios (series overview) not used. No in-window music found.",
-  "verification_fetches": 7,
-  "notes": "Sakamoto inbox dates ('28 March 2023') and Lapelyte dates ('25 December 2026') were wrong; run dates taken from the SMB pages (Sakamoto 11 Sep 2026 - 20 Jun 2027; Lapelyte 1 May 2026 - 10 Jan 2027, performance sessions 14:00-17:00 Tue/Thu/Fri/Sat). Ground Zero has two showings (13:00, 17:00) per DOCK 11 page; inbox listed only 17:00. Gorki 'Unspeakable Sittenausstellung' venue taken from INDEX page; description is minimal."
+  "calendar_fills": [],
+  "calendar_fill_notes": "Calendar feeds had no in-window film, performing arts or music items (ICS empty; Index Berlin ICS items all 8-10 Jan 2027; Silent Green items all dated Dec 1-15 or Jan 2027). Ebensperger exhibition rows were attributed to the wrong venue by the feed; two were fetched and used with real venues (Crone, PSM). Others (Horizontal Fold, Worlds in Repair, Unspeakable Sittenausstellung) not used: venue cap/unreliable venue, and Worlds in Repair/Sittenausstellung already listed in earlier weeks. Advance items (8-10 Jan 2027) not fetched; titles unclear.",
+  "verification_fetches": 4,
+  "notes": "Inbox dates for Calle ('15 November 2026') and Gupta ('15 November 2027') were wrong; taken from SMB pages (Calle 13 Nov 2026 - 4 Apr 2027; Gupta 27 Mar 2026 - 3 Jan 2027). Calle repeated from 2026-11-10 because the week is otherwise thin. Both ends of 24/12 and SAVVY fundraiser: 23 Dec 2026 (Wednesday)."
 }
