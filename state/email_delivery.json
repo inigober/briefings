@@ -2,14 +2,6 @@
   "started_at": "2026-08-04T00:00:00+00:00",
   "deliveries": [
     {
-      "path": "briefings/news/2026-09-24.md",
-      "type": "news",
-      "date": "2026-09-24",
-      "sent_at": "2026-09-24T04:52:30.960314+00:00",
-      "resend_id": "01a0d1c2-0e31-707e-8aa2-1cbeb7188549",
-      "subject": "📰 News Briefing — 24 September 2026"
-    },
-    {
       "path": "briefings/berlin-restaurants/2026-09-24.md",
       "type": "berlin-restaurants",
       "date": "2026-09-24",
@@ -1024,6 +1016,14 @@
       "sent_at": "2026-12-22T08:36:55.182459+00:00",
       "resend_id": "01a29ce5-7cf1-77ee-97a4-6923b0bbf649",
       "subject": "🎭 Berlin Culture Briefing — Week of December 23–29, 2026"
+    },
+    {
+      "path": "briefings/news/2026-12-23.md",
+      "type": "news",
+      "date": "2026-12-23",
+      "sent_at": "2026-12-23T05:35:21.846114+00:00",
+      "resend_id": "01a2a165-a0c9-7290-8beb-72b671412d74",
+      "subject": "📰 News Briefing — 23 December 2026"
     }
   ]
 }
