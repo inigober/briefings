@@ -1,26 +1,25 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-22",
-  "briefing_date": "2026-12-22",
-  "inbox_date": "2026-12-22",
+  "date": "2026-12-23",
+  "briefing_date": "2026-12-23",
+  "inbox_date": "2026-12-23",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-22.md",
-  "inbox_path": "inbox/news/2026-12-22-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-23.md",
+  "inbox_path": "inbox/news/2026-12-23-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "El PP presidirá... / pacto de sillones (eldiario.es)", "section": "spain", "reason": "same PP-Vox chamber-posts theme as La Vanguardia item; one per section"},
-    {"headline": "La ONU elige a la guyanesa Catherine Pollard como líder interina", "section": "spain", "reason": "geographic fit: UN story, not Spain-focused; parked in Other Headlines"},
-    {"headline": "Spanish pardon opinion pieces (La Vanguardia, EL PAÍS)", "section": "spain", "reason": "indulto covered 2026-12-20; opinion, no new material development"},
-    {"headline": "Lotería de Navidad podcast / miniseries / Pelicot features", "section": "spain", "reason": "same lottery theme or no news beat"},
-    {"headline": "Morning Briefing Podcast: Brüssel streitet, Peking plant", "section": "germany", "reason": "duplicate of the Morning Briefing article"},
-    {"headline": "Börse am 22. Dezember", "section": "germany", "reason": "market wrap; low novelty"},
-    {"headline": "Geld genug: Das Altersvorsorgedepot ist da", "section": "germany", "reason": "Altersvorsorgedepot covered 2026-12-18; podcast explainer"},
-    {"headline": "Hängepartie um Amt: Krise der UN?", "section": "germany", "reason": "geographic fit: UN story belongs in World/Other Headlines"},
-    {"headline": "Beamtenbesoldung, Nachzahlung und Ende der Hauptstadtzulage", "section": "berlin", "reason": "covered 2026-12-21; no new development"},
-    {"headline": "Almost Every Second Drug Sample in Berlin is Contaminated", "section": "berlin", "reason": "covered 2026-12-20"},
-    {"headline": "Großbrand in Neustadt (Dosse)", "section": "berlin", "reason": "Brandenburg location, off-area"},
-    {"headline": "Anthropic expects self-improving AI to arrive by next summer", "section": "world", "reason": "kept for Other Headlines; no primer-worthy detail in inbox summary"}
+    {"headline": "Cayetana Álvarez de Toledo profiles / PP-Vox Congress items (eldiario.es, EL PAÍS)", "section": "spain", "reason": "same PP-Vox Congress theme; merged into one Vox-delay story"},
+    {"headline": "Storm Diane batters Spain with 20-metre waves", "section": "world", "reason": "already in 2026-12-22 Other Headlines"},
+    {"headline": "Muere Clint Eastwood (EL PAÍS)", "section": "spain", "reason": "geographic fit: Hollywood obituary; parked in Other Headlines"},
+    {"headline": "Eastwood obituaries / Schwarzenegger tribute / Laschet jackets (Tagesspiegel)", "section": "germany", "reason": "celebrity, not Germany-relevant; Eastwood parked in Other Headlines"},
+    {"headline": "Morning Briefing Podcast: Robotik-Start-Ups", "section": "germany", "reason": "duplicate of the Morning Briefing article"},
+    {"headline": "Trump trifft Eisenkot (Handelsblatt)", "section": "germany", "reason": "geographic fit: belongs in World; parked in Other Headlines"},
+    {"headline": "Nikkei und Topix: Asiatische Börsen", "section": "germany", "reason": "geographic fit and chip-export theme covered 2026-12-22; parked in Other Headlines"},
+    {"headline": "Cyberangriff auf Berlin: Betroffene warten auf Informationen", "section": "berlin", "reason": "covered 2026-12-21; no new development"},
+    {"headline": "Totenkopfaffe / Radfahrer / Sporthalle / Silvester ohne Böllerei / Zander", "section": "berlin", "reason": "low-significance local filler"},
+    {"headline": "Wegner: Problem mit dem Begriff Brandmauer", "section": "germany", "reason": "Berlin CDU firewall debate covered 2026-12-11; kept anyway under publisher_pool_thin for Germany (soft novelty concern)"},
+    {"headline": "Germany pool", "section": "germany", "reason": "publisher_pool_thin: only Handelsblatt and Tagesspiegel eligible, few Germany-relevant items"}
   ],
-  "notes": "Fresh inbox dated 2026-12-22 (backup cron run). Publishers: Spain eldiario.es + La Vanguardia + EL PAÍS; Germany Handelsblatt + Tagesspiegel x2; Berlin rbb24 + Tagesspiegel x2; World The Guardian x2 + FT. World regions: Latin America, North America, East Asia. Selected Reads: Foreign Policy, FT, NYT, Economist. Germany pool was thin (two China-competition items from different angles). Dedup index entries older than 14 days were not trimmed this run (no shell available for the bulk delete). No 💡 annotations used."
+  "notes": "Backup cron run; inbox dated 2026-12-23. Publishers: Spain EL PAÍS x2 + eldiario.es; Germany Handelsblatt x2 + Tagesspiegel; Berlin rbb24 x2 + Tagesspiegel; World Guardian + FT + Handelsblatt. World regions: North America, East Asia, South Asia. Selected Reads: Foreign Policy, FT, Nikkei Asia, Guardian. No 💡 annotations. Dedup entries older than 14 days (before 2026-12-09) were not trimmed this run (no shell available for bulk delete)."
 }

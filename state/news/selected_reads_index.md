@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-23
+
+- [China’s Year on Edge](https://foreignpolicy.com/2026/12/22/china-year-review-2026-ccp-military-purge-huang-nvidia-ai-trump-economy/) — Foreign Policy
+- [McKinsey curbs ‘mindless’ AI spending by consultants as costs soar](https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1) — Financial Times
+- [LG, SK vie to lead South Korea's sovereign AI effort](https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-sovereign-ai-effort) — Nikkei Asia
+- [Ethiopian refugees fleeing fighting told to leave school shelters in Kenya](https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting) — The Guardian
+
 ## 2026-12-22
 
 - [Ukraine’s Front Line Now Runs Through Slovakia](https://foreignpolicy.com/2026/12/21/slovakia-election-fico-ukraine-russia/) — Foreign Policy

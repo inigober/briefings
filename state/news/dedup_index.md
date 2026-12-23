@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-23
+
+- **spain-vox-delays-pp-programme-pact-to-january** — EL PAÍS: Vox backs Feijóo's investiture but pushes programme pact to January; Álvarez de Toledo to preside Congress (section: spain)
+- **spain-pp-regions-discipline-public-school-teachers** — eldiario.es: Galicia, Valencia, Madrid neutrality rules lead to files and self-censorship (section: spain)
+- **spain-new-congress-vs-population-350-seats** — EL PAÍS: new Congress compared with Spanish population (section: spain)
+- **germany-humanoid-robotics-agile-neura-2027** — Handelsblatt: Agile Robots, Neura Robotics order books full, 2027 must reach factories (section: germany)
+- **germany-church-to-housing-conversion** — Handelsblatt: converting churches into homes is complicated (section: germany)
+- **germany-wegner-problem-with-brandmauer-term** — Tagesspiegel/dpa: Wegner rejects CDU–AfD cooperation, dislikes the term Brandmauer (section: germany)
+- **berlin-house-of-jazz-funds-lapse** — rbb24: planned House of Jazz close to dead as federal funds lapse (section: berlin)
+- **berlin-charite-spranger-warns-linke-funding-pledges** — Tagesspiegel: Charité chief warns of decline, asks Linke to keep pledges (section: berlin)
+- **berlin-moabit-cash-van-robbery** — rbb24: armed robbery of cash van in Moabit (section: berlin)
+- **world-us-somali-refugees-leave-by-15-feb** — The Guardian: DHS orders Somali refugees to self-deport or face removal (section: world)
+- **world-bank-of-korea-relocation-out-of-seoul** — Financial Times: government confirms Bank of Korea move, staff vow all-out war (section: world)
+- **world-pakistan-airstrike-afghanistan** — Handelsblatt: Pakistan air strike in Afghanistan, several dead (section: world)
+
 ## 2026-12-22
 
 - **spain-diputacion-permanente-five-decree-laws-final-social-measures** — eldiario.es: Congress standing committee votes Tuesday on five decree-laws (bereavement leave, bank tax, transport aid, 2027 pensions) (section: spain)
