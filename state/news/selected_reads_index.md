@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-24
+
+- [Wall Street buybacks hit record $1.2tn despite AI spending boom](https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5) — Financial Times
+- [How grassroots workers are taking back AI power](https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds) — Rest of World
+- [Auditors Got a Peek Inside Anthropic. They Came Away Spooked.](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/?utm_source=feed) — The Atlantic
+- [HD Hyundai targets 30 ships a year in $100mn Vietnamese expansion](https://asia.nikkei.com/spotlight/supply-chain/hd-hyundai-targets-30-ships-a-year-in-100mn-vietnamese-expansion) — Nikkei Asia
+
 ## 2026-12-23
 
 - [China’s Year on Edge](https://foreignpolicy.com/2026/12/22/china-year-review-2026-ccp-military-purge-huang-nvidia-ai-trump-economy/) — Foreign Policy
@@ -38,13 +45,6 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 - [France passes 2027 budget, but specter of financial crisis remains](https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
 - [The Profound Unlikability of Tech Leaders](https://www.theatlantic.com/technology/2026/12/ai-leaders-need-a-spokesperson/689833/?utm_source=feed) — The Atlantic
 - [Santa Claude is coming to town. No more checking it twice](https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1) — Financial Times
-
-## 2026-12-18
-
-- [Why the world should hope for a ‘Goldilocks’ AI scare](https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1) — Financial Times
-- [Is The AI Takeover Just Six Months Away?](https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?utm_source=feed) — The Atlantic
-- [Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws](https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws) — The Guardian
-- [2027: The year ahead in 45 minutes](https://www.politico.eu/podcast/westminster-insider/2027-the-year-ahead-in-45-minutes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
 
 ## Blocked until 5+ briefings have passed
 
