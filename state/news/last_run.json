@@ -1,25 +1,25 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-24",
-  "briefing_date": "2026-12-24",
-  "inbox_date": "2026-12-24",
+  "date": "2026-12-25",
+  "briefing_date": "2026-12-25",
+  "inbox_date": "2026-12-25",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-24.md",
-  "inbox_path": "inbox/news/2026-12-24-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-25.md",
+  "inbox_path": "inbox/news/2026-12-25-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "PP y Vox abren su primer frente en el Congreso: lenguas cooficiales (EL PAÍS) / Álvarez de Toledo cesa al letrado mayor (eldiario.es) / Un nuevo viejo Congreso", "section": "spain", "reason": "same Congress-reform theme; merged into one story"},
-    {"headline": "Pedro Rollán profile / Cuando Feijóo criticaba a Álvarez de Toledo / ¿Entrar o no entrar en el Gobierno con el PP?", "section": "spain", "reason": "profile, video and opinion pieces; PP–Vox theme already used"},
-    {"headline": "La Policía sospecha que un empresario financió a Alvise", "section": "spain", "reason": "publisher cap (third eldiario.es item); parked in Other Headlines"},
-    {"headline": "Außenhandel: China bestätigt Verlängerung der Zollpause mit den USA", "section": "germany", "reason": "geographic fit: US–China trade belongs in World"},
-    {"headline": "Smart-TV, Existenzangst, Athener Riviera, Ist das Leben nicht schön, Supermond, Kosmos-Zufall", "section": "germany", "reason": "consumer tips, lifestyle, non-Germany or filler"},
-    {"headline": "Wie unabhängig ist Sachsen-Anhalts Superminister Peter Kurth wirklich?", "section": "germany", "reason": "network profile; Saxony-Anhalt AfD coverage heavy this month; lower novelty"},
-    {"headline": "Feuer am Wittenbergplatz / Totenkopfaffe / Betrunkener greift Flugbegleiter an / Eheschließungen im Winter / Weihnachtsmärkte nach dem Fest", "section": "berlin", "reason": "low-significance local filler; Wittenbergplatz fire and Gefährder release parked in Other Headlines"},
-    {"headline": "Silvester: Nur drei Böllerverbotszonen (rbb24)", "section": "berlin", "reason": "duplicate of the Tagesspiegel firework-zone story"},
-    {"headline": "Sport items (Eisbären, Berlin Volleys, Union Weihnachtssingen)", "section": "berlin", "reason": "sport rule 6"},
-    {"headline": "Six people arrested in Panama / HD Hyundai Vietnam / Tokyo's dying nightlife", "section": "world", "reason": "lower priority than selected stories; Panama and Tokyo parked in Other Headlines, Hyundai used as Selected Read"},
-    {"headline": "Germany pool", "section": "germany", "reason": "publisher_pool_thin: only Handelsblatt and Tagesspiegel eligible, few Germany-relevant items"}
+    {"headline": "Felipe VI speech coverage (full text, eight keys, opinion, Zarzuela staging)", "section": "spain", "reason": "same King-address theme; kept one EL PAÍS story"},
+    {"headline": "Vox reduce en Aragón el programa de infancia migrante", "section": "spain", "reason": "third eldiario.es item and second Vox theme; publisher cap"},
+    {"headline": "Christmas lifestyle pieces (300-euro experiment, Bingo Cuñao)", "section": "spain", "reason": "lifestyle filler"},
+    {"headline": "Technologiekonflikt: China droht den USA im Chipstreit (Tagesspiegel copy)", "section": "germany", "reason": "geographic fit: US–China belongs in World"},
+    {"headline": "Raumfahrt: China Mondlandefähre", "section": "germany", "reason": "non-Germany; parked in Other Headlines"},
+    {"headline": "Sekundenschlaf, Audi Q8 e-tron, Silvesterregeln, Wintermärkte", "section": "germany", "reason": "consumer/lifestyle filler"},
+    {"headline": "Christmas Sing-Along at FC Union / Berliner Arche meal / Südkreuz luggage / emergency numbers", "section": "berlin", "reason": "sport rule 6 or low-significance local filler"},
+    {"headline": "Little Berlin Mödlareuth / Babylon Berlin Kutscher", "section": "berlin", "reason": "geographic fit: not inside Berlin city governance"},
+    {"headline": "Singapore bus driver shot / Panama arrests", "section": "world", "reason": "one-off crime; Singapore parked in Other Headlines, Panama covered 24 Dec"},
+    {"headline": "Democrats oppose US military action in Cuba", "section": "world", "reason": "Cuba covered 22 Dec; no material trigger; parked in Other Headlines"},
+    {"headline": "Germany pool", "section": "germany", "reason": "publisher_pool_thin: only Handelsblatt and Tagesspiegel eligible"}
   ],
-  "notes": "Backup cron run; inbox dated 2026-12-24. Publishers: Spain eldiario.es x2 + EL PAÍS; Germany Handelsblatt x2 + Tagesspiegel; Berlin rbb24 + Tagesspiegel x2; World Handelsblatt + Guardian + NYT. World regions: East Asia/North America, Latin America. Selected Reads: FT, Rest of World, The Atlantic, Nikkei Asia. No 💡 annotations. Dedup entries older than 14 days (before 2026-12-10) trimmed. Thin Christmas Eve inbox."
+  "notes": "Backup cron run; inbox dated 2026-12-25. Publishers: Spain EL PAÍS + eldiario.es x2; Germany Handelsblatt + Tagesspiegel x2; Berlin rbb24 x2 + Tagesspiegel; World Handelsblatt + Bloomberg + Guardian. World regions: East Asia/North America, Latin America, Africa. Selected Reads: FT, Foreign Policy, Nikkei Asia, Bloomberg. No 💡 annotations. Dedup entries older than 14 days (before 2026-12-11) trimmed. Thin Christmas Day inbox."
 }

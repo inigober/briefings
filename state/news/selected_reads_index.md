@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-25
+
+- [KPMG global bosses approve bailout of scandal-hit Australia business](https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1) — Financial Times
+- [In 2026, Israel’s Ties With the United States Peaked—and Plummeted](https://foreignpolicy.com/2026/12/24/israel-netanyahu-trump-united-states-gaza-war/) — Foreign Policy
+- [Japan's ANA seeks domestic flight profit boost with regional airline buyout](https://asia.nikkei.com/editor-s-picks/interview/japan-s-ana-seeks-domestic-flight-profit-boost-with-regional-airline-buyout) — Nikkei Asia
+- [China Pledges Faster Fiscal Spending in 2027 to Bolster Economy](https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy) — Bloomberg
+
 ## 2026-12-24
 
 - [Wall Street buybacks hit record $1.2tn despite AI spending boom](https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5) — Financial Times
@@ -31,20 +38,6 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 - [What the Restrainers Miss](https://foreignpolicy.com/2026/12/21/restrainers-miss-asia-united-states/) — Foreign Policy
 - [Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants](https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research) — The Guardian
 - [Japan state-funded body seeks civil rehabilitation of biotech firm Chitose](https://asia.nikkei.com/business/biotechnology/japan-state-funded-body-seeks-civil-rehabilitation-of-biotech-firm-chitose2) — Nikkei Asia
-
-## 2026-12-20
-
-- [A rare chance to rescue Haiti from rule by gangsters](https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters) — The Economist
-- [LG pivots to physical AI as Chinese rivals surge in appliances](https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances) — Nikkei Asia
-- [Year in a word: P(doom)](https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1) — Financial Times
-- [Rio beaches’ zero-tolerance operation ’targeting Black and poor people’](https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people) — The Guardian
-
-## 2026-12-19
-
-- [Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis](https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis) — Nikkei Asia
-- [France passes 2027 budget, but specter of financial crisis remains](https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) — Politico Europe
-- [The Profound Unlikability of Tech Leaders](https://www.theatlantic.com/technology/2026/12/ai-leaders-need-a-spokesperson/689833/?utm_source=feed) — The Atlantic
-- [Santa Claude is coming to town. No more checking it twice](https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1) — Financial Times
 
 ## Blocked until 5+ briefings have passed
 

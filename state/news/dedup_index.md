@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-25
+
+- **spain-king-christmas-address-unity-migration-debate** — EL PAÍS: Felipe VI Christmas speech urges overcoming division, migration debate with calm (section: spain)
+- **spain-issep-marechal-vox-deputies** — eldiario.es: ISSEP Madrid school celebrates ~20 Vox lawmakers as teachers, alumni or speakers (section: spain)
+- **spain-mazon-institutional-advertising-18m-dana-media** — eldiario.es: Mazón raised Valencian ad spending to €18m, favoured friendly outlets (section: spain)
+- **germany-reiche-reform-expectations-coalition** — Handelsblatt/dpa: Economy Minister Reiche says reform expectations have risen (section: germany)
+- **germany-hospital-fires-80-injured-200** — Tagesspiegel/dpa: more than 80 hospital fires in 2026, almost 200 injured (section: germany)
+- **germany-ai-chatbots-cave-to-pushback-emergencies** — Tagesspiegel/dpa: language models change answers under pushback, even in emergencies (section: germany)
+- **berlin-shared-housing-pilot-refugees-homeless** — rbb24: pilot places refugees and homeless people in shared accommodation (section: berlin)
+- **berlin-eralp-office-occupied-rigaer-94** — rbb24: activists occupy Linke leader Eralp's constituency office over Rigaer 94 (section: berlin)
+- **berlin-abgeordnetenhaus-ordnungsrufe-high** — Tagesspiegel/dpa: reprimands in Berlin parliament remain high (section: berlin)
+- **world-china-chip-countermeasures-threat** — Handelsblatt: China threatens countermeasures over new US AI-chip limits (section: world)
+- **world-mexico-cfe-46-renewable-projects** — Bloomberg: CFE approves 46 renewable projects (section: world)
+- **world-botswana-kalahari-craton-rifting** — The Guardian: ancient Kalahari craton cracking open after 2017 quake (section: world)
+
 ## 2026-12-24
 
 - **spain-pp-vox-congress-reform-co-official-languages** — eldiario.es: Álvarez de Toledo dismisses chief clerk, PP–Vox promise deep Congress reform, funding cuts for small groups, co-official languages in sights (section: spain)
@@ -214,18 +229,3 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 - **world-eisenkot-coalition-deal-ultra-orthodox-vote** — Handelsblatt: Eisenkot seals coalition deal with ultra-Orthodox ahead of government vote (section: world)
 - **world-us-shutdown-looms-saturday-stopgap-expires** — Tagesspiegel/dpa: US stopgap budget expires Saturday, shutdown risk (section: world)
 - **world-sudan-starvation-weapon-cir-report-mcneill** — The Guardian: UK minister condemns starvation as weapon in Sudan after CIR report (section: world)
-
-## 2026-12-10
-
-- **spain-pp-clash-caretaker-government-handover-cni** — eldiario.es: Feijóo demands full handover briefings incl. confidential CNI files before designation (section: spain)
-- **spain-abascal-paris-rome-madrid-ultra-axis** — EL PAÍS: Abascal wants Feijóo's government in a Le Pen–Meloni–Vox axis against the EU (section: spain)
-- **spain-vox-pensions-chollo-retiring-spain** — eldiario.es: Buxadé shares La Gaceta piece on the "bargain" of retiring in Spain (section: spain)
-- **germany-fruehrente-dgb-vs-employers** — Tagesspiegel: DGB's Körzell and employer chief Kampeter on early retirement (section: germany)
-- **germany-ai-chatbot-personal-data-advertising-ruling** — Handelsblatt/dpa: ruling on using personal chat data for advertising (section: germany)
-- **germany-bsw-breaks-cordon-sanitaire-saxony-anhalt** — EL PAÍS: BSW crucial in opening power to AfD in Saxony-Anhalt (section: germany)
-- **berlin-schulamt-fake-address-primary-school-registration** — Tagesspiegel: district offices probe families faking addresses for primary-school places (section: berlin)
-- **berlin-aykal-green-mayor-steglitz-zehlendorf** — rbb24: Urban Aykal elected Green mayor of Steglitz-Zehlendorf (section: berlin)
-- **berlin-first-queer-homeless-overnight-shelter-kreuzberg** — The Berliner: first overnight shelter for queer homeless people opens (section: berlin)
-- **world-fed-raises-rates-broadcom-asia-stocks** — Handelsblatt: Fed raises rates as expected, Broadcom outlook lifts Asian markets (section: world)
-- **world-colombia-president-helicopter-drone-attack-pasto** — The Guardian: De la Espriella says helicopter targeted in drone attack, one dead (section: world)
-- **world-apollo-rowan-nvidia-ai-investment-boom-risk** — Financial Times: Apollo's Rowan warns Nvidia turmoil could undermine AI boom (section: world)
