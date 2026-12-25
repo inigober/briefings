@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-24",
+  "fetched_at": "2026-12-25T10:01:46.594365+00:00",
+  "source": "wordpress",
+  "item_format": "restaurant",
+  "items": [
+    {
+      "id": "wp-opening-b0a9d78daa",
+      "headline": "Berlin’s Top Restaurant Openings in 2026",
+      "summary": "Here are our top 10 favourite food places to grace our hearts and stomachs this year.",
+      "publisher": "The Berliner",
+      "url": "https://www.the-berliner.com/berlin/berlins-top-restaurant-openings-in-2026/",
+      "published_at": "2026-12-24",
+      "ingestion_source": "wordpress"
+    }
+  ],
+  "feed_counts": [
+    "The Berliner: 1 kept of 29 checked",
+    "Exberliner: 1 kept of 29 checked"
+  ],
+  "errors": [
+    "tip Berlin: 403 Client Error: Forbidden for url: https://www.tip-berlin.de/wp-json/wp/v2/posts?per_page=40&_fields=id%2Clink%2Ctitle%2Cexcerpt%2Cdate%2Cdate_gmt"
+  ]
+}

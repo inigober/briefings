@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-24",
+  "cap_usd": 2.0,
+  "spent_usd": 0.32991,
+  "estimated": true,
+  "cap_exceeded": false,
+  "calls": [
+    {
+      "section": "combined",
+      "model": "gpt-6.1-sol",
+      "input_tokens": 80480,
+      "cached_tokens": 0,
+      "output_tokens": 7895,
+      "web_search_calls": 9,
+      "cost_usd": 0.32991,
+      "at": "2026-12-25T10:04:15.511643+00:00"
+    }
+  ],
+  "last_run_at": "2026-12-25T10:04:15.511675+00:00"
+}

@@ -1,0 +1,784 @@
+{
+  "briefing_type": "berlin-restaurants",
+  "date": "2026-12-24",
+  "fetched_at": "2026-12-25T10:04:15.511761+00:00",
+  "model": "gpt-6.1-sol",
+  "fetch_mode": "combined",
+  "items": [
+    {
+      "id": "shanius-house-of-noodles",
+      "topic_ids": [
+        "regional_chinese"
+      ],
+      "name": "Shaniu’s House of Noodles",
+      "neighborhood": "Wilmersdorf",
+      "address": "Pariser Straße 58, 10719 Berlin",
+      "cuisine": "Chinese noodle specialist; Shanghainese cooking and northern-style noodle dishes",
+      "price_tier": "€",
+      "value_label": "good value",
+      "fine_dining": false,
+      "strengths": [
+        "Comforting zhajiang noodles",
+        "Affordable beef noodle soups",
+        "Established neighborhood kitchen rather than an opening-driven recommendation"
+      ],
+      "weaknesses": [
+        "Broader menu includes Korean touches, so not a narrowly regional specialist",
+        "Published prices still require confirmation"
+      ],
+      "comparative_context": "A quieter, cheaper counterpoint to Berlin’s heavily promoted biang-biang restaurants.",
+      "critical_assessment": "Strong reader fit for dependable everyday noodles. Food Stories singles out the homestyle zhajiang noodles; Top10’s 2026 listing reports most noodle soups around €10. ([berlinfoodstories.com](https://www.berlinfoodstories.com/editorials/entering-the-noodle-zone))",
+      "source_urls": [
+        "https://www.berlinfoodstories.com/editorials/entering-the-noodle-zone",
+        "https://www.top10berlin.de/en/cat/eating-257/soup-bars-and-soup-shops/shanius-house-of-noodles"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Shaniu’s House of Noodles",
+      "google_maps_address": "Pariser Str. 58, 10719 Berlin-Bezirk Charlottenburg-Wilmersdorf",
+      "google_maps_url": "https://maps.google.com/?cid=2072006413172091597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJuzuUDfdQqEcRzSp01do-wRw",
+      "google_maps_rating": 4.5,
+      "google_maps_review_count": 2309,
+      "google_maps_hours_compact": "Daily 12:00–22:00",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "mr-noodle-chen-wedding",
+      "topic_ids": [
+        "regional_chinese"
+      ],
+      "name": "Mr. Noodle Chen",
+      "neighborhood": "Wedding",
+      "address": "Willdenowstraße 12, 13353 Berlin",
+      "cuisine": "Northwestern Chinese; Lanzhou-style hand-pulled noodles",
+      "price_tier": "€€",
+      "value_label": null,
+      "fine_dining": false,
+      "strengths": [
+        "Noodle width can be specified",
+        "Beef noodles and pickled-mustard-green variation",
+        "Complimentary noodle refills reported"
+      ],
+      "weaknesses": [
+        "Queues documented in opening coverage",
+        "International chain rather than an independent regional kitchen"
+      ],
+      "comparative_context": "A useful northern-Chinese complement to the reader’s existing Sichuan favorites.",
+      "critical_assessment": "The case rests on elastic noodle texture and specific beef preparations, not simply the spectacle of hand-pulling. Both Falstaff’s 2026 assessment and The Berliner provide dish-level support. ([falstaff.com](https://www.falstaff.com/en/streetfood/mr-noodle-chen))",
+      "source_urls": [
+        "https://www.falstaff.com/en/streetfood/mr-noodle-chen",
+        "https://www.the-berliner.com/food/berlin-best-hand-made-chinese-noodles/",
+        "https://www.the-berliner.com/food/best-new-restaurants-where-to-eat-in-berlin-in-march-2025/"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Mr. Noodle Chen",
+      "google_maps_address": "Willdenowstraße 12, 13353 Berlin",
+      "google_maps_url": "https://maps.google.com/?cid=1077236137200459133&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJeZMhTQBRqEcRfR0MMY8c8w4",
+      "google_maps_rating": 4.8,
+      "google_maps_review_count": 1363,
+      "google_maps_hours_compact": "Mon–Thu 11:30–14:00 & 17:00–21:00; Fri–Sun 11:30–14:00 & 17:00–21:30",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "you-mi",
+      "topic_ids": [
+        "regional_chinese"
+      ],
+      "name": "You Mi — formerly Deli House",
+      "neighborhood": "Schöneberg / City West",
+      "address": "Eislebener Straße 1, 10789 Berlin",
+      "cuisine": "Chinese; Sichuan-leaning dishes, cold starters and noodles",
+      "price_tier": "€€",
+      "value_label": null,
+      "fine_dining": false,
+      "strengths": [
+        "Tofu-skin and bamboo salads",
+        "Garlic shoots with Chinese sausage",
+        "Yuxiang aubergine and chili beef"
+      ],
+      "weaknesses": [
+        "Large menu requires selective ordering",
+        "Older Deli House reviews should not be treated as independent confirmation of every current dish"
+      ],
+      "comparative_context": "More useful for a shared meal of starters and mains than another single-bowl noodle recommendation.",
+      "critical_assessment": "Prioritize cold dishes and the named Sichuan-leaning preparations. Food Stories explicitly connects You Mi with the former Deli House, resolving an important venue-name matching issue. ([berlinfoodstories.com](https://www.berlinfoodstories.com/map/deli-house))",
+      "source_urls": [
+        "https://www.berlinfoodstories.com/map/deli-house"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Deli House",
+      "google_maps_address": "Eislebener Str. 1, 10789 Berlin-Bezirk Charlottenburg-Wilmersdorf",
+      "google_maps_url": "https://maps.google.com/?cid=9438212413269719958&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJXyYwO1ZQqEcRlrufHy9E-4I",
+      "google_maps_rating": 4.3,
+      "google_maps_review_count": 691,
+      "google_maps_hours_compact": null,
+      "exists_in_berlin": true,
+      "permanently_closed": true,
+      "temporarily_closed": false,
+      "maps_api_verified": false,
+      "verification_notes": "Places API: permanently closed; Places API lookup for 'You Mi — formerly Deli House Eislebener Straße 1, 10789 Berlin Berlin Germany' did not pass verification",
+      "verified": false
+    },
+    {
+      "id": "papaya-mum",
+      "topic_ids": [
+        "southeast_asian"
+      ],
+      "name": "Papaya Mum",
+      "neighborhood": "Charlottenburg — Kantstraße",
+      "address": "Kantstraße 122, 10625 Berlin",
+      "cuisine": "Thai; breakfast dishes, fermented sausages, grills and rice dishes",
+      "price_tier": "€€",
+      "value_label": null,
+      "fine_dining": false,
+      "strengths": [
+        "Housemade fermented sausages",
+        "Shrimp-paste fried rice",
+        "Grilled chicken and fish with specialist dipping sauces"
+      ],
+      "weaknesses": [
+        "Limited longitudinal evidence in the retrieved coverage",
+        "Adjacent Papaya branding and shared address require careful Places matching"
+      ],
+      "comparative_context": "Potential discovery pick for someone who already enjoys Larb Koi and Khao Taan.",
+      "critical_assessment": "The attraction is fermentation, condiment work and Thai breakfast cooking rather than a generic curry menu. December 2026 Food Stories coverage supplies unusually specific culinary evidence, but consistency remains less established. ([berlinfoodstories.com](https://www.berlinfoodstories.com/map/papaya-mum))",
+      "source_urls": [
+        "https://www.berlinfoodstories.com/map/papaya-mum"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Papaya Kantstraße",
+      "google_maps_address": "Kantstraße 122, 10625 Berlin-Bezirk Charlottenburg-Wilmersdorf",
+      "google_maps_url": "https://maps.google.com/?cid=15424834162655154313&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJ87nI3-BQqEcRidBeWPIEENY",
+      "google_maps_rating": 4.4,
+      "google_maps_review_count": 1665,
+      "google_maps_hours_compact": "Daily 12:00–22:00",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "hanuman-thai-curry-house",
+      "topic_ids": [
+        "southeast_asian"
+      ],
+      "name": "Hanuman Thai Curry House",
+      "neighborhood": "Kreuzberg",
+      "address": "Skalitzer Straße 96, 10997 Berlin",
+      "cuisine": "Thai curry specialist",
+      "price_tier": "€€",
+      "value_label": null,
+      "fine_dining": false,
+      "strengths": [
+        "Fragrant jungle curry with Thai aubergines",
+        "Miang kam with layered herbal, sour and sweet flavors",
+        "Charred-cabbage vegan curry"
+      ],
+      "weaknesses": [
+        "Reviewed lamb massaman leaned too sweet",
+        "Narrow curry-led concept offers less variety for noodle-focused diners"
+      ],
+      "comparative_context": "A more tightly focused curry proposition than a broad Thai neighborhood menu.",
+      "critical_assessment": "One of the stronger technique-led matches: the review distinguishes individual curry profiles and identifies a genuine imbalance rather than offering blanket praise. Favor jungle curry and miang kam initially. ([berlinfoodstories.com](https://www.berlinfoodstories.com/reviews/berlin-s-new-temple-of-thai-curries))",
+      "source_urls": [
+        "https://www.berlinfoodstories.com/reviews/berlin-s-new-temple-of-thai-curries"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Hanuman Thai Curry House",
+      "google_maps_address": "Skalitzer Str. 96, 10997 Berlin",
+      "google_maps_url": "https://maps.google.com/?cid=10805004978977801651&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJV1rq5RRPqEcRs4VM8McW85U",
+      "google_maps_rating": 4.6,
+      "google_maps_review_count": 426,
+      "google_maps_hours_compact": "Tue–Fri 12:00–15:30 & 17:00–22:00; Sat–Sun 12:00–22:00; (closed Mon)",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "ma-makan",
+      "topic_ids": [
+        "southeast_asian"
+      ],
+      "name": "Ma-Makan",
+      "neighborhood": "Kreuzberg",
+      "address": "Lausitzer Platz 12, 10997 Berlin",
+      "cuisine": "Malaysian-Singaporean kopitiam cooking",
+      "price_tier": "€€",
+      "value_label": null,
+      "fine_dining": false,
+      "strengths": [
+        "Housemade sambal and curry pastes",
+        "Nasi lemak with contrasting condiments and textures",
+        "Tahu goreng with soy-tamarind-peanut sauce"
+      ],
+      "weaknesses": [
+        "Rotating specials mean laksa cannot be assumed available",
+        "Already a reader favorite, so limited discovery value"
+      ],
+      "comparative_context": "A calibration candidate for regional identity and condiment craft rather than a novel find.",
+      "critical_assessment": "Strong food-specific evidence supports retaining it in the pool. Use the permanent Lausitzer Platz address, not older coverage of its Flughafenstraße residency; the published 2024 price ceiling is too old to repeat as current. ([the-berliner.com](https://www.the-berliner.com/food/berlin-kaylin-eu-ma-makan-southeast-asian-kopitiam-indonesia-malaysia-singamore-brunei-thailand/))",
+      "source_urls": [
+        "https://www.the-berliner.com/food/berlin-kaylin-eu-ma-makan-southeast-asian-kopitiam-indonesia-malaysia-singamore-brunei-thailand/"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Ma-Makan",
+      "google_maps_address": "Lausitzer Pl. 12, 10997 Berlin",
+      "google_maps_url": "https://maps.google.com/?cid=673259701163278563&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJb4RLDPhPqEcR40BskSHmVwk",
+      "google_maps_rating": 4.4,
+      "google_maps_review_count": 566,
+      "google_maps_hours_compact": "Wed–Fri 12:00–16:00 & 17:30–22:00; Sat 11:00–16:00 & 17:30–22:00; Sun 11:00–16:00; (closed Mon–Tue)",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "thung-thai-steglitz",
+      "topic_ids": [
+        "southeast_asian"
+      ],
+      "name": "Thung Thai Restaurant",
+      "neighborhood": "Steglitz",
+      "address": "Düppelstraße 41, 12163 Berlin",
+      "cuisine": "Thai; Isaan salads, laab and whole-fish dishes",
+      "price_tier": "€€",
+      "value_label": "good value",
+      "fine_dining": false,
+      "strengths": [
+        "Four laab variations",
+        "Steamed lime fish and whole fried fish",
+        "Published inexpensive salad and noodle options"
+      ],
+      "weaknesses": [
+        "Broad menu rather than a strict regional specialization",
+        "Retrieved indexed article and opened page differ substantially",
+        "No explicit vegan labeling reported"
+      ],
+      "comparative_context": "Geographic reserve candidate that extends the pool into Steglitz.",
+      "critical_assessment": "Promising on menu specificity and price: indexed December 2026 editorial text lists som tam at €9.90 and chicken pad Thai at €11.90. Lower confidence than the leading Thai picks because the opened page instead displayed an editorial-revision notice. ([top10berlin.de](https://www.top10berlin.de/de/cat/essen-267/thai-restaurants-1924/thung-thai))",
+      "source_urls": [
+        "https://www.top10berlin.de/de/cat/essen-267/thai-restaurants-1924/thung-thai"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Thung Thai Restaurant",
+      "google_maps_address": "Düppelstraße 41, 12163 Berlin",
+      "google_maps_url": "https://maps.google.com/?cid=4942212112010035196&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJZdTw3rNbqEcR_L_9HLtDlkQ",
+      "google_maps_rating": 4.4,
+      "google_maps_review_count": 550,
+      "google_maps_hours_compact": "Daily 12:00–22:00",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "et-dunyasi-ehli-kebap",
+      "topic_ids": [
+        "turkish_middle_eastern_caucasus"
+      ],
+      "name": "Et Dünyasi by Ehli-Kebap",
+      "neighborhood": "Wedding",
+      "address": "Gerichtstraße 46, 13347 Berlin",
+      "cuisine": "Turkish; yaprak döner and ocakbaşı grills",
+      "price_tier": "€€",
+      "value_label": null,
+      "fine_dining": false,
+      "strengths": [
+        "Meat-distributor expertise behind the kitchen",
+        "Thick-cut beef döner incorporating lamb and fat",
+        "Beyti and köfte receive specific praise"
+      ],
+      "weaknesses": [
+        "Food Stories criticizes the heavily toasted sandwich bread",
+        "Service can be hectic and orders require attention"
+      ],
+      "comparative_context": "A meat-first alternative to Adana Grillhaus, especially when ordering a plate rather than a sandwich.",
+      "critical_assessment": "A strong match for the reader’s grill preferences, with unusually actionable criticism: choose döner over rice or as İskender, or explore beyti and köfte. ([berlinfoodstories.com](https://www.berlinfoodstories.com/top-lists/eat-like-a-chef-goldies))",
+      "source_urls": [
+        "https://www.berlinfoodstories.com/top-lists/eat-like-a-chef-goldies"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Et Dünyasi Fleischerei",
+      "google_maps_address": "Residenzstraße 34, 13409 Berlin",
+      "google_maps_url": "https://maps.google.com/?cid=3563538702923663257&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJO0eV8mZTqEcRmQcf45E7dDE",
+      "google_maps_rating": 4.1,
+      "google_maps_review_count": 132,
+      "google_maps_hours_compact": "Mon–Fri 08:00–19:00; Sat 08:00–20:00; (closed Sun)",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "salhino",
+      "topic_ids": [
+        "turkish_middle_eastern_caucasus"
+      ],
+      "name": "Salhino",
+      "neighborhood": "Charlottenburg",
+      "address": "Waitzstraße 1, 10629 Berlin",
+      "cuisine": "Georgian",
+      "price_tier": "€€",
+      "value_label": "good value",
+      "fine_dining": false,
+      "strengths": [
+        "Khinkali praised for texture and balanced seasoning",
+        "Chkmeruli chicken in garlic-milk sauce",
+        "Traditional dishes suited to sharing"
+      ],
+      "weaknesses": [
+        "The highlighted dumplings combine beef and pork, limiting suitability for some groups",
+        "Multiple shared dishes and wine can move spending beyond the basic tier"
+      ],
+      "comparative_context": "A Caucasus candidate with clearer execution evidence than a generic Georgian-menu listing.",
+      "critical_assessment": "Particularly strong on regional identity and technique. Michelin’s 2026 Bib Gourmand article specifically praises the chkmeruli, while its restaurant assessment explains why the apparently simple khinkali succeed. ([guide.michelin.com](https://guide.michelin.com/de/de/article/michelin-guide-ceremony/zehn-neue-bib-gourmands-fur-deutschland---die-michelin-inspektoren-sind-begeistert))",
+      "source_urls": [
+        "https://guide.michelin.com/en/berlin-region/berlin/restaurant/salhino",
+        "https://guide.michelin.com/de/de/article/michelin-guide-ceremony/zehn-neue-bib-gourmands-fur-deutschland---die-michelin-inspektoren-sind-begeistert"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Salhino Restaurant",
+      "google_maps_address": "Waitzstraße 1, 10629 Berlin-Bezirk Charlottenburg-Wilmersdorf",
+      "google_maps_url": "https://maps.google.com/?cid=522893128756490706&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJ3xmvfedQqEcR0vEFu4ewQQc",
+      "google_maps_rating": 4.7,
+      "google_maps_review_count": 1028,
+      "google_maps_hours_compact": "Tue–Thu 18:00–23:30; Fri 18:00–00:00; Sat 14:00–00:00; Sun 02:00–22:30; (closed Mon)",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "adana-grillhaus-skalitzer",
+      "topic_ids": [
+        "turkish_middle_eastern_caucasus"
+      ],
+      "name": "Adana Grillhaus — Skalitzer Straße",
+      "neighborhood": "Kreuzberg",
+      "address": "Skalitzer Straße 105, 10997 Berlin",
+      "cuisine": "Turkish ocakbaşı",
+      "price_tier": "€€",
+      "value_label": null,
+      "fine_dining": false,
+      "strengths": [
+        "Charcoal-grilled lamb chops and ribs",
+        "Adana and beyti kebabs",
+        "Acılı ezme and other meze support a complete grill meal"
+      ],
+      "weaknesses": [
+        "Detailed retrieved review dates to 2013",
+        "Already familiar to the reader",
+        "Current lamb prices need confirmation"
+      ],
+      "comparative_context": "Useful benchmark against which to assess less familiar Turkish grill candidates.",
+      "critical_assessment": "Retain for its documented charcoal technique and specific lamb cuts, not as a new discovery. The editorial evidence is detailed but too old to establish December 2026 consistency by itself. ([berlinfoodstories.com](https://www.berlinfoodstories.com/reviews/turkish-bbq-and-cold-efes))",
+      "source_urls": [
+        "https://www.berlinfoodstories.com/reviews/turkish-bbq-and-cold-efes"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Adana Grillhaus Kreuzberg",
+      "google_maps_address": "Skalitzer Str. 105, 10997 Berlin-Bezirk Friedrichshain-Kreuzberg",
+      "google_maps_url": "https://maps.google.com/?cid=13852046494429029825&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJZ2BjPDJPqEcRwSWjOOVaPMA",
+      "google_maps_rating": 4.8,
+      "google_maps_review_count": 1735,
+      "google_maps_hours_compact": "Mon–Thu 14:00–02:00; Fri–Sat 12:00–03:00; Sun 12:00–02:00",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "la-bolognina",
+      "topic_ids": [
+        "mediterranean_european"
+      ],
+      "name": "La Bolognina",
+      "neighborhood": "Neukölln",
+      "address": "Donaustraße 107, 12043 Berlin",
+      "cuisine": "Italian; fresh pasta and Romagna-style piadine",
+      "price_tier": "€€",
+      "value_label": null,
+      "fine_dining": false,
+      "strengths": [
+        "Housemade pasta rather than a sprawling Italian menu",
+        "Rotating ravioli, tagliatelle, gnocchi and strozzapreti",
+        "Piadine provide a smaller-meal option"
+      ],
+      "weaknesses": [
+        "Changing menu makes a particular pasta filling difficult to promise",
+        "Historical bargain prices in some coverage are unsuitable for current budgeting"
+      ],
+      "comparative_context": "A plausible discovery alongside the reader’s affection for Nini e Pettirosso and Bottega N.6.",
+      "critical_assessment": "The compelling evidence is the pasta-making focus and Romagnol flatbread tradition. Select for that craft, not the owner’s DJ identity or the vinyl soundtrack. ([the-berliner.com](https://www.the-berliner.com/food/more-than-just-pizza-top-italian-restaurants-in-berlin/))",
+      "source_urls": [
+        "https://www.the-berliner.com/food/more-than-just-pizza-top-italian-restaurants-in-berlin/",
+        "https://mitvergnuegen.com/tipps/la-bolognina-ein-kleines-stueck-italien-mitten-in-neukoelln/"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "La Bolognina",
+      "google_maps_address": "Donaustraße 107, 12043 Berlin-Bezirk Neukölln",
+      "google_maps_url": "https://maps.google.com/?cid=9807831381490708821&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJ6eZAJ6VPqEcRVbGuZq1qHIg",
+      "google_maps_rating": 4.4,
+      "google_maps_review_count": 644,
+      "google_maps_hours_compact": "Tue–Sun 17:00–23:00 (closed Mon)",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "jolesch",
+      "topic_ids": [
+        "mediterranean_european"
+      ],
+      "name": "Jolesch",
+      "neighborhood": "Kreuzberg",
+      "address": "Muskauer Straße 1, 10997 Berlin",
+      "cuisine": "Austrian; classics and contemporary interpretations",
+      "price_tier": "€€€",
+      "value_label": null,
+      "fine_dining": false,
+      "strengths": [
+        "Clear Austrian culinary identity",
+        "Established schnitzel reference",
+        "Guide recognition for balancing classics with more ambitious cooking"
+      ],
+      "weaknesses": [
+        "An occasional higher-spend choice rather than an everyday-value pick",
+        "Current retrieved guide description gives little dish-level detail"
+      ],
+      "comparative_context": "Adds Central European cooking without using the single expensive tasting-menu slot.",
+      "critical_assessment": "A sensible Austrian candidate, particularly for a classic-led meal. Falstaff’s retrieved listing is labeled 2027; treat that as its edition name, not evidence of a visit during the briefing week. ([falstaff.com](https://www.falstaff.com/en/restaurants/restaurant-jolesch-berlin))",
+      "source_urls": [
+        "https://www.falstaff.com/en/restaurants/restaurant-jolesch-berlin",
+        "https://www.berlinfoodstories.com/top-lists/eat-like-a-chef-freundschaft"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Restaurant Jolesch",
+      "google_maps_address": "Muskauer Str. 1, 10997 Berlin-Bezirk Friedrichshain-Kreuzberg",
+      "google_maps_url": "https://maps.google.com/?cid=14401300538729835448&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJkUK660tOqEcRuCui4omy28c",
+      "google_maps_rating": 4.3,
+      "google_maps_review_count": 1818,
+      "google_maps_hours_compact": "Daily 17:00–00:00",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "sotto-wedding",
+      "topic_ids": [
+        "mediterranean_european"
+      ],
+      "name": "Sotto",
+      "neighborhood": "Wedding",
+      "address": "Neue Hochstraße 25, 13347 Berlin",
+      "cuisine": "Italian; vegetarian and vegan pizza",
+      "price_tier": "€€",
+      "value_label": null,
+      "fine_dining": false,
+      "strengths": [
+        "Fluffy dough",
+        "Seasonally changing toppings",
+        "Meatless cooking forms the core proposition rather than an afterthought"
+      ],
+      "weaknesses": [
+        "No meat toppings for mixed groups specifically seeking traditional salumi pizzas",
+        "Detailed Falstaff food assessment is from 2023"
+      ],
+      "comparative_context": "A plant-forward European option that broadens the pool beyond pasta and grills.",
+      "critical_assessment": "Worth retaining for dough execution and seasonal topping combinations. Falstaff supplies the food-specific foundation; The Berliner’s September 2026 pizza coverage provides a more recent editorial mention, not proof of unchanged consistency. ([falstaff.com](https://www.falstaff.com/de/restaurants/sotto))",
+      "source_urls": [
+        "https://www.falstaff.com/de/restaurants/sotto",
+        "https://www.the-berliner.com/food/best-pizza-berlin/"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Sotto",
+      "google_maps_address": "Neue Hochstraße 25, 13347 Berlin",
+      "google_maps_url": "https://maps.google.com/?cid=10637049019148843230&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJ6fuh8tVRqEcR3rjItLljnpM",
+      "google_maps_rating": 4.6,
+      "google_maps_review_count": 1138,
+      "google_maps_hours_compact": "Tue–Sun 17:00–22:00 (closed Mon)",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "humbaba-moabit",
+      "topic_ids": [
+        "specialist_neighborhood"
+      ],
+      "name": "Humbaba",
+      "neighborhood": "Moabit",
+      "address": "Turmstraße 85, 10551 Berlin",
+      "cuisine": "Levantine falafel and flatbread sandwiches",
+      "price_tier": "€",
+      "value_label": "good value",
+      "fine_dining": false,
+      "strengths": [
+        "Housemade flatbread for the tannour wrap",
+        "Falafel makali with crisp vegetables",
+        "Housemade sauces"
+      ],
+      "weaknesses": [
+        "Retrieved coverage supports sandwiches more strongly than the wider menu",
+        "Not a candidate for an elaborate sit-down dinner"
+      ],
+      "comparative_context": "A genuinely inexpensive Moabit specialist rather than another destination restaurant.",
+      "critical_assessment": "Especially useful for this audience: the Khaugalli founders specifically recommend the falafel makali for flavor and affordability, while separate editorial coverage identifies the housemade bread. ([the-berliner.com](https://www.the-berliner.com/food/khaugallis-founders-share-their-favourite-berlin-restaurants/))",
+      "source_urls": [
+        "https://www.the-berliner.com/food/khaugallis-founders-share-their-favourite-berlin-restaurants/",
+        "https://www.the-berliner.com/food/best-falafel-berlin/"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Humbaba Falafel",
+      "google_maps_address": "Turmstr. 85, 10551 Berlin",
+      "google_maps_url": "https://maps.google.com/?cid=12810863486234152422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJv5y6igxRqEcR5k0CQ3dUybE",
+      "google_maps_rating": 4.8,
+      "google_maps_review_count": 2001,
+      "google_maps_hours_compact": "Mon–Sat 11:00–00:00; Sun 12:00–00:00",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "oh-la-queca",
+      "topic_ids": [
+        "specialist_neighborhood"
+      ],
+      "name": "Oh La Queca",
+      "neighborhood": "Neukölln",
+      "address": "Reuterstraße 36, Berlin",
+      "cuisine": "Mexican; tortilla-based cooking and chilaquiles",
+      "price_tier": "€€",
+      "value_label": null,
+      "fine_dining": false,
+      "strengths": [
+        "House-fried tortilla chips retain texture under sauce",
+        "Distinct tomatillo-green and smoky-red salsas",
+        "A Mexican specialist beyond tacos"
+      ],
+      "weaknesses": [
+        "Red salsa includes pineapple, a deliberate departure from a strictly traditional version",
+        "Detailed assessment dates to February 2023",
+        "Small dining room"
+      ],
+      "comparative_context": "A useful expansion from the reader’s El Oso preference into another Mexican format.",
+      "critical_assessment": "One of the most technically specific reviews retrieved: tortilla flavor, frying and sauce resistance are all assessed. Strong candidate on culinary fit, but older evidence makes subsequent venue verification particularly important. ([the-berliner.com](https://www.the-berliner.com/food/chilaquiles-for-breakfast-oh-la-queca-traditional-mexican-food-review-berlin/))",
+      "source_urls": [
+        "https://www.the-berliner.com/food/chilaquiles-for-breakfast-oh-la-queca-traditional-mexican-food-review-berlin/"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Oh La Queca",
+      "google_maps_address": "Reuterstraße 36, 12047 Berlin-Bezirk Neukölln",
+      "google_maps_url": "https://maps.google.com/?cid=66790507157591014&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJuZ7ybqdPqEcR5hN_xZxJ7QA",
+      "google_maps_rating": 4.2,
+      "google_maps_review_count": 606,
+      "google_maps_hours_compact": null,
+      "exists_in_berlin": true,
+      "permanently_closed": true,
+      "temporarily_closed": false,
+      "maps_api_verified": false,
+      "verification_notes": "Places API: permanently closed; Places API lookup for 'Oh La Queca Reuterstraße 36, Berlin Berlin Germany' did not pass verification",
+      "verified": false
+    },
+    {
+      "id": "focacciando-boxhagener",
+      "topic_ids": [
+        "specialist_neighborhood"
+      ],
+      "name": "Focacciando — Boxhagener Straße",
+      "neighborhood": "Friedrichshain",
+      "address": "Boxhagener Straße 36, Berlin",
+      "cuisine": "Italian focaccia sandwiches",
+      "price_tier": "€",
+      "value_label": null,
+      "fine_dining": false,
+      "strengths": [
+        "Frequent baking on busy days",
+        "Food-specific praise for soft focaccia",
+        "Pancetta sandwich with Gorgonzola cream, honey and walnuts"
+      ],
+      "weaknesses": [
+        "Retrieved evidence is opening coverage rather than a longitudinal review",
+        "Highlighted filling is rich and sweet, not a restrained classic",
+        "Current sandwich prices unconfirmed"
+      ],
+      "comparative_context": "Lower-confidence lunch reserve that adds Friedrichshain and savory baking to the pool.",
+      "critical_assessment": "There is enough bread-and-filling evidence to pre-fetch, but not enough to rank it above established specialists. The inexpensive tier is provisional pending current menu confirmation. ([the-berliner.com](https://www.the-berliner.com/food/best-new-restaurants-where-to-eat-in-berlin-in-march-2025/))",
+      "source_urls": [
+        "https://www.the-berliner.com/food/best-new-restaurants-where-to-eat-in-berlin-in-march-2025/"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "Focacciando",
+      "google_maps_address": "Boxhagener Str. 36, 10245 Berlin",
+      "google_maps_url": "https://maps.google.com/?cid=9648997892580273986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJZ_qdRExPqEcRQm-98XUg6IU",
+      "google_maps_rating": 4.7,
+      "google_maps_review_count": 313,
+      "google_maps_hours_compact": "Daily 10:00–20:30",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "otto",
+      "topic_ids": [
+        "fine_dining"
+      ],
+      "name": "Otto",
+      "neighborhood": "Prenzlauer Berg",
+      "address": "Oderberger Straße 56, 10435 Berlin",
+      "cuisine": "Modern seasonal European with Nordic influences",
+      "price_tier": "€€€",
+      "value_label": null,
+      "fine_dining": true,
+      "strengths": [
+        "Locally sourced ingredients",
+        "Pared-down seasonal cooking",
+        "Choice of sharing menu or à la carte"
+      ],
+      "weaknesses": [
+        "Limited seating and strong booking demand",
+        "Short wine list emphasizes natural and orange wines",
+        "A fuller meal may exceed the provisional price band"
+      ],
+      "comparative_context": "The casual higher-end alternative to pars, not a formal luxury tasting-menu experience.",
+      "critical_assessment": "Included under the brief’s broader higher-end definition of fine dining. Michelin supports the sourcing-led technical identity; it is the more flexible option for a reader who values cooking over ceremony. ([guide.michelin.com](https://guide.michelin.com/gb/en/berlin-region/berlin/restaurant/otto-1192515?millesime=prioritizedtocompletedata))",
+      "source_urls": [
+        "https://guide.michelin.com/gb/en/berlin-region/berlin/restaurant/otto-1192515?millesime=prioritizedtocompletedata"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "otto",
+      "google_maps_address": "Oderberger Str. 56, 10435 Berlin",
+      "google_maps_url": "https://maps.google.com/?cid=14110376015699172966&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJc28fha5RqEcRZt7w7jkg0sM",
+      "google_maps_rating": 4.6,
+      "google_maps_review_count": 694,
+      "google_maps_hours_compact": "Daily 18:00–23:00",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    },
+    {
+      "id": "pars-restaurant",
+      "topic_ids": [
+        "fine_dining"
+      ],
+      "name": "pars Restaurant",
+      "neighborhood": "Charlottenburg",
+      "address": "Grolmanstraße 53, 10623 Berlin",
+      "cuisine": "Modern seasonal European tasting menu",
+      "price_tier": "€€€€",
+      "value_label": null,
+      "fine_dining": true,
+      "strengths": [
+        "Precise balance of flavors and textures",
+        "Preparations such as smoked eel with beetroot and pike-perch with fermented cabbage",
+        "Owner-made chocolates demonstrate confectionery craft"
+      ],
+      "weaknesses": [
+        "Set-menu commitment and high spending",
+        "Communal-table format may not suit every diner",
+        "No strong value claim established"
+      ],
+      "comparative_context": "The sole €€€€ candidate; competes with Otto for at most one synthesis recommendation.",
+      "critical_assessment": "Although art is part of the restaurant’s identity, the selection is justified by Michelin’s concrete account of fish cookery, fermentation and textural balance—not aesthetics. Reserve for a genuinely warranted splurge. ([guide.michelin.com](https://guide.michelin.com/us/en/berlin-region/berlin/restaurant/pars-restaurant))",
+      "source_urls": [
+        "https://guide.michelin.com/us/en/berlin-region/berlin/restaurant/pars-restaurant"
+      ],
+      "ingestion_source": "openai",
+      "google_maps_name": "pars Restaurant",
+      "google_maps_address": "Grolmanstraße 53-54, 10623 Berlin",
+      "google_maps_url": "https://maps.google.com/?cid=5041964299475747687&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "google_maps_place_id": "ChIJ7VnVhkJRqEcRZwN0INGn-EU",
+      "google_maps_rating": 4.6,
+      "google_maps_review_count": 133,
+      "google_maps_hours_compact": "Wed–Sat 19:00–23:00 (closed Mon–Tue, Sun)",
+      "exists_in_berlin": true,
+      "permanently_closed": false,
+      "temporarily_closed": false,
+      "maps_api_verified": true,
+      "verification_notes": "Places API verified (OPERATIONAL)",
+      "verified": true
+    }
+  ],
+  "gaps": [
+    "Existence, permanent-closure status and Google Places matching remain unverified for every candidate. No Google Maps pages, ratings, URLs or opening hours were collected.",
+    "Christmas-week service, special menus and availability for December 24–27, 2026 are unverified. Inclusion does not mean a restaurant serves during the holiday period.",
+    "Neighborhood coverage remains uneven: no sufficiently supported candidates were established for Tempelhof, Reinickendorf or Tiergarten. Steglitz is represented only by a lower-confidence reserve.",
+    "Southeast Asian coverage is Thai-heavy plus Malaysian-Singaporean; no sufficiently researched Vietnamese, Indonesian, Filipino, Lao or Burmese specialist was established in this pass.",
+    "Chinese coverage favors noodles and Sichuan-leaning dishes; Hunan, Dongbei, Cantonese and hotpot specialists remain gaps.",
+    "Papaya Mum needs branch disambiguation: the source uses Kantstraße 122 and labels the neighborhood Wilmersdorf, while the candidate is grouped here under Charlottenburg/Kantstraße.",
+    "Thung Thai has inconsistent retrieved page versions: detailed December 2026 indexed text versus an opened page showing an editorial-revision notice. Treat it as a reserve.",
+    "Several candidates rely partly on older substantive reviews, especially Adana Grillhaus and Oh La Queca. Recent crawling is not evidence of a recent meal.",
+    "Price tiers are provisional food-budget estimates, not verified December 2026 quotations. Otto can exceed €70 depending on ordering; Focacciando’s under-€15 classification particularly needs confirmation.",
+    "The two fine-dining candidates are alternatives. Select no more than one in synthesis; pars is the only €€€€ entry."
+  ],
+  "section_counts": {
+    "southeast_asian": 4,
+    "regional_chinese": 3,
+    "fine_dining": 2,
+    "turkish_middle_eastern_caucasus": 3,
+    "mediterranean_european": 3,
+    "specialist_neighborhood": 3
+  },
+  "verified_count": 16,
+  "search_notes": "Combined discovery pass for briefing date 2026-12-24, using only permitted-domain food press and editorial guides as candidate evidence. Returned 18 candidates, each with one primary topic: 3 regional Chinese, 4 Southeast Asian, 3 Turkish/Middle Eastern/Caucasus, 3 Mediterranean/European, 3 specialist neighborhood and 2 higher-end alternatives. Food-specific assessments were prioritized over rankings, decor and popularity. Strengths reflect published evidence; weaknesses include documented criticisms, format limitations and explicitly identified evidence gaps rather than invented tasting faults. Budget bands use the reader’s thresholds, not publishers’ potentially different euro-symbol scales. Sources labeled 2027 are identified as guide editions, not future dining visits. Google Maps verification and holiday-hours checking are deferred to the separate Places step.",
+  "maps_verified_at": "2026-12-25T10:04:22.354561+00:00"
+}
