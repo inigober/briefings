@@ -1,18 +1,19 @@
 {
   "briefing_type": "berlin-restaurants",
-  "date": "2026-12-17",
+  "date": "2026-12-24",
   "status": "success",
-  "briefing_path": "briefings/berlin-restaurants/2026-12-17.md",
-  "inbox_path": "inbox/berlin-restaurants/2026-12-17-synthesis.json",
-  "verified_count": 18,
-  "selected_count": 6,
+  "briefing_path": "briefings/berlin-restaurants/2026-12-24.md",
+  "inbox_path": "inbox/berlin-restaurants/2026-12-24-synthesis.json",
+  "verified_count": 16,
+  "selected_count": 7,
   "selected_restaurants": [
-    "Holly China Restaurant",
-    "Mr. Grill",
-    "Güllü Lahmacun",
-    "Papaya am Südstern",
-    "Zur Bratpfanne",
-    "Remi"
+    "Mr. Noodle Chen",
+    "Thung Thai Restaurant",
+    "Adana Grillhaus",
+    "La Bolognina",
+    "Sotto",
+    "Focacciando",
+    "Otto"
   ],
-  "notes": "6 entries from 18 verified inbox items; 11 were repeats within the 10-week window. Remi chosen as the single fine dining entry. Hours omitted for Mr. Grill and Zur Bratpfanne (Sunday 01:00 opening looks like a data glitch). Openings list empty, so the openings section was omitted and openings_reported.json left unchanged."
+  "notes": "7 entries from 16 verified inbox items; 7 were repeats within the 10-week window and pars was left out to keep a single fine dining entry (Otto). The only openings item was a year-end roundup with no single named place, so the openings section was omitted and openings_reported.json left unchanged."
 }

@@ -4,12 +4,6 @@ Tracks restaurants already covered in weekly Berlin restaurant briefings. Trim e
 
 <!-- Format: YYYY-MM-DD | name | neighborhood | google_maps_url -->
 
-2026-10-08 | Chon Thong | Charlottenburg | https://maps.google.com/?cid=2216611833988736610&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-10-08 | Sara & Gogi | Charlottenburg | https://maps.google.com/?cid=8854182376057681088&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-10-08 | Akcaabat Saray Köfte | Kreuzberg | https://maps.google.com/?cid=5464399245513953153&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-10-08 | Zum Heiligen Teufel | Kreuzberg | https://maps.google.com/?cid=16363010037190264852&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-10-08 | Taqueria El Oso | Prenzlauer Berg | https://maps.google.com/?cid=398784497044115211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-2026-10-08 | Otto | Prenzlauer Berg | https://maps.google.com/?cid=14110376015699172966&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-10-15 | Et Dünyasi by Ehli-Kebap | Wedding | https://maps.google.com/?cid=3563538702923663257&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-10-15 | Trattoria Lauretta | Tempelhof | https://maps.google.com/?cid=1808302106466398168&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-10-15 | Ripieno | Schöneberg | https://maps.google.com/?cid=4405641568888698269&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -74,3 +68,10 @@ Tracks restaurants already covered in weekly Berlin restaurant briefings. Trim e
 2026-12-17 | Papaya am Südstern | Kreuzberg | https://maps.google.com/?cid=10291170622616128438&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-12-17 | Zur Bratpfanne | Steglitz | https://maps.google.com/?cid=9338042296626195919&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-12-17 | Remi | Mitte | https://maps.google.com/?cid=7490903436226405012&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-24 | Mr. Noodle Chen | Wedding | https://maps.google.com/?cid=1077236137200459133&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-24 | Thung Thai Restaurant | Steglitz | https://maps.google.com/?cid=4942212112010035196&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-24 | Adana Grillhaus | Kreuzberg | https://maps.google.com/?cid=13852046494429029825&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-24 | La Bolognina | Neukölln | https://maps.google.com/?cid=9807831381490708821&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-24 | Sotto | Wedding | https://maps.google.com/?cid=10637049019148843230&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-24 | Focacciando | Friedrichshain | https://maps.google.com/?cid=9648997892580273986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-24 | Otto | Prenzlauer Berg | https://maps.google.com/?cid=14110376015699172966&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
