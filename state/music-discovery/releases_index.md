@@ -2,6 +2,19 @@
 
 Anti-repetition for weekly briefings. Append `artist — release` after each run; trim entries older than 12 weeks.
 
+## 2026-12-25
+
+- E Ruscha V — Who Are You
+- Astrid Sonne — Great Doubt
+- Bruno Berle — Sem Fronteiras
+- Farsa — Promiscuous Dubz
+- Lerosa — Catena
+- Gene On Earth — Local Fuzz
+- Ulla — foam
+- DJ Life — Bring the Beat Back
+- Nathan Fake — Crystal Vision
+- ganavya — Daughter of a Temple
+
 ## 2026-12-18
 
 - Olsvangèr — Honey Tangerine
