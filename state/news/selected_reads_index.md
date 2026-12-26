@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-26
+
+- [The wild year in the world’s hottest stock market](https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1) — Financial Times
+- [What Has Trump’s Trade War Ever Done For Us?](https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/) — Foreign Policy
+- [Kyoto maker of 'noren' curtains targets wealthy overseas customers](https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers) — Nikkei Asia
+- [How fast do you lose fitness?](https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness) — The Economist
+
 ## 2026-12-25
 
 - [KPMG global bosses approve bailout of scandal-hit Australia business](https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1) — Financial Times
@@ -31,13 +38,6 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 - [Carl Icahn’s empire brought low by billions in bad market bets](https://www.ft.com/content/bf20a3c9-7750-4d10-bb80-55c00b4ad6a1?syn-25a6b1a6=1) — Financial Times
 - [The Billionaire at the Center of Russia’s Weapons Deals With Iran](https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html) — The New York Times
 - [Which economy did best in 2026?](https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026) — The Economist
-
-## 2026-12-21
-
-- [Act now to avoid an AI sudden stop to the economy](https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1) — Financial Times
-- [What the Restrainers Miss](https://foreignpolicy.com/2026/12/21/restrainers-miss-asia-united-states/) — Foreign Policy
-- [Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants](https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research) — The Guardian
-- [Japan state-funded body seeks civil rehabilitation of biotech firm Chitose](https://asia.nikkei.com/business/biotechnology/japan-state-funded-body-seeks-civil-rehabilitation-of-biotech-firm-chitose2) — Nikkei Asia
 
 ## Blocked until 5+ briefings have passed
 

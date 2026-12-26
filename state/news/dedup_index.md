@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-26
+
+- **spain-montoro-case-judge-rus-keeps-case-suspects-summoned** — eldiario.es: Tarragona court settles jurisdiction, judge to summon main suspects (section: spain)
+- **spain-audiencia-nacional-eta-apology-letters-reinsertion** — EL PAÍS: National Court accepts ETA prisoners' apology letters as evidence of reinsertion (section: spain)
+- **spain-eh-bildu-gernika-10-jan-lead-opposition-pp-vox** — EL PAÍS: EH Bildu seeks to lead opposition, Gernika meeting 10 Jan (section: spain)
+- **germany-hubig-candidacy-ban-incitement-bill** — Handelsblatt: Hubig defends bill to bar candidates convicted of incitement (section: germany)
+- **germany-kalte-progression-lies-soeder** — Tagesspiegel/dpa: Lies says Söder right in principle on cold progression relief (section: germany)
+- **germany-ev-discounts-shrink-market-study** — Handelsblatt: discounts on in-demand EVs shrink (section: germany)
+- **berlin-bike-lanes-16km-wegner-target-missed** — Tagesspiegel/dpa: only 16 km of new bike lanes (section: berlin)
+- **berlin-islamist-gefaehrderin-ankle-tag-christmas-market-arrest** — Tagesspiegel: threat suspect arrested near Christmas market after ankle tag alarm (section: berlin)
+- **berlin-wilmersdorf-power-outage-christmas-day** — rbb24: Stromnetz Berlin reports outage in Wilmersdorf streets (section: berlin)
+- **world-amazon-behind-starlink-blue-origin** — Financial Times: Amazon falls further behind Starlink (section: world)
+- **world-taiwan-tech-industry-working-mothers** — Nikkei Asia: Taiwan tech industry holds back working mothers (section: world)
+- **world-iran-war-energy-shock-political-aftermath** — Foreign Policy: no going back after this year's energy shock (section: world)
+
 ## 2026-12-25
 
 - **spain-king-christmas-address-unity-migration-debate** — EL PAÍS: Felipe VI Christmas speech urges overcoming division, migration debate with calm (section: spain)
@@ -214,18 +229,3 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 - **world-trump-putin-zelenskyy-holiday-ceasefire** — Financial Times: Trump, Putin, Zelenskyy agree holiday ceasefire (section: world)
 - **world-us-cash-shipments-venezuela-central-bank** — The Guardian: US shipped over $500m cash to Venezuela after Maduro seizure (section: world)
 - **world-us-congress-stopgap-budget-passed** — Tagesspiegel/dpa: Congress passes stopgap budget before deadline (section: world)
-
-## 2026-12-11
-
-- **spain-pedraz-defers-sanchez-probe-cerdan-january** — eldiario.es: Judge Pedraz questions Cerdán in January before deciding on a case against Sánchez (section: spain)
-- **spain-esm-bank-bailout-penultimate-payment** — eldiario.es: Spain pays €3.6bn, penultimate repayment of €41.3bn ESM bank bailout (section: spain)
-- **spain-julieta-smallest-lung-transplant-la-paz** — EL PAÍS: La Paz hospital transplants the world's smallest lungs to six-month-old Julieta (section: spain)
-- **germany-two-realities-economy-morning-briefing** — Handelsblatt: Morning Briefing on Germany's two economic realities (section: germany)
-- **germany-schwesig-spd-chair-co-leader-search** — Tagesspiegel: Schwesig wants SPD chair, who is co-leader (section: germany)
-- **germany-oxfam-g20-billionaires-richer** — Tagesspiegel/dpa: Oxfam says G20 billionaires keep getting richer (section: germany)
-- **berlin-filips-linke-mayor-treptow-koepenick** — rbb24: Guido Filips (Linke) succeeds Oliver Igel as Treptow-Köpenick mayor (section: berlin)
-- **berlin-hitler-bunker-petition-hamburg-owners** — Tagesspiegel: petition to save Hitler bunker, Hamburg family owners keep demolition plans (section: berlin)
-- **berlin-cdu-evers-afd-brandmauer-debate** — Tagesspiegel: Berlin CDU wrestles with AfD firewall after Saxony-Anhalt (section: berlin)
-- **world-eisenkot-coalition-deal-ultra-orthodox-vote** — Handelsblatt: Eisenkot seals coalition deal with ultra-Orthodox ahead of government vote (section: world)
-- **world-us-shutdown-looms-saturday-stopgap-expires** — Tagesspiegel/dpa: US stopgap budget expires Saturday, shutdown risk (section: world)
-- **world-sudan-starvation-weapon-cir-report-mcneill** — The Guardian: UK minister condemns starvation as weapon in Sudan after CIR report (section: world)

@@ -1,25 +1,26 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-25",
-  "briefing_date": "2026-12-25",
-  "inbox_date": "2026-12-25",
+  "date": "2026-12-26",
+  "briefing_date": "2026-12-26",
+  "inbox_date": "2026-12-26",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-25.md",
-  "inbox_path": "inbox/news/2026-12-25-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-26.md",
+  "inbox_path": "inbox/news/2026-12-26-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Felipe VI speech coverage (full text, eight keys, opinion, Zarzuela staging)", "section": "spain", "reason": "same King-address theme; kept one EL PAÍS story"},
-    {"headline": "Vox reduce en Aragón el programa de infancia migrante", "section": "spain", "reason": "third eldiario.es item and second Vox theme; publisher cap"},
-    {"headline": "Christmas lifestyle pieces (300-euro experiment, Bingo Cuñao)", "section": "spain", "reason": "lifestyle filler"},
-    {"headline": "Technologiekonflikt: China droht den USA im Chipstreit (Tagesspiegel copy)", "section": "germany", "reason": "geographic fit: US–China belongs in World"},
-    {"headline": "Raumfahrt: China Mondlandefähre", "section": "germany", "reason": "non-Germany; parked in Other Headlines"},
-    {"headline": "Sekundenschlaf, Audi Q8 e-tron, Silvesterregeln, Wintermärkte", "section": "germany", "reason": "consumer/lifestyle filler"},
-    {"headline": "Christmas Sing-Along at FC Union / Berliner Arche meal / Südkreuz luggage / emergency numbers", "section": "berlin", "reason": "sport rule 6 or low-significance local filler"},
-    {"headline": "Little Berlin Mödlareuth / Babylon Berlin Kutscher", "section": "berlin", "reason": "geographic fit: not inside Berlin city governance"},
-    {"headline": "Singapore bus driver shot / Panama arrests", "section": "world", "reason": "one-off crime; Singapore parked in Other Headlines, Panama covered 24 Dec"},
-    {"headline": "Democrats oppose US military action in Cuba", "section": "world", "reason": "Cuba covered 22 Dec; no material trigger; parked in Other Headlines"},
-    {"headline": "Germany pool", "section": "germany", "reason": "publisher_pool_thin: only Handelsblatt and Tagesspiegel eligible"}
+    {"headline": "Vox/king Christmas speech coverage (Vox reaction, El discurso del rey)", "section": "spain", "reason": "king-address theme already covered 25 Dec; no material development"},
+    {"headline": "Juanma Moreno vira hacia la 'España de Vox'", "section": "spain", "reason": "Vox theme; parked in Other Headlines"},
+    {"headline": "Spain lifestyle/culture (Bowie, espumosos, Barentsz, youth nightlife)", "section": "spain", "reason": "lifestyle filler"},
+    {"headline": "Thomas Massie leaves Congress", "section": "spain", "reason": "geographic fit: US story; parked in Other Headlines"},
+    {"headline": "Industrie: Produktion geht zurück", "section": "germany", "reason": "avoid_unless_material: manufacturing slowdown; parked in Other Headlines"},
+    {"headline": "DGB-Chefin warnt vor chinesischen Dumpingprodukten", "section": "germany", "reason": "China/Made-in-Europe theme covered 22 Dec; parked in Other Headlines"},
+    {"headline": "Naturkatastrophe prägt ungeborene Kinder / Liebe / Harry Potter / queere Familien", "section": "germany", "reason": "lifestyle or feature filler"},
+    {"headline": "Gewalthilfegesetz Berlin", "section": "berlin", "reason": "lower priority than selected items; parked in Other Headlines"},
+    {"headline": "Fußfessel schlägt Alarm (duplicate Tagesspiegel item)", "section": "berlin", "reason": "same theme as selected Gefährderin story"},
+    {"headline": "Orankesee Eisbaden / Arche meal / Markthallen / exhibitions / emergency numbers", "section": "berlin", "reason": "seasonal or low-significance filler"},
+    {"headline": "Panama arrests / Singapore bus driver / How fast do you lose fitness", "section": "world", "reason": "one-off crime or lifestyle; Singapore already parked 25 Dec"},
+    {"headline": "Berlin pool", "section": "berlin", "reason": "publisher_pool_thin: rbb24 offered only filler beyond one outage item"}
   ],
-  "notes": "Backup cron run; inbox dated 2026-12-25. Publishers: Spain EL PAÍS + eldiario.es x2; Germany Handelsblatt + Tagesspiegel x2; Berlin rbb24 x2 + Tagesspiegel; World Handelsblatt + Bloomberg + Guardian. World regions: East Asia/North America, Latin America, Africa. Selected Reads: FT, Foreign Policy, Nikkei Asia, Bloomberg. No 💡 annotations. Dedup entries older than 14 days (before 2026-12-11) trimmed. Thin Christmas Day inbox."
+  "notes": "Backup cron run; inbox dated 2026-12-26. Publishers: Spain eldiario.es + EL PAÍS x2; Germany Handelsblatt x2 + Tagesspiegel; Berlin Tagesspiegel x2 + rbb24; World FT + Nikkei Asia + Foreign Policy. World regions: North America, East Asia, Middle East. Selected Reads: FT, Foreign Policy, Nikkei Asia, The Economist. No 💡 annotations. Dedup entries older than 14 days trimmed; oldest Selected Reads day trimmed."
 }
