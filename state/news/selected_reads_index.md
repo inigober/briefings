@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-27
+
+- [New ECB president faces ‘baptism of fire’ over public debt and inflation](https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1) — Financial Times
+- [Botswana Minister on De Beers and Diamond Outlook](https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook) — Bloomberg
+- [Up to $88 per swim: Victorian council latest to consider closing or scaling back public pools over cost](https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost) — The Guardian
+- [In Focus: Thai-Cambodian border, a year after latest ceasefire](https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire) — Nikkei Asia
+
 ## 2026-12-26
 
 - [The wild year in the world’s hottest stock market](https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1) — Financial Times
@@ -31,13 +38,6 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 - [McKinsey curbs ‘mindless’ AI spending by consultants as costs soar](https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1) — Financial Times
 - [LG, SK vie to lead South Korea's sovereign AI effort](https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-sovereign-ai-effort) — Nikkei Asia
 - [Ethiopian refugees fleeing fighting told to leave school shelters in Kenya](https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting) — The Guardian
-
-## 2026-12-22
-
-- [Ukraine’s Front Line Now Runs Through Slovakia](https://foreignpolicy.com/2026/12/21/slovakia-election-fico-ukraine-russia/) — Foreign Policy
-- [Carl Icahn’s empire brought low by billions in bad market bets](https://www.ft.com/content/bf20a3c9-7750-4d10-bb80-55c00b4ad6a1?syn-25a6b1a6=1) — Financial Times
-- [The Billionaire at the Center of Russia’s Weapons Deals With Iran](https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html) — The New York Times
-- [Which economy did best in 2026?](https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026) — The Economist
 
 ## Blocked until 5+ briefings have passed
 

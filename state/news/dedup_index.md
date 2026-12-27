@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-27
+
+- **spain-cyberattacks-digital-shield-3260m-gaps** — eldiario.es: €3.26bn "digital shield" only a third on cybersecurity, corporate protection law never reached Congress (section: spain)
+- **spain-constitutional-court-six-rulings-madrid-assembly-ayuso** — eldiario.es: Constitutional Court sanctions Madrid assembly six times for blocking opposition (section: spain)
+- **spain-feijoo-foreign-fronts-first-european-council-21-jan** — EL PAÍS: Feijóo faces Gaza, China, Morocco before first European Council (section: spain)
+- **germany-greens-bundestag-vote-afd-review-group-procedure** — Tagesspiegel/dpa: Greens prepare Bundestag vote on AfD review (section: germany)
+- **germany-wadephul-israel-new-government-gaza-aid** — Handelsblatt: Wadephul urges Israel's new government to deliver Gaza aid (section: germany)
+- **germany-rhine-low-water-year-of-records** — Handelsblatt: Rhine reduced to narrow river for weeks, year of negative records (section: germany)
+- **berlin-wegner-critical-infrastructure-one-year-after-grid-attack** — Tagesspiegel/dpa: Wegner says infrastructure better protected a year after grid attack (section: berlin)
+- **berlin-rrg-coalition-talks-time-pressure-money** — Tagesspiegel/dpa: red-green-red talks under time pressure over funding (section: berlin)
+- **berlin-tafel-chief-calls-for-anti-poverty-measures** — rbb24: Berliner Tafel chief demands action on poverty (section: berlin)
+- **world-boko-haram-kills-56-chad-soldiers-lake-chad** — The Guardian: Boko Haram kills 56 Chadian soldiers (section: world)
+- **world-japan-infrastructure-time-bombs** — Financial Times: Japan's ageing infrastructure, spending squeeze and labour shortages (section: world)
+- **world-china-securities-group-coordinated-market-support** — Bloomberg: China securities group urges coordinated stabilisation support (section: world)
+
 ## 2026-12-26
 
 - **spain-montoro-case-judge-rus-keeps-case-suspects-summoned** — eldiario.es: Tarragona court settles jurisdiction, judge to summon main suspects (section: spain)
