@@ -1,26 +1,24 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-27",
-  "briefing_date": "2026-12-27",
-  "inbox_date": "2026-12-27",
+  "date": "2026-12-28",
+  "briefing_date": "2026-12-28",
+  "inbox_date": "2026-12-28",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-27.md",
-  "inbox_path": "inbox/news/2026-12-27-synthesis.json",
+  "briefing_path": "briefings/news/2026-12-28.md",
+  "inbox_path": "inbox/news/2026-12-28-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Del 'caso Begoña Gómez' al 'caso Peinado'", "section": "spain", "reason": "avoid_unless_material: PSOE scandals; opinion-style retrospective"},
-    {"headline": "Vox enfría las prisas del PP por cerrar un acuerdo", "section": "spain", "reason": "investiture theme covered 23-24 Dec; no material development; parked in Other Headlines"},
-    {"headline": "Spain opinion/lifestyle (Objetivo: abundancia, Instrucciones para una nueva etapa, spam-call law, bishops' succession)", "section": "spain", "reason": "opinion or lower priority"},
-    {"headline": "2026, el año en el que Rusia estiró las líneas rojas / Netanyahu prison legacy", "section": "spain", "reason": "geographic fit: foreign stories"},
-    {"headline": "Spannungen USA-Kuba", "section": "germany", "reason": "geographic fit: World story; Cuba covered 22 Dec; parked in Other Headlines"},
-    {"headline": "Gewinne in Chinas Autobranche brechen ein", "section": "germany", "reason": "geographic fit: China story; parked in Other Headlines"},
-    {"headline": "Weingut-Hopping / Rückblick Prominente / Opaschowski Umfrage", "section": "germany", "reason": "lifestyle or low-significance filler"},
-    {"headline": "Sarrazin fordert Haushaltssperre", "section": "berlin", "reason": "same theme as selected coalition-talks story"},
-    {"headline": "Fundbüros / Bad Saarow shooting / Marienfelde robbery / Gefährder wieder frei", "section": "berlin", "reason": "filler, one-off crime, or Brandenburg location"},
-    {"headline": "Wall Street value stocks / Ukraine scam call centres / discipline column / food Balkanisation", "section": "world", "reason": "lower priority than selected; value stocks parked in Other Headlines"},
-    {"headline": "Botswana De Beers / ECB president / Victorian pools", "section": "world", "reason": "moved to Selected Reads or Europe-only"},
-    {"headline": "Spain section", "section": "spain", "reason": "publisher_pool_thin: eldiario.es dominant; remaining EL PAÍS items were opinion or paywalled"}
+    {"headline": "Un ministrable de Vox ataca la “invasión” de la energía solar", "section": "spain", "reason": "same energy/corruption theme as Forestalia; parked in Other Headlines"},
+    {"headline": "Spain lifestyle (vacation planning, PP Valencia dossier, PNV outlook)", "section": "spain", "reason": "lifestyle or regional lower priority"},
+    {"headline": "Krise zwischen USA und Kuba / Asiens Börsen / Megaspeed", "section": "germany", "reason": "geographic fit: World story; parked in Other Headlines"},
+    {"headline": "Wetten, dass..? / Peter Kraus / Homepage-Tipps / Umtausch", "section": "germany", "reason": "lifestyle or low-significance filler"},
+    {"headline": "Wegner Krisenzentrum nach Warschauer Vorbild", "section": "berlin", "reason": "same theme as Giffey ICC story; Wegner infrastructure covered 27 Dec"},
+    {"headline": "Wetter / Silvester Partymuffel / Spree rescue / Späti / Fundbüro / Zehlendorf shot", "section": "berlin", "reason": "filler, listings or one-off crime"},
+    {"headline": "Eichenprozessionsspinner", "section": "berlin", "reason": "lower priority; parked in Other Headlines"},
+    {"headline": "Ecuador/Peru El Niño", "section": "world", "reason": "covered 20 Dec; used as Selected Read and Other Headlines"},
+    {"headline": "Taiwan Nikkei panel x2", "section": "world", "reason": "no unique news beat; one used as Selected Read"},
+    {"headline": "Fitness / sleep / US-Cuba FT buildup / Human reason AI", "section": "world", "reason": "lifestyle, opinion or same theme as Cuba story"}
   ],
-  "notes": "Backup cron run; inbox dated 2026-12-27. Publishers: Spain eldiario.es x2 + EL PAÍS; Germany Tagesspiegel + Handelsblatt x2; Berlin Tagesspiegel x2 + rbb24; World Guardian + FT + Bloomberg. World regions: Africa, East Asia. Selected Reads: FT, Bloomberg, Guardian, Nikkei Asia. No 💡 annotations. Oldest Selected Reads day (22 Dec) trimmed; dedup entries within 14 days kept."
+  "notes": "Backup cron run; inbox dated 2026-12-28. Publishers: Spain EL PAÍS x2 + eldiario.es; Germany Handelsblatt x2 + Tagesspiegel; Berlin Berliner Zeitung, Tagesspiegel, rbb24; World Guardian, FT, NYT. World regions: Latin America, East Asia, Africa/Middle East. Selected Reads: Foreign Policy, Nikkei Asia, Economist, Guardian. No 💡 annotations."
 }

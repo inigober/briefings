@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-28
+
+- **spain-king-consultations-begin-no-pp-vox-deal** — EL PAÍS: Felipe VI opens consultations with nine leaders, no finished PP–Vox deal (section: spain)
+- **spain-forestalia-guardia-civil-report-largest-wind-farm** — EL PAÍS: Guardia Civil report on officials, wives and brother-in-law in Forestalia permits (section: spain)
+- **spain-retirement-age-67-pensions-2027** — eldiario.es: legal retirement age reaches 67, pensions +3.5% (section: spain)
+- **germany-minijob-limit-633-2027** — Handelsblatt: minijob earnings limit rises to €633 (section: germany)
+- **germany-industry-output-up-jobs-down** — Handelsblatt: machinery/electrical output up, industrial jobs weaker (section: germany)
+- **germany-leverkusen-house-collapse-eleven-missing** — Tagesspiegel/dpa: house collapse, eleven missing (section: germany)
+- **berlin-vonovia-no-new-projects-expropriation** — Berliner Zeitung: Vonovia halts new Berlin construction (section: berlin)
+- **berlin-giffey-icc-crisis-centre** — Tagesspiegel/dpa: Giffey wants ICC as crisis command centre (section: berlin)
+- **berlin-whooping-cough-children-rise** — rbb24: pertussis cases up sharply among children (section: berlin)
+- **world-trump-free-cuba-caribbean-mediation** — The Guardian: Trump "chance to free Cuba", lawmakers warn (section: world)
+- **world-china-infrastructure-spending-brakes** — Financial Times: China slows infrastructure investment (section: world)
+- **world-ukraine-fronts-against-russia-africa-middle-east** — The New York Times: Ukraine opens fronts abroad (section: world)
+
 ## 2026-12-27
 
 - **spain-cyberattacks-digital-shield-3260m-gaps** — eldiario.es: €3.26bn "digital shield" only a third on cybersecurity, corporate protection law never reached Congress (section: spain)

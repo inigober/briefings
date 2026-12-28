@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-28
+
+- [What Has Trump’s Trade War Ever Done For Us?](https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/) — Foreign Policy
+- [Taiwan crisis could force rare-earth rationing in Japan: Nikkei panel](https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-crisis-could-force-rare-earth-rationing-in-japan-nikkei-panel) — Nikkei Asia
+- [Can America beat China in open AI models?](https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models) — The Economist
+- [Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70](https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru) — The Guardian
+
 ## 2026-12-27
 
 - [New ECB president faces ‘baptism of fire’ over public debt and inflation](https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1) — Financial Times
