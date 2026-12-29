@@ -157,3 +157,7 @@ Tracks recommended events/exhibitions to avoid repeating across weekly briefings
 2026-12-22 | top_picks | Sophie Calle — Is It Better? | Hamburger Bahnhof – Nationalgalerie der Gegenwart | https://www.smb.museum/en/exhibitions/detail/sophie-calle/
 2026-12-22 | top_picks | A Future Held in Common. Fundraiser for SAVVY Contemporary | PSM | https://www.indexberlin.com/exhibitions/list/46272/a-future-held-in-common-fundraiser-for-savvy-contemporary
 2026-12-22 | exhibitions | 24/12 | Galerie Crone | https://www.indexberlin.com/exhibitions/list/46158/24-12
+2026-12-29 | top_picks | Next Door | Hamburger Bahnhof – Nationalgalerie der Gegenwart | https://shop.smb.museum/en/exhibitions/2497/
+2026-12-29 | top_picks | Sammlungspräsentation (Joseph Beuys) | Hamburger Bahnhof – Nationalgalerie der Gegenwart | https://www.indexberlin.com/exhibitions/list/31833/sammlungsprasentation
+2026-12-29 | advance_radar | Alina Schmuch — Mouth of the Waterway | KW Institute for Contemporary Art | https://www.indexberlin.com/events/list/47249/alina-schmuch-mouth-of-the-waterway-in-conversation-with-beny-wagner-britta-peters-and-jan-wenzel
+2026-12-29 | advance_radar | Ulrich Gebert in conversation with Armin Linke | Klemm's | https://www.indexberlin.com/events/list/47304/ulrich-gebert-in-conversation-with-armin-linke
