@@ -6,6 +6,19 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-29
+
+- **spain-us-bombs-cuba-first-since-revolution** — La Vanguardia: US strikes Havana port drone/missile programme, Díaz-Canel rejects justification (section: spain)
+- **germany-woidke-mpk-ost-afd-saxony-anhalt** — Tagesspiegel/dpa: Woidke ties eastern premiers' summit to AfD-led Saxony-Anhalt government's course (section: germany)
+- **germany-leverkusen-six-missing-cause-unclear** — Tagesspiegel/dpa: six still missing after house collapse (section: germany)
+- **germany-altersvorsorgedepot-2027-explainer** — Handelsblatt podcast: retirement-savings account starting 2027 (section: germany)
+- **berlin-spd-criticises-giffey-anti-rrg-campaign** — Tagesspiegel: SPD members criticise Giffey's campaign against red-green-red (section: berlin)
+- **berlin-wedding-43-kugelbomben-132kg** — rbb24: illegal fireworks cache found in Wedding flat (section: berlin)
+- **berlin-rigaer-94-residents-court-motions-cordons** — Tagesspiegel: residents challenge police cordons (section: berlin)
+- **world-israel-attacks-on-arab-citizens-protests** — The New York Times: climate of fear among Arab citizens (section: world)
+- **world-china-ai-data-centre-debt** — Rest of World: non-tech firms and debt in China's AI data-centre boom (section: world)
+- **world-ai-cvs-recruiters-old-methods** — The Economist: bot-written CVs push recruiters back to old methods (section: world)
+
 ## 2026-12-28
 
 - **spain-king-consultations-begin-no-pp-vox-deal** — EL PAÍS: Felipe VI opens consultations with nine leaders, no finished PP–Vox deal (section: spain)

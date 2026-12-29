@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-29
+
+- [The Cuban drones that the US claimed were a threat](https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1) — Financial Times
+- [Taiwan's Europe diplomacy faces test as Lithuania ties sour](https://asia.nikkei.com/politics/international-relations/taiwan-s-europe-diplomacy-faces-test-as-lithuania-ties-sour) — Nikkei Asia
+- [‘It never ended’: former imperial powers accused of perpetuating colonialism](https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism) — The Guardian
+- [Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears](https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears) — Bloomberg
+
 ## 2026-12-28
 
 - [What Has Trump’s Trade War Ever Done For Us?](https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/) — Foreign Policy
