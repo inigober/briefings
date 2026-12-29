@@ -1,0 +1,398 @@
+{
+  "briefing_type": "berlin-culture",
+  "date": "2026-12-29",
+  "week_start": "2026-12-30",
+  "week_end": "2027-01-05",
+  "week_label": "December 30–January 5, 2027",
+  "source_raw": "inbox/berlin-culture/2026-12-29-raw.json",
+  "built_at": "2026-12-29T08:06:11.850029+00:00",
+  "model": "gpt-6.1-sol",
+  "raw_item_count": 55,
+  "section_counts": {
+    "exhibitions": 3,
+    "film": 0,
+    "performing_arts": 0,
+    "music": 2,
+    "wildcards": 0,
+    "advance_radar": 5
+  },
+  "items": [
+    {
+      "id": "hamburger-bahnhof-next-door-2026",
+      "topic_ids": [
+        "exhibitions"
+      ],
+      "title": "Next Door",
+      "venue": "Hamburger Bahnhof – Nationalgalerie der Gegenwart",
+      "dates": "October 9, 2026–June 28, 2027",
+      "times": "Not stated on the matched page; holiday opening hours unverified.",
+      "artists": [
+        "Tacita Dean",
+        "Thomas Demand",
+        "Olafur Eliasson",
+        "Henrik Håkansson",
+        "Tomás Saraceno"
+      ],
+      "official_url": "https://shop.smb.museum/en/exhibitions/2497/",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Reunites five contemporary artists who maintained studios beside the museum between 2002 and 2013, revisiting ideas and experiments developed there. Dates follow the specific official ticket page; the museum anniversary programme instead gives June 27, 2027 as the closing date, requiring reconciliation before publication.",
+      "ingestion_source": "openai",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-html-exhibitions-95c1cb128f",
+      "topic_ids": [
+        "exhibitions"
+      ],
+      "title": "For further information, please contact the gallery.",
+      "venue": "Ebensperger",
+      "dates": "until February 6, 2027",
+      "times": "",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/exhibitions/list/46233/for-further-information-please-contact-the-gallery",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "INDEX Berlin listing (fewdays) — until February 6, 2027",
+      "ingestion_source": "index_berlin_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-html-exhibitions-f4bacfcb3f",
+      "topic_ids": [
+        "exhibitions"
+      ],
+      "title": "Sammlungspräsentation",
+      "venue": "Ebensperger",
+      "dates": "until February 6, 2027",
+      "times": "",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/exhibitions/list/31833/sammlungsprasentation",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "INDEX Berlin listing (fewdays) — until February 6, 2027",
+      "ingestion_source": "index_berlin_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "silent-green-html-music-beeab5663e",
+      "topic_ids": [
+        "music"
+      ],
+      "title": "Elegie für das letzte Licht – Book launch",
+      "venue": "Silent Green (Kuppelhalle)",
+      "dates": "",
+      "times": "07:30",
+      "artists": [],
+      "official_url": "https://www.silent-green.net/en/programme/detail/elegie-fuer-das-letzte-licht?tx_news_pi1%5Bday%5D=1&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026&cHash=73b84cc0ec836f577ff3b90b98aa50b6",
+      "closing_soon": false,
+      "verified": false,
+      "url_live": true,
+      "why_candidate": "Silent Green programme — see venue page",
+      "ingestion_source": "silent_green_html",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "silent-green-html-music-33635b0554",
+      "topic_ids": [
+        "music"
+      ],
+      "title": "Dedicated Play Festival",
+      "venue": "Silent Green (Kuppelhalle)",
+      "dates": "",
+      "times": "08:00",
+      "artists": [],
+      "official_url": "https://www.silent-green.net/en/programme/detail/dedicated-play-festival?tx_news_pi1%5Bday%5D=2&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Byear%5D=2026&cHash=670491c210c6a6609a9df87ba2f4bdbb",
+      "closing_soon": false,
+      "verified": false,
+      "url_live": true,
+      "why_candidate": "Silent Green programme — see venue page",
+      "ingestion_source": "silent_green_html",
+      "series_id": "dedicated-play-festival",
+      "event_kind": "festival_overview",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-d2406d79f7",
+      "topic_ids": [
+        "advance_radar"
+      ],
+      "title": "Ahndraya Parlato TIME TO KILL",
+      "venue": "Ackerstr. 171\\n 10115 Berlin",
+      "dates": "08 January 2027",
+      "times": "16:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46936/time-to-kill",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Ahndraya Parlato TIME TO KILL",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-81f772dd84",
+      "topic_ids": [
+        "advance_radar"
+      ],
+      "title": "Palm Readings",
+      "venue": "Auguststr. 69 10117 Berlin",
+      "dates": "08 January 2027",
+      "times": "17:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/47245/palm-readings",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Palm Readings",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-f7fc554797",
+      "topic_ids": [
+        "advance_radar"
+      ],
+      "title": "Mehmet & Kazim Akal Frische Ware",
+      "venue": "Grolmanstr. 32/33 10623 Berlin",
+      "dates": "08 January 2027",
+      "times": "18:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/46955/frische-ware",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Mehmet & Kazim Akal Frische Ware",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-ea3835d26d",
+      "topic_ids": [
+        "advance_radar"
+      ],
+      "title": "Jeremy Olson",
+      "venue": "Schöneberger Ufer 59 10785 Berlin",
+      "dates": "08 January 2027",
+      "times": "18:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/47203/n-a",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Jeremy Olson",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    },
+    {
+      "id": "index-berlin-ics-wildcards-b5c006f8d8",
+      "topic_ids": [
+        "advance_radar"
+      ],
+      "title": "Alina Schmuch – Mouth of the Waterway. In conversation with Beny Wagner\\, Britta Peters and Jan Wenzel",
+      "venue": "Auguststr. 69 10117 Berlin",
+      "dates": "09 January 2027",
+      "times": "14:00",
+      "artists": [],
+      "official_url": "https://www.indexberlin.com/events/list/47249/alina-schmuch-mouth-of-the-waterway-in-conversation-with-beny-wagner-britta-peters-and-jan-wenzel",
+      "closing_soon": false,
+      "verified": true,
+      "url_live": true,
+      "why_candidate": "Alina Schmuch – Mouth of the Waterway. In conversation with Beny Wagner\\, Britta Peters and Jan Wenzel",
+      "ingestion_source": "index_berlin_ics",
+      "series_id": "",
+      "event_kind": "single",
+      "missing_end_date": false
+    }
+  ],
+  "editorial_context": {
+    "rejected_candidates": [
+      {
+        "id": "index-berlin-html-exhibitions-068d41e69b",
+        "title": "Moving Clouds",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-280d501ea1",
+        "title": "What Still Holds",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-e47bb6c923",
+        "title": "On Landscape. Zwischen Eskapismus und Entzauberung",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-1f9593494b",
+        "title": "Palästina zwischen Augen",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-df9ae6ad77",
+        "title": "DIALOGUE. Collection Presentation",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "index-berlin-html-exhibitions-98b063c9cd",
+        "title": "Courage: Schwestern im Geiste",
+        "section": "exhibitions",
+        "reason": "venue_cap:ebensperger",
+        "series_id": "",
+        "venue": "Ebensperger"
+      },
+      {
+        "id": "silent-green-html-music-4a23d81599",
+        "title": "Mississippi Records pres. A People’s History of Music",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green"
+      },
+      {
+        "id": "silent-green-html-music-44cc4cb57e",
+        "title": "Sonic Matters VII – Independent Label Market",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Betonhalle)"
+      },
+      {
+        "id": "silent-green-html-music-165ad5b5e8",
+        "title": "Sintonia 2026 Attunement III: Tuce Alba + Mo'ong & Bilawa",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "sintonia-2026-attunement-iii",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-12b3b777a7",
+        "title": "KONTEXT pres. Rezzett + Ludwig Wandinger",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-55eaf79f86",
+        "title": "Mink pres. Return To Sender + Elsdeer",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-6034568e91",
+        "title": "Historische Führung",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green"
+      },
+      {
+        "id": "silent-green-html-music-203ab9fc27",
+        "title": "WiegenKlang: Nachtlieder (Parental Leave Concert)",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-37f2c42da2",
+        "title": "LAKE [memory]",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-0618d766fe",
+        "title": "Historische Führung",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green"
+      },
+      {
+        "id": "silent-green-html-music-74b09f7ed0",
+        "title": "The Little Prince by Antoine de Saint-Exupéry – an interactive reading with film and live music",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-1391f3253e",
+        "title": "The Little Prince by Antoine de Saint-Exupéry – an interactive reading with film and live music",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-862052d7e9",
+        "title": "The Little Prince by Antoine de Saint-Exupéry – an interactive reading with film and live music",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-a4899a22a0",
+        "title": "da Googie & Cara Tivey",
+        "section": "music",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      },
+      {
+        "id": "silent-green-html-music-9f64780407",
+        "title": "silent green Winterfest 2026",
+        "section": "advance_radar",
+        "reason": "venue_cap:silent green",
+        "series_id": "",
+        "venue": "Silent Green (Kuppelhalle)"
+      }
+    ],
+    "diversification_caps": {
+      "max_per_venue": 2,
+      "max_per_series": 1
+    },
+    "missing_end_date_count": 0,
+    "note": "Pre-ranked with venue/series/event de-duplication across sections. Synthesis must still apply one-event-one-slot and Top Picks cross-reference rules. Items with missing_end_date:true need a closing date from the official page; if still unknown, drop the pick and log it (python scripts/culture_missing_end_log.py)."
+  },
+  "note": "Token-light culture slice for synthesis. Items with verified:true passed pre-fetch URL/schedule checks; synthesis spot-checks only unverified Top Picks and closing-soon items."
+}
