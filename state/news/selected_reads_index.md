@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-30
+
+- [The Year That AI Warped the Global Order](https://foreignpolicy.com/2026/12/29/ai-geopolitics-technology-democracy-us-china-global-south/) — Foreign Policy
+- [Trump is ravaging the Cuban economy — and making it more reliant on the US](https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1) — Financial Times
+- [Investors turn selective on Japan tech supply chain in volatile AI trading](https://asia.nikkei.com/business/markets/investors-turn-selective-on-japan-tech-supply-chain-in-volatile-ai-trading) — Nikkei Asia
+- [Stocks Fluctuate as 2026 Nears End, Yen Advances: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates) — Bloomberg
+
 ## 2026-12-29
 
 - [The Cuban drones that the US claimed were a threat](https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1) — Financial Times
@@ -31,27 +38,6 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 - [What Has Trump’s Trade War Ever Done For Us?](https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/) — Foreign Policy
 - [Kyoto maker of 'noren' curtains targets wealthy overseas customers](https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers) — Nikkei Asia
 - [How fast do you lose fitness?](https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness) — The Economist
-
-## 2026-12-25
-
-- [KPMG global bosses approve bailout of scandal-hit Australia business](https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1) — Financial Times
-- [In 2026, Israel’s Ties With the United States Peaked—and Plummeted](https://foreignpolicy.com/2026/12/24/israel-netanyahu-trump-united-states-gaza-war/) — Foreign Policy
-- [Japan's ANA seeks domestic flight profit boost with regional airline buyout](https://asia.nikkei.com/editor-s-picks/interview/japan-s-ana-seeks-domestic-flight-profit-boost-with-regional-airline-buyout) — Nikkei Asia
-- [China Pledges Faster Fiscal Spending in 2027 to Bolster Economy](https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy) — Bloomberg
-
-## 2026-12-24
-
-- [Wall Street buybacks hit record $1.2tn despite AI spending boom](https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5) — Financial Times
-- [How grassroots workers are taking back AI power](https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds) — Rest of World
-- [Auditors Got a Peek Inside Anthropic. They Came Away Spooked.](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/?utm_source=feed) — The Atlantic
-- [HD Hyundai targets 30 ships a year in $100mn Vietnamese expansion](https://asia.nikkei.com/spotlight/supply-chain/hd-hyundai-targets-30-ships-a-year-in-100mn-vietnamese-expansion) — Nikkei Asia
-
-## 2026-12-23
-
-- [China’s Year on Edge](https://foreignpolicy.com/2026/12/22/china-year-review-2026-ccp-military-purge-huang-nvidia-ai-trump-economy/) — Foreign Policy
-- [McKinsey curbs ‘mindless’ AI spending by consultants as costs soar](https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1) — Financial Times
-- [LG, SK vie to lead South Korea's sovereign AI effort](https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-sovereign-ai-effort) — Nikkei Asia
-- [Ethiopian refugees fleeing fighting told to leave school shelters in Kenya](https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting) — The Guardian
 
 ## Blocked until 5+ briefings have passed
 

@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-30
+
+- **spain-feijoo-investiture-12-13-jan-vox-talks** — eldiario.es: investiture fixed for 12–13 Jan, Feijóo presses Vox, Abascal cools imminent-deal talk (section: spain)
+- **spain-madrid-maternity-leave-gap-municipal-staff** — EL PAÍS: Madrid city hall gives women eight extra weeks, men one (section: spain)
+- **spain-congress-small-group-allowance-50-percent-cut** — eldiario.es: Álvarez de Toledo plans to halve fixed group allowance, ban co-official languages (section: spain)
+- **germany-leverkusen-seven-dead-one-missing** — Tagesspiegel/dpa: seven confirmed dead, one missing after house collapse (section: germany)
+- **germany-reformstau-merz-new-year-podcast** — Handelsblatt: reform backlog from pensions to taxes awaits the chancellor (section: germany)
+- **germany-nanni-security-situation-2027** — Handelsblatt: Greens' Sara Nanni expects worse security situation (section: germany)
+- **berlin-rrg-coalition-agreement-4-jan** — Tagesspiegel/dpa: red-green-red to present coalition agreement on 4 Jan (section: berlin)
+- **berlin-ostbahn-kostrzyn-no-federal-funding** — rbb24: no federal funding pledge for Ostbahn upgrade (section: berlin)
+- **berlin-sozialgericht-ai-filings-flood** — Tagesspiegel/dpa: more AI-drafted filings at Germany's largest social court (section: berlin)
+- **world-iss-third-spacewalk-cooling-loop-restored** — The Guardian: ISS cooling loop repaired on third spacewalk (section: world)
+- **world-huawei-chip-bottlenecks-record-revenue** — Handelsblatt: Huawei expects record revenue, warns of chip-making bottlenecks (section: world)
+- **world-economist-stock-crash-2027-profits-hot** — The Economist: crash not inevitable, profit growth unsustainably hot (section: world)
+
 ## 2026-12-29
 
 - **spain-us-bombs-cuba-first-since-revolution** — La Vanguardia: US strikes Havana port drone/missile programme, Díaz-Canel rejects justification (section: spain)
@@ -214,61 +229,3 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 - **world-oracle-refunds-13bn-ai-chip-export-rules** — Financial Times: Oracle refunds $13.3bn after US tightens AI chip export rules (section: world)
 - **world-trump-stronger-baghdad-government-backfire** — Foreign Policy: stronger Baghdad government to counter Iran could backfire (section: world)
 
-## 2026-12-15
-
-- **spain-vox-threatens-leave-if-epp-dictates-pp-policy** — eldiario.es: Vox says it will not join a Feijóo government if the EPP sets PP policy (section: spain)
-- **spain-gibraltar-picardo-treaty-no-renegotiation** — EL PAÍS: outgoing chief minister Picardo says treaty cannot be renegotiated (section: spain)
-- **spain-nietos-law-instruction-repeal-nationalities** — EL PAÍS: experts on whether repealing the grandchildren's-law instruction voids nationalities (section: spain)
-- **germany-dobrindt-anti-socialisation-law-cabinet** — Tagesspiegel/dpa: Dobrindt bill to bar state expropriation of homes goes to cabinet Wednesday (section: germany)
-- **germany-siegmund-100-day-plans-saxony-anhalt** — Die Zeit: AfD premier Siegmund's first government statement, 100-day plans (section: germany)
-- **germany-boerse-zew-us-inflation** — Handelsblatt: investors watch ZEW index and US inflation data (section: germany)
-- **berlin-rigaer-94-eviction-begins** — Tagesspiegel: bailiffs and police begin checking flats in Rigaer 94 (section: berlin)
-- **berlin-christmas-market-ban-three-islamists** — rbb24: three Islamists barred from Christmas markets (section: berlin)
-- **berlin-mitte-linke-keller-bsw-mayor-vote** — Tagesspiegel: Mitte Left hopes for BSW votes in mayoral election after Greens split (section: berlin)
-- **world-raoni-metuktire-dies-brazil** — The Guardian: Indigenous leader Raoni Metuktire dies (section: world)
-- **world-somali-airlines-relaunch-35-years** — The Guardian: Somali Airlines flies again, Mogadishu to Nairobi (section: world)
-- **world-india-iphone-makers-talent-war** — Rest of World: Tata and Foxconn fight over talent in India (section: world)
-
-## 2026-12-14
-
-- **spain-maragall-dies-85** — EL PAÍS: Pasqual Maragall, ex-president of Catalonia and Barcelona mayor, dies at 85 (section: spain)
-- **spain-sanchez-feijoo-moncloa-handover** — eldiario.es: Sánchez and Feijóo meet in Moncloa to begin handover of power (section: spain)
-- **germany-dlr-regional-airports-study** — Handelsblatt: DLR study of 15 regional airports finds they can do more (section: germany)
-- **germany-katastrophenschutz-leuchttuerme-berlin** — Tagesspiegel: fewer than half of Berlin's 56 disaster-relief points ready (section: germany)
-- **germany-telekom-ai-call-assistant** — Handelsblatt: Telekom launches AI assistant for mobile calls, 17 languages (section: germany)
-- **berlin-spd-forum-against-rrg** — Tagesspiegel: SPD-internal opponents of red-green-red hold forum (section: berlin)
-- **berlin-westendbruecke-crane-lift** — rbb24: Westendbrücke replacement, 72 m crane lifts 200 t parts over Ringbahn (section: berlin)
-- **berlin-tafel-volunteers-after-christmas** — Tagesspiegel: Berliner Tafel seeks helpers to pack 5,200 food bags (section: berlin)
-- **world-xi-warns-eu-de-sinicising-g20** — Financial Times: Xi warns EU against "de-Sinicising" trade as G20 opens (section: world)
-- **world-china-gansu-earthquake-39-dead** — The Guardian: magnitude 5.4 Gansu quake kills at least 39 (section: world)
-- **world-eu-gcc-human-rights-brussels** — The Guardian: rights groups urge EU to press Gulf states at EU–GCC meeting (section: world)
-
-## 2026-12-13
-
-- **spain-mitterrand-archives-gonzalez-gal** — eldiario.es/Mediapart: Mitterrand archives say Felipe González knew of GAL actions (section: spain)
-- **spain-pp-remigracion-eu-return-regulation** — EL PAÍS: PP seeks legal fit for Vox's remigration in EU return regulation (section: spain)
-- **spain-galicia-narco-more-active** — EL PAÍS: Galician drug trade more active than ever after Sito Miñanco arrest (section: spain)
-- **germany-bahn-new-timetable-it-problems** — Handelsblatt: new Bahn timetable starts with major IT problems (section: germany)
-- **germany-afghans-admission-pledges-four-may-enter** — Tagesspiegel/dpa: only four Afghans with admission pledges may enter (section: germany)
-- **germany-interhyp-mortgage-rates-price-cuts** — Handelsblatt: mortgage rates above 4% force sellers to cut prices (section: germany)
-- **berlin-giffey-no-member-vote-coalition** — Tagesspiegel/dpa: Giffey will vote No in SPD member ballot on coalition (section: berlin)
-- **berlin-tvo-expressway-coalition-doubts** — rbb24: red-green-red sees little prospect for Tangentialverbindung Ost (section: berlin)
-- **berlin-aeroflot-892-40th-anniversary** — Berliner Zeitung: 40 years since Aeroflot crash at Bohnsdorf, 72 dead (section: berlin)
-- **world-israel-netanyahu-defiant-protests-new-government** — Handelsblatt: Netanyahu vows fight, clashes at Tel Aviv protests after change of power (section: world)
-- **world-trump-cuba-something-will-happen-diaz-canel** — EL PAÍS: Trump on Cuba "something will happen"; Díaz-Canel defiant (section: world)
-- **world-g20-miami-trump-golf-hotel** — Tagesspiegel/dpa: G20 summit in Trump's Miami golf hotel (section: world)
-
-## 2026-12-12
-
-- **spain-pp-venezuela-sanctions-delcy-rodriguez-brussels** — EL PAÍS: PP demands EU keep sanctions on Delcy Rodríguez, confusion in Brussels (section: spain)
-- **spain-audiencia-nacional-suspends-franco-foundation-extinction** — eldiario.es: National Court suspends order to dissolve Franco Foundation (section: spain)
-- **spain-dani-alves-acquittal-victims-heroic-behaviour** — eldiario.es: experts on Alves acquittal and victims' credibility (section: spain)
-- **germany-post-branch-network-gaps** — Handelsblatt: Post branch network has gaps despite parcel stations (section: germany)
-- **germany-pflegereform-postpones-problems** — Die Zeit: care reform only postpones problems (section: germany)
-- **germany-glasfaser-few-switchers-pay-more** — Handelsblatt: study, few would pay more for fibre (section: germany)
-- **berlin-rrg-internal-security-nine-disputes** — Tagesspiegel: red-green-red split on internal security (section: berlin)
-- **berlin-rigaer-94-eviction-police-prepare** — Tagesspiegel/dpa: police restrictions ahead of Rigaer Straße flat clearances (section: berlin)
-- **berlin-torstrasse-tree-felling-urgent-motion** — rbb24: urgent court motion against Torstraße tree felling (section: berlin)
-- **world-trump-putin-zelenskyy-holiday-ceasefire** — Financial Times: Trump, Putin, Zelenskyy agree holiday ceasefire (section: world)
-- **world-us-cash-shipments-venezuela-central-bank** — The Guardian: US shipped over $500m cash to Venezuela after Maduro seizure (section: world)
-- **world-us-congress-stopgap-budget-passed** — Tagesspiegel/dpa: Congress passes stopgap budget before deadline (section: world)

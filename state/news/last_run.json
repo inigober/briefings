@@ -1,23 +1,24 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-29",
-  "briefing_date": "2026-12-29",
-  "inbox_date": "2026-12-29",
+  "date": "2026-12-30",
+  "briefing_date": "2026-12-30",
+  "inbox_date": "2026-12-30",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-29.md",
-  "inbox_path": "inbox/news/2026-12-29-synthesis.json",
-  "items_count": 10,
+  "briefing_path": "briefings/news/2026-12-30.md",
+  "inbox_path": "inbox/news/2026-12-30-synthesis.json",
+  "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Spain Cuba coverage (El País x5, La Vanguardia x4, eldiario.es)", "section": "spain", "reason": "entire Spain pool is one Cuba theme; kept one story, no distinct Spain-focused item available (section_thin)"},
-    {"headline": "Cuba strike reaction pieces (Tagesspiegel, Handelsblatt, Bloomberg, FT)", "section": "germany/world", "reason": "geographic fit and mirror of Spain Cuba story; parked in Other Headlines / Selected Reads"},
-    {"headline": "Böllerverletzungen / Messenger planen / Vornamen / Lütz Vorsätze / Podcast Trump-Sozialpolitik", "section": "germany", "reason": "lifestyle or US-focused filler"},
-    {"headline": "Vonovia stops new Berlin projects", "section": "berlin", "reason": "covered 28 Dec"},
-    {"headline": "Wegner Krisenzentrum nach Warschauer Vorbild", "section": "berlin", "reason": "covered 27/28 Dec"},
-    {"headline": "Berlin Cuba protests (Tagesspiegel, rbb24)", "section": "berlin", "reason": "same theme as Spain Cuba story"},
-    {"headline": "Silvester liveblogs / lost property / weather interview", "section": "berlin", "reason": "listings or filler"},
-    {"headline": "Thailand e-commerce barriers / Mitsui / Taiwan-Lithuania", "section": "world", "reason": "headline-only summaries; Thailand parked in Other Headlines, Taiwan used as Selected Read"},
-    {"headline": "Can America beat China in open AI models?", "section": "world", "reason": "Selected Read on 28 Dec"}
+    {"headline": "Cuba coverage (FT economy piece, Bloomberg gold/Treasuries, El País Casablanca, Spain pool Cuba items)", "section": "spain/world", "reason": "Cuba covered 28 and 29 Dec; no material development; parked in Other Headlines and Selected Reads"},
+    {"headline": "Begoña Gómez trial judge profile", "section": "spain", "reason": "PSOE-scandal avoid_unless_material; profile, not a ruling"},
+    {"headline": "Feijóo/La Vanguardia investiture explainers", "section": "spain", "reason": "same theme as selected investiture story"},
+    {"headline": "Handelsblatt CEO calendars / Today hosts favourites / Trump-family podcast", "section": "germany", "reason": "lifestyle, show notes or US-focused filler"},
+    {"headline": "Huawei chip bottlenecks (Tagesspiegel/Handelsblatt Germany duplicates)", "section": "germany", "reason": "geographic fit: China story placed in World"},
+    {"headline": "Tagesspiegel Kater history / Sektkorken / animals of 2026 / Berlin concert highlights", "section": "germany", "reason": "lifestyle filler"},
+    {"headline": "Was wird 2027 teurer in Berlin? / Berlin Reportagen 2026 / Landespolitik Jahresrückblick", "section": "berlin", "reason": "listings, year-end recaps"},
+    {"headline": "Lichtenrade police shooting / Silvester police deployment / Rauhe interview", "section": "berlin", "reason": "one-off crime, Silvester logistics, sport"},
+    {"headline": "Berlin SPD Staatssekretär criticises party leadership", "section": "berlin", "reason": "same theme as coalition story; covered 29 Dec"},
+    {"headline": "Nikkei Japan claw machines / Benefit Street / AI dramas; Economist open AI models", "section": "world", "reason": "headline-only or lifestyle; open AI models was 28 Dec Selected Read"}
   ],
-  "notes": "Backup cron run; inbox dated 2026-12-29. Spain section has one story because the whole Spain pool was a single Cuba theme (section_thin). Publishers: Spain La Vanguardia; Germany Tagesspiegel x2 + Handelsblatt; Berlin Tagesspiegel x2 + rbb24; World NYT, Rest of World, Economist. World regions: Middle East, East Asia, global labour. Selected Reads: FT, Nikkei Asia, Guardian, Bloomberg. verify_briefing_sources.py passed (14 URLs). No 💡 annotations."
+  "notes": "Backup cron run; inbox dated 2026-12-30. Cuba on cooldown (28-29 Dec) so Spain and World avoid it. Publishers: Spain eldiario.es x2 + EL PAIS; Germany Tagesspiegel + Handelsblatt x2; Berlin Tagesspiegel x2 + rbb24; World Guardian, Handelsblatt, Economist. World regions: North America (ISS/NASA, US markets), East Asia (Huawei). Selected Reads: Foreign Policy, FT, Nikkei Asia, Bloomberg. No 💡 annotations. Germany pool thin (publisher_pool_thin: Handelsblatt/Tagesspiegel only)."
 }
