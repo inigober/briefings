@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2026-12-31
+
+- **spain-psoe-armengol-regional-leaders-succession-by-23-jan** — eldiario.es: Armengol to convene territorial leaders, extraordinary congress debate (section: spain)
+- **spain-narcopatrimonio-1500-seized-properties** — EL PAÍS: state has confiscated 1,500+ properties from drug trafficking in two decades (section: spain)
+- **spain-dgt-cyberattack-chinese-hacker-jailed** — La Vanguardia: judge jails suspect in DGT cyberattack (section: spain)
+- **germany-small-cars-2027-polarising-market** — Handelsblatt: 2027 the year of small electric cars (section: germany)
+- **germany-steinmeier-un-secretary-general-candidate** — Tagesspiegel: case for Steinmeier as UN chief (section: germany)
+- **germany-alcohol-consumption-dry-january** — Tagesspiegel/dpa: beer sales fall, alcohol-free grows (section: germany)
+- **berlin-wegner-last-new-year-address-cohesion** — rbb24: Wegner appeals for cohesion, firm line on antisemitism and extremism (section: berlin)
+- **berlin-silvester-police-fire-preparations** — Tagesspiegel/dpa: drone defence, helicopters, barriers, water cannon (section: berlin)
+- **berlin-brandenburg-driest-region-2026** — rbb24: DWD says region driest in Germany (section: berlin)
+- **world-nsa-encryption-upgrade-ai-fear** — Financial Times: NSA urges faster encryption upgrades (section: world)
+- **world-dune-part-three-china-dalai-lama-row** — The Guardian: film released in China despite row (section: world)
+- **world-economist-poor-countries-energy** — The Economist: cheap renewables end energy starvation (section: world)
+
 ## 2026-12-30
 
 - **spain-feijoo-investiture-12-13-jan-vox-talks** — eldiario.es: investiture fixed for 12–13 Jan, Feijóo presses Vox, Abascal cools imminent-deal talk (section: spain)
@@ -213,19 +228,4 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 - **world-trump-veto-epstein-bill** — Tagesspiegel/dpa: Trump vetoes Epstein follow-up bill (section: world)
 - **world-us-gas-datacenters-emissions-eip** — The Guardian: planned gas plants for US datacenters could emit as much as Germany (section: world)
 - **world-vietnam-advanced-packaging-lab** — Nikkei Asia: Vietnam advanced chip packaging lab (section: world)
-
-## 2026-12-16
-
-- **spain-kitchen-fernandez-diaz-12-years** — La Vanguardia: ex-interior minister Fernández Díaz and Francisco Martínez get 12 years over Operation Kitchen (section: spain)
-- **spain-frente-amplio-deputies-first-meeting-colau-delgado** — eldiario.es: Frente Amplio deputies meet to organise parliamentary group (section: spain)
-- **spain-immigration-depopulation-opinion-extinguirse** — EL PAÍS: opinion on immigration and depopulation (section: spain)
-- **germany-zdf-magazin-royale-ends-boehmermann** — Tagesspiegel/dpa: ZDF Magazin Royale ends (section: germany)
-- **germany-dahmen-greens-more-health-reforms** — Die Zeit: Dahmen urges further swift health reforms (section: germany)
-- **germany-boerse-ecb-boe-decisions-pmi** — Handelsblatt: investors await PMIs and US data before ECB and BoE decisions (section: germany)
-- **berlin-rrg-transport-city-toll-agreed-open-points** — Tagesspiegel: red-green-red transport agreements, city toll, resident parking (section: berlin)
-- **berlin-neukoelln-abed-mayor-vote-no-majority** — Tagesspiegel: Linke's Ahmed Abed lacks majority for Neukölln mayor (section: berlin)
-- **berlin-brandenburg-asylum-documentation-office** — rbb24: joint asylum documentation office (section: berlin)
-- **world-takaichi-xi-90-seconds-g20** — Nikkei Asia/FT: Takaichi and Xi speak 90 seconds at G20 (section: world)
-- **world-oracle-refunds-13bn-ai-chip-export-rules** — Financial Times: Oracle refunds $13.3bn after US tightens AI chip export rules (section: world)
-- **world-trump-stronger-baghdad-government-backfire** — Foreign Policy: stronger Baghdad government to counter Iran could backfire (section: world)
 

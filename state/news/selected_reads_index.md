@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2026-12-31
+
+- [5 Things to Watch in South Asia Next Year](https://foreignpolicy.com/2026/12/30/south-asia-predictions-stories-watch-2027/) — Foreign Policy
+- [AI's massive funding needs test Japan's penchant for bank deposits](https://asia.nikkei.com/business/markets/ai-s-massive-funding-needs-test-japan-s-penchant-for-bank-deposits) — Nikkei Asia
+- [AI doesn’t seem to have lifted productivity](https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity) — The Economist
+- [Oil Gains on Iran Report, Copper Surges on Tariff: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates) — Bloomberg
+
 ## 2026-12-30
 
 - [The Year That AI Warped the Global Order](https://foreignpolicy.com/2026/12/29/ai-geopolitics-technology-democracy-us-china-global-south/) — Foreign Policy
@@ -31,13 +38,6 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 - [Botswana Minister on De Beers and Diamond Outlook](https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook) — Bloomberg
 - [Up to $88 per swim: Victorian council latest to consider closing or scaling back public pools over cost](https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost) — The Guardian
 - [In Focus: Thai-Cambodian border, a year after latest ceasefire](https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire) — Nikkei Asia
-
-## 2026-12-26
-
-- [The wild year in the world’s hottest stock market](https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1) — Financial Times
-- [What Has Trump’s Trade War Ever Done For Us?](https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/) — Foreign Policy
-- [Kyoto maker of 'noren' curtains targets wealthy overseas customers](https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers) — Nikkei Asia
-- [How fast do you lose fitness?](https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness) — The Economist
 
 ## Blocked until 5+ briefings have passed
 
