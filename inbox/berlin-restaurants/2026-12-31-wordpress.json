@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-31",
+  "fetched_at": "2026-12-31T09:01:43.948569+00:00",
+  "source": "wordpress",
+  "item_format": "restaurant",
+  "items": [],
+  "feed_counts": [],
+  "errors": [
+    "The Berliner: Expecting value: line 1 column 1 (char 0)",
+    "Exberliner: Expecting value: line 1 column 1 (char 0)",
+    "tip Berlin: 403 Client Error: Forbidden for url: https://www.tip-berlin.de/wp-json/wp/v2/posts?per_page=40&_fields=id%2Clink%2Ctitle%2Cexcerpt%2Cdate%2Cdate_gmt"
+  ]
+}
