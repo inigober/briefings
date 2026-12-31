@@ -1,19 +1,16 @@
 {
   "briefing_type": "berlin-restaurants",
-  "date": "2026-12-24",
+  "date": "2026-12-31",
   "status": "success",
-  "briefing_path": "briefings/berlin-restaurants/2026-12-24.md",
-  "inbox_path": "inbox/berlin-restaurants/2026-12-24-synthesis.json",
-  "verified_count": 16,
-  "selected_count": 7,
+  "briefing_path": "briefings/berlin-restaurants/2026-12-31.md",
+  "inbox_path": "inbox/berlin-restaurants/2026-12-31-synthesis.json",
+  "verified_count": 17,
+  "selected_count": 4,
   "selected_restaurants": [
-    "Mr. Noodle Chen",
-    "Thung Thai Restaurant",
-    "Adana Grillhaus",
-    "La Bolognina",
-    "Sotto",
-    "Focacciando",
-    "Otto"
+    "Burma Bliss",
+    "İmren Grill — Karl-Marx-Straße",
+    "Malafemmena — Hauptstraße",
+    "Bieberbau"
   ],
-  "notes": "7 entries from 16 verified inbox items; 7 were repeats within the 10-week window and pars was left out to keep a single fine dining entry (Otto). The only openings item was a year-end roundup with no single named place, so the openings section was omitted and openings_reported.json left unchanged."
+  "notes": "4 entries from 17 verified inbox items; 13 were repeats within the 10-week window, so the briefing is shorter than the 6-8 target. Bieberbau is the single fine dining entry. The openings list was empty, so the section was omitted and openings_reported.json left unchanged."
 }

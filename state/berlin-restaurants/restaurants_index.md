@@ -75,3 +75,7 @@ Tracks restaurants already covered in weekly Berlin restaurant briefings. Trim e
 2026-12-24 | Sotto | Wedding | https://maps.google.com/?cid=10637049019148843230&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-12-24 | Focacciando | Friedrichshain | https://maps.google.com/?cid=9648997892580273986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 2026-12-24 | Otto | Prenzlauer Berg | https://maps.google.com/?cid=14110376015699172966&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-31 | Burma Bliss | Charlottenburg | https://maps.google.com/?cid=12743892636739370376&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-31 | İmren Grill — Karl-Marx-Straße | Neukölln | https://maps.google.com/?cid=17801368214477792757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-31 | Malafemmena — Hauptstraße | Friedenau / Schöneberg | https://maps.google.com/?cid=13383657543209065497&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+2026-12-31 | Bieberbau | Wilmersdorf | https://maps.google.com/?cid=16347767220074598492&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
