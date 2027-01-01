@@ -2,6 +2,19 @@
 
 Anti-repetition for weekly briefings. Append `artist — release` after each run; trim entries older than 12 weeks.
 
+## 2027-01-01
+
+- Shoal — Temporal Blend
+- Yazzus — Rebel Royale
+- Young American Primitive — Young American Primitive
+- Talking Drums — Pier Pressure
+- Loradeniz — SUN SHONE
+- Passepartout Duo and Inoyama Land — Radio Yugawara
+- Zara — Soaring Ora
+- Linkwood — Expressions
+- µ-Ziq — Manzana
+- Mark Barrott — The Exit Diaries
+
 ## 2026-12-25
 
 - E Ruscha V — Who Are You
