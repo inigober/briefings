@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2027-01-01
+
+- [Elections to Watch in 2027](https://foreignpolicy.com/2026/12/31/top-world-elections-2027-france-argentina-nigeria-italy-el-salvador-kenya/) — Foreign Policy
+- [Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.](https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html) — The New York Times
+- [Major economies set to withstand AI jobs disruption in 2027, FT poll finds](https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1) — Financial Times
+- [An “AI Chernobyl” looks horrifyingly plausible](https://www.economist.com/leaders/2026/12/30/an-ai-chernobyl-looks-horrifyingly-plausible) — The Economist
+
 ## 2026-12-31
 
 - [5 Things to Watch in South Asia Next Year](https://foreignpolicy.com/2026/12/30/south-asia-predictions-stories-watch-2027/) — Foreign Policy
@@ -31,13 +38,6 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 - [Taiwan crisis could force rare-earth rationing in Japan: Nikkei panel](https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-crisis-could-force-rare-earth-rationing-in-japan-nikkei-panel) — Nikkei Asia
 - [Can America beat China in open AI models?](https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models) — The Economist
 - [Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70](https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru) — The Guardian
-
-## 2026-12-27
-
-- [New ECB president faces ‘baptism of fire’ over public debt and inflation](https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1) — Financial Times
-- [Botswana Minister on De Beers and Diamond Outlook](https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook) — Bloomberg
-- [Up to $88 per swim: Victorian council latest to consider closing or scaling back public pools over cost](https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost) — The Guardian
-- [In Focus: Thai-Cambodian border, a year after latest ceasefire](https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire) — Nikkei Asia
 
 ## Blocked until 5+ briefings have passed
 

@@ -6,6 +6,21 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2027-01-01
+
+- **spain-supreme-court-rejects-manos-limpias-sanchez-amnesty** — eldiario.es: Supreme Court dismisses latest Manos Limpias complaint (section: spain)
+- **spain-electricity-january-second-dearest-2027-tariffs** — eldiario.es: power prices, gas, telecoms, postal rises, transport aid extended (section: spain)
+- **spain-52-women-killed-2026-denialism** — EL PAÍS: 52 gender-violence killings in 2026 (section: spain)
+- **germany-vorabpauschale-fund-investors-2026** — Handelsblatt: advance tax on funds due in January, higher than last year (section: germany)
+- **germany-one-in-five-windows-pcs-outdated** — Handelsblatt: outdated Windows versions, security risk (section: germany)
+- **germany-new-year-eve-balance-arrests-injuries** — Tagesspiegel/dpa: first tally of New Year's Eve incidents (section: germany)
+- **berlin-two-thirds-pessimistic-2027-poll** — Tagesspiegel: most Berliners expect worse quality of life (section: berlin)
+- **berlin-new-parking-zones-2027** — Tagesspiegel/dpa: where new resident parking zones arrive (section: berlin)
+- **berlin-club-culture-closures-spaces** — rbb24: fate of closed club venues (section: berlin)
+- **world-trump-canada-auto-tariffs-35-percent** — The Guardian: tariffs on Canadian cars raised to 35% (section: world)
+- **world-taiwan-lai-new-year-address** — Tagesspiegel: Lai stresses Taiwan's separateness (section: world)
+- **world-japan-banks-data-retention-ai-threats** — Nikkei Asia: banks rethink customer data retention (section: world)
+
 ## 2026-12-31
 
 - **spain-psoe-armengol-regional-leaders-succession-by-23-jan** — eldiario.es: Armengol to convene territorial leaders, extraordinary congress debate (section: spain)
@@ -213,19 +228,4 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 - **world-boj-raises-rates-1-5-percent-31-year-high** — Financial Times/Nikkei Asia: BOJ lifts rate to 1.5%, most hikes in a year since 1989 (section: world)
 - **world-egypt-trains-gaza-police-board-of-peace** — The Guardian: Egypt to train new civilian police force for Gaza (section: world)
 - **world-superconductor-record-0c-high-pressure** — The Economist: new material superconducts at 0°C under colossal pressure (section: world)
-
-## 2026-12-17
-
-- **spain-eppo-vox-parliament-assistants** — EL PAÍS: European Public Prosecutor's Office scrutinises 29 Vox assistants paid by the European Parliament (section: spain)
-- **spain-constitutional-court-rhodes-law-custody** — eldiario.es: Constitutional Court upholds loss of shared custody for parents accused of gender violence (section: spain)
-- **spain-ine-time-use-survey** — EL PAÍS: INE time-use survey, largest in 15 years (section: spain)
-- **germany-peruvians-sue-rwe-essen** — The Guardian: Peruvian claimants file climate-damage case against RWE in Essen (section: germany)
-- **germany-midtail-cargo-bike-test** — Handelsblatt: midtail cargo-bike road test (section: germany)
-- **germany-lanz-most-frequent-guests-2026** — Tagesspiegel/dpa: Markus Lanz most frequent guests of 2026 (section: germany)
-- **berlin-friedrichshain-kreuzberg-perez-dominguez-mayor** — rbb24: René Pérez Domínguez elected mayor of Friedrichshain-Kreuzberg (section: berlin)
-- **berlin-landeseigene-faulty-rent-increases-gewobag** — Tagesspiegel: state-owned landlords sent hundreds of faulty rent increases in 2026 (section: berlin)
-- **berlin-neukoelln-youth-office-cuts** — Tagesspiegel: Neukölln youth office must save €1.5m, services on six-month contracts (section: berlin)
-- **world-trump-veto-epstein-bill** — Tagesspiegel/dpa: Trump vetoes Epstein follow-up bill (section: world)
-- **world-us-gas-datacenters-emissions-eip** — The Guardian: planned gas plants for US datacenters could emit as much as Germany (section: world)
-- **world-vietnam-advanced-packaging-lab** — Nikkei Asia: Vietnam advanced chip packaging lab (section: world)
 

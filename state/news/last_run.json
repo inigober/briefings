@@ -1,25 +1,24 @@
 {
   "briefing_type": "news",
-  "date": "2026-12-31",
-  "briefing_date": "2026-12-31",
-  "inbox_date": "2026-12-31",
+  "date": "2027-01-01",
+  "briefing_date": "2027-01-01",
+  "inbox_date": "2027-01-01",
   "status": "success",
-  "briefing_path": "briefings/news/2026-12-31.md",
-  "inbox_path": "inbox/news/2026-12-31-synthesis.json",
+  "briefing_path": "briefings/news/2027-01-01.md",
+  "inbox_path": "inbox/news/2027-01-01-synthesis.json",
   "items_count": 12,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Vox migration rhetoric vs Church (EL PAÍS)", "section": "spain", "reason": "migration regularization is avoid_unless_material; no material trigger; parked in Other Headlines"},
-    {"headline": "Retirement age 2027 (EL PAÍS)", "section": "spain", "reason": "retirement age 67 covered 28 Dec; no new development"},
-    {"headline": "DGT resumes vehicle registration (La Vanguardia)", "section": "spain", "reason": "same theme as selected DGT hacker story; parked in Other Headlines"},
-    {"headline": "Spain year-end pieces (cinema, fortunes, trends, climate, opinion columns)", "section": "spain", "reason": "year-end recaps and opinion, not new information"},
-    {"headline": "Handelsblatt work-life, depression, Mochi, Tagesspiegel AI philosopher, 2027 anniversaries", "section": "germany", "reason": "lifestyle, advice or non-German filler"},
-    {"headline": "Zeit California winter storm", "section": "germany", "reason": "geographic fit: US story; parked in Other Headlines"},
+    {"headline": "Retirement age 67 / pensions 3.5% (EL PAÍS, eldiario.es)", "section": "spain", "reason": "covered 28 Dec; pensions parked in Other Headlines"},
+    {"headline": "Ultras accusers retrospective (eldiario.es)", "section": "spain", "reason": "same theme as selected Manos Limpias ruling; year-end recap"},
+    {"headline": "Campanadas, dresses, Cachitos, phone resolutions, illustrations (Spain)", "section": "spain", "reason": "entertainment/lifestyle filler"},
+    {"headline": "AI financial avalanche (EL PAÍS)", "section": "spain", "reason": "not Spain-focused; parked in Other Headlines"},
+    {"headline": "Orang-utan fires, Mercedes EQA, workshop ruling, teen car crash, Silvester liveblog", "section": "germany", "reason": "non-German, consumer or crime filler"},
+    {"headline": "China to respond to US car ban (Handelsblatt, Tagesspiegel)", "section": "germany", "reason": "geographic fit: US-China story; parked in Other Headlines"},
     {"headline": "Germany pool", "section": "germany", "reason": "publisher_pool_thin: only Handelsblatt and Tagesspiegel eligible"},
-    {"headline": "Berlin Silvester seizures / ban zones / Newsblog / Lichtenberg hall", "section": "berlin", "reason": "same theme as selected Silvester story; ban zones covered 24 Dec"},
-    {"headline": "Berlin Wegner speech (Tagesspiegel duplicate), RRG talks need more time, Philharmoniker concert, Thomsen obituary", "section": "berlin", "reason": "duplicate source, coalition theme covered 30 Dec, listings/obituary"},
-    {"headline": "FT quiz, Economist appendix/vomit comet, Fujifilm AI, Democrats populism, AI short sellers/hedge funds", "section": "world", "reason": "quiz, headline-only or market theme parked in Other Headlines"},
-    {"headline": "Guardian colonialism book", "section": "world", "reason": "used as Selected Read on 29 Dec"}
+    {"headline": "Berlin Silvester arrests, Böllerreste, Gen-Z demo, Neukölln arrest, Wegner speech, coalition talks", "section": "berlin", "reason": "Silvester parked in Other Headlines; Wegner covered 31 Dec; RRG covered 30 Dec; crime filler"},
+    {"headline": "Trump Chinese car ban (Guardian), FT Canada tariff", "section": "world", "reason": "same theme as selected Canada tariff story"},
+    {"headline": "Economist UN leader, France choice, AI productivity", "section": "world", "reason": "UN/Steinmeier and France covered recently; AI productivity used 31 Dec"}
   ],
-  "notes": "Production run for 2026-12-31 (backup cron). Publishers: Spain eldiario.es, EL PAIS, La Vanguardia; Germany Handelsblatt, Tagesspiegel x2 (publisher_pool_thin); Berlin rbb24 x2, Tagesspiegel; World FT, Guardian, Economist. World regions: North America (NSA), East Asia (China), global south energy. Selected Reads: Foreign Policy, Nikkei Asia, The Economist, Bloomberg. No annotations. verify_briefing_sources.py could not be run (shell denied in this run)."
+  "notes": "Production run for 2027-01-01 (backup cron). Publishers: Spain eldiario.es x2, EL PAIS; Germany Handelsblatt x2, Tagesspiegel (publisher_pool_thin); Berlin Tagesspiegel x2, rbb24; World Guardian, Tagesspiegel, Nikkei Asia. World regions: North America, East Asia. Selected Reads: Foreign Policy, NYT, FT, Economist. No annotations. verify_briefing_sources.py passed (16 URLs)."
 }
