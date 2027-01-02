@@ -6,6 +6,20 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 
 ---
 
+## 2027-01-02
+
+- **spain-cgpj-progressives-fear-feijoo-supreme-court-appointments-reform** — eldiario.es: unblocking-mechanisms letter alarms progressive judicial council members (section: spain)
+- **spain-air-traffic-controllers-privatised-towers-saerco-strike** — eldiario.es: 12 outsourced towers, Saerco strike affects eight, drowsiness cases (section: spain)
+- **spain-judicial-agenda-leire-diez-case-kitchen-psoe** — EL PAÍS: Leire Díez case resumes, Cerdán questioned, PP exploits after Kitchen sentence (section: spain)
+- **germany-d-you-id-app-smartphone** — Handelsblatt: ID card on the phone, limited initial uses (section: germany)
+- **germany-graffiti-trains-2026-first-tally** — Tagesspiegel/dpa: fewer graffiti attacks, Berlin still worst hit (section: germany)
+- **berlin-ber-passengers-down-2026** — Tagesspiegel/dpa: fewer passengers, Ryanair partial withdrawal (section: berlin)
+- **berlin-coalition-agreement-interior-policy-preview** — Tagesspiegel: video surveillance, threat suspects, gang crime, knife zones unchanged (section: berlin)
+- **berlin-friedrichsfelde-pipe-burst-600-flats** — rbb24: water cut on New Year's morning, restored by evening (section: berlin)
+- **world-us-israel-resume-strikes-iran-khamenei-target** — Handelsblatt: renewed large-scale strikes, supreme leader's fate unclear (section: world)
+- **world-congress-vs-trump-iran-impeachment** — Financial Times: looming clashes between Democrats and the president (section: world)
+- **world-byd-sixth-year-growth-foreign-markets** — Nikkei Asia: BYD relies on exports (section: world)
+
 ## 2027-01-01
 
 - **spain-supreme-court-rejects-manos-limpias-sanchez-amnesty** — eldiario.es: Supreme Court dismisses latest Manos Limpias complaint (section: spain)
@@ -213,19 +227,4 @@ Before including a story ask: "Has this topic appeared recently?" Reject unless 
 - **world-warsh-fed-inflation-tough-love** — Financial Times: Fed chair Warsh fights inflation despite Wall Street and Trump (section: world)
 - **world-uk-urges-release-un-report-uae-sudan** — The Guardian: UK presses for UN experts' report on UAE arming Sudan factions (section: world)
 - **world-india-borrowing-against-family-gold** — The Economist: Indians borrow against family gold (section: world)
-
-## 2026-12-18
-
-- **spain-eppo-udef-search-vox-hq-buxade-assistants** — EL PAÍS: EPPO and UDEF spend 10+ hours searching Vox HQ for emails on diverted EU funds (section: spain)
-- **spain-anticorrupcion-audits-ayuso-mask-contracts** — eldiario.es: Anti-Corruption prosecutors audit €133m Madrid pandemic mask contracts after Ábalos complaint (section: spain)
-- **spain-franco-law-blocks-kitchen-police-medals** — EL PAÍS: Franco-era law prevents withdrawing medals from three police chiefs convicted over Kitchen (section: spain)
-- **germany-altersvorsorgedepot-2027-launch-explainer** — Handelsblatt: new subsidised retirement-savings account starts 2027, no need to rush (section: germany)
-- **germany-soeder-olympia-munich-eu-russia-sport-sanctions** — Tagesspiegel/dpa: Söder fears EU sanctions on Russian sport hurt Munich Olympic bid, Rauhe disagrees (section: germany)
-- **germany-brandenburg-frauenhaeuser-open-saxony-anhalt** — Die Zeit/dpa: Brandenburg women's refuges open to Saxony-Anhalt (section: germany)
-- **berlin-breitscheidplatz-no-permanent-protection-ten-years** — rbb24: Breitscheidplatz still guarded by temporary bollards, permanent fix years away (section: berlin)
-- **berlin-deutsche-wohnen-name-disappears-2027** — Tagesspiegel: Deutsche Wohnen name to vanish in Berlin from 2027 (section: berlin)
-- **berlin-rrg-education-dissent-gymnasium-grade-5** — Tagesspiegel: red-green-red split on dozens of school-policy points (section: berlin)
-- **world-boj-raises-rates-1-5-percent-31-year-high** — Financial Times/Nikkei Asia: BOJ lifts rate to 1.5%, most hikes in a year since 1989 (section: world)
-- **world-egypt-trains-gaza-police-board-of-peace** — The Guardian: Egypt to train new civilian police force for Gaza (section: world)
-- **world-superconductor-record-0c-high-pressure** — The Economist: new material superconducts at 0°C under colossal pressure (section: world)
 

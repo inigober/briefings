@@ -4,6 +4,13 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 
 ---
 
+## 2027-01-02
+
+- [A World Spinning Out of Control](https://foreignpolicy.com/2027/01/01/global-risks-crisis-polycrisis-ai-trump/) — Foreign Policy
+- [When glaciers collapse, minutes matter. Can AI improve disaster warnings?](https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds) — Rest of World
+- [The appendix is a surprisingly useful organ](https://www.economist.com/science-and-technology/2026/12/30/the-appendix-is-a-surprisingly-useful-organ) — The Economist
+- [Indian Companies Raise $33.9 Billion Under RBI’s Swap Window](https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window) — Bloomberg
+
 ## 2027-01-01
 
 - [Elections to Watch in 2027](https://foreignpolicy.com/2026/12/31/top-world-elections-2027-france-argentina-nigeria-italy-el-salvador-kenya/) — Foreign Policy
@@ -31,13 +38,6 @@ Exact articles recommended. **Hard rule:** never repeat a URL within the last **
 - [Taiwan's Europe diplomacy faces test as Lithuania ties sour](https://asia.nikkei.com/politics/international-relations/taiwan-s-europe-diplomacy-faces-test-as-lithuania-ties-sour) — Nikkei Asia
 - [‘It never ended’: former imperial powers accused of perpetuating colonialism](https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism) — The Guardian
 - [Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears](https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears) — Bloomberg
-
-## 2026-12-28
-
-- [What Has Trump’s Trade War Ever Done For Us?](https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/) — Foreign Policy
-- [Taiwan crisis could force rare-earth rationing in Japan: Nikkei panel](https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-crisis-could-force-rare-earth-rationing-in-japan-nikkei-panel) — Nikkei Asia
-- [Can America beat China in open AI models?](https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models) — The Economist
-- [Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70](https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru) — The Guardian
 
 ## Blocked until 5+ briefings have passed
 

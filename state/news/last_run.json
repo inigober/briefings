@@ -1,24 +1,25 @@
 {
   "briefing_type": "news",
-  "date": "2027-01-01",
-  "briefing_date": "2027-01-01",
-  "inbox_date": "2027-01-01",
+  "date": "2027-01-02",
+  "briefing_date": "2027-01-02",
+  "inbox_date": "2027-01-02",
   "status": "success",
-  "briefing_path": "briefings/news/2027-01-01.md",
-  "inbox_path": "inbox/news/2027-01-01-synthesis.json",
-  "items_count": 12,
+  "briefing_path": "briefings/news/2027-01-02.md",
+  "inbox_path": "inbox/news/2027-01-02-synthesis.json",
+  "items_count": 11,
   "selected_reads_count": 4,
   "rejected_at_synthesis": [
-    {"headline": "Retirement age 67 / pensions 3.5% (EL PAÍS, eldiario.es)", "section": "spain", "reason": "covered 28 Dec; pensions parked in Other Headlines"},
-    {"headline": "Ultras accusers retrospective (eldiario.es)", "section": "spain", "reason": "same theme as selected Manos Limpias ruling; year-end recap"},
-    {"headline": "Campanadas, dresses, Cachitos, phone resolutions, illustrations (Spain)", "section": "spain", "reason": "entertainment/lifestyle filler"},
-    {"headline": "AI financial avalanche (EL PAÍS)", "section": "spain", "reason": "not Spain-focused; parked in Other Headlines"},
-    {"headline": "Orang-utan fires, Mercedes EQA, workshop ruling, teen car crash, Silvester liveblog", "section": "germany", "reason": "non-German, consumer or crime filler"},
-    {"headline": "China to respond to US car ban (Handelsblatt, Tagesspiegel)", "section": "germany", "reason": "geographic fit: US-China story; parked in Other Headlines"},
-    {"headline": "Germany pool", "section": "germany", "reason": "publisher_pool_thin: only Handelsblatt and Tagesspiegel eligible"},
-    {"headline": "Berlin Silvester arrests, Böllerreste, Gen-Z demo, Neukölln arrest, Wegner speech, coalition talks", "section": "berlin", "reason": "Silvester parked in Other Headlines; Wegner covered 31 Dec; RRG covered 30 Dec; crime filler"},
-    {"headline": "Trump Chinese car ban (Guardian), FT Canada tariff", "section": "world", "reason": "same theme as selected Canada tariff story"},
-    {"headline": "Economist UN leader, France choice, AI productivity", "section": "world", "reason": "UN/Steinmeier and France covered recently; AI productivity used 31 Dec"}
+    {"headline": "Constitucional vs Supremo (eldiario.es)", "section": "spain", "reason": "amnesty court clash covered 1 Jan (Manos Limpias ruling); parked in Other Headlines"},
+    {"headline": "Madrid education strike couples feature (eldiario.es)", "section": "spain", "reason": "human-interest follow-up to strike covered 21 Dec; no new development"},
+    {"headline": "AI bubble financing (eldiario.es)", "section": "spain", "reason": "not Spain-focused; parked in Other Headlines"},
+    {"headline": "Iran strike items (eldiario.es, EL PAÍS x4)", "section": "spain", "reason": "geographic fit: Iran story belongs in World; parked in Other Headlines"},
+    {"headline": "Iran strike items (Handelsblatt, Tagesspiegel, Zeit)", "section": "germany", "reason": "geographic fit: US/Middle East story belongs in World; one item used there"},
+    {"headline": "Ukraine air alert after New Year truce (Handelsblatt, Tagesspiegel)", "section": "germany", "reason": "geographic fit: not Germany; parked in Other Headlines"},
+    {"headline": "Polio eradication (Handelsblatt)", "section": "germany", "reason": "not Germany-focused; parked in Other Headlines"},
+    {"headline": "Darts WM-Aus (Zeit)", "section": "germany", "reason": "sport"},
+    {"headline": "Germany pool", "section": "germany", "reason": "publisher_pool_thin; only 2 eligible Germany-fit stories, third slot left empty rather than misfiled"},
+    {"headline": "Wegner New Year address, Gen-Z demo, tram death, Adlershof car, U-Bahn arrest, Hochhaus crater, Berlin Baustellen, gambling Ordnungsamt", "section": "berlin", "reason": "Wegner covered 31 Dec; crime/accident filler; pipe-burst theme already used; publisher cap"},
+    {"headline": "Trump Canada tariffs, Economist UN/France/AI items, FP obituaries", "section": "world", "reason": "covered 1 Jan / recent dedup; obituaries retrospective filler; AI productivity and AI Chernobyl blocked as Selected Reads"}
   ],
-  "notes": "Production run for 2027-01-01 (backup cron). Publishers: Spain eldiario.es x2, EL PAIS; Germany Handelsblatt x2, Tagesspiegel (publisher_pool_thin); Berlin Tagesspiegel x2, rbb24; World Guardian, Tagesspiegel, Nikkei Asia. World regions: North America, East Asia. Selected Reads: Foreign Policy, NYT, FT, Economist. No annotations. verify_briefing_sources.py passed (16 URLs)."
+  "notes": "Production run for 2027-01-02 (backup cron). Publishers: Spain eldiario.es x2, EL PAIS; Germany Handelsblatt, Tagesspiegel (2 stories only, publisher_pool_thin); Berlin Tagesspiegel x2, rbb24; World Handelsblatt, FT, Nikkei Asia. World regions: Middle East, North America, East Asia. Selected Reads: Foreign Policy, Rest of World, Economist, Bloomberg. No annotations."
 }
