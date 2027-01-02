@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T05:30:59.765624+00:00",
+  "source": "wordpress",
+  "item_format": "news",
+  "items": [
+    {
+      "id": "wp-berlin-6396a68121",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "Berlin’s Firework-Free Zones this NYE",
+      "summary": "Love or hate the fireworks, these rules hope to curb the chaos of NYE in the city.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "is_follow_up": false,
+      "material_development": true,
+      "ingestion_source": "wordpress",
+      "sources": [
+        {
+          "title": "Berlin’s Firework-Free Zones this NYE",
+          "url": "https://www.the-berliner.com/news/berlinsfirework-free-zones-this-nye/",
+          "publisher": "The Berliner",
+          "published_at": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "wp-berlin-185265beb8",
+      "topic_ids": [
+        "berlin"
+      ],
+      "headline": "4,000 Police Officers to be Deployed on NYE",
+      "summary": "Usually the number of officers deployed on Berlin NYE night is 1,000.",
+      "why_it_matters": "",
+      "broader_context": "",
+      "region": "Berlin",
+      "country": "Germany",
+      "is_structural": false,
+      "is_follow_up": false,
+      "material_development": true,
+      "ingestion_source": "wordpress",
+      "sources": [
+        {
+          "title": "4,000 Police Officers to be Deployed on NYE",
+          "url": "https://www.the-berliner.com/news/4000-police-officers-to-be-deployed-on-nye/",
+          "publisher": "The Berliner",
+          "published_at": "2026-12-30"
+        }
+      ]
+    }
+  ],
+  "feed_counts": [
+    "The Berliner: 2"
+  ],
+  "errors": []
+}
